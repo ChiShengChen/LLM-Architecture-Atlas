@@ -1,0 +1,28 @@
+{
+  "gqa": {
+    "max_error": 4.440892098500626e-16,
+    "cache_ratio": 0.3333333333333333
+  },
+  "rope_shared_offset_error": 1.7763568394002505e-15,
+  "norm": {
+    "ln_shift": 4.3494191426837246e-16,
+    "rms_shift": 3.1613288621118123
+  },
+  "swiglu_input_gradient_norm": 380.8591943475812,
+  "moe": {
+    "top1_load": [
+      12,
+      0,
+      0
+    ]
+  },
+  "linear_attention_error": 7.105427357601002e-15,
+  "ssm_scan_error": 2.220446049250313e-16,
+  "collapse": {
+    "infonce": 0.149669457618693,
+    "flat_infonce": 2.772588722239781,
+    "flat_mse": 0.0
+  },
+  "flow_endpoint_error": 1.1102230246251565e-16,
+  "spd_time_reversal_error": 8.604228440844963e-16
+}
