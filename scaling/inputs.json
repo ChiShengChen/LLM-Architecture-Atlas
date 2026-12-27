@@ -1,0 +1,182 @@
+{
+  "1.4b_step1000.json": {
+    "sha256": "f35741816736f5f0e29ccd73aa4aae8652dc7ce18806863aa6f93b455d09597b",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-1.4b/zero-shot/1.4b_step1000.json"
+  },
+  "1.4b_step13000.json": {
+    "sha256": "560ae2d7078dde1b82537adea1b1232a764048221f171185dc1dcd74e5939315",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-1.4b/zero-shot/1.4b_step13000.json"
+  },
+  "1.4b_step143000.json": {
+    "sha256": "454d35a54bc35cffb6617b03e9524042397e25d59e2bb4b6939ec610ed07afc2",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-1.4b/zero-shot/1.4b_step143000.json"
+  },
+  "1.4b_step3000.json": {
+    "sha256": "7a4a396d3d16b33c568f97fff49f077de4ffbadcc33d1a149000ddb363df4e33",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-1.4b/zero-shot/1.4b_step3000.json"
+  },
+  "1.4b_step33000.json": {
+    "sha256": "b2c703c067622aaab6548782ac0c4800dea39a52bd06c5cb318b18fd78cdf850",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-1.4b/zero-shot/1.4b_step33000.json"
+  },
+  "1.4b_step73000.json": {
+    "sha256": "80e26c1adf391eb1f50d4ca82d0f23647fd3245788037fcfe72d8624a430add4",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-1.4b/zero-shot/1.4b_step73000.json"
+  },
+  "12b_step1000.json": {
+    "sha256": "6fb82c71d77a5c76f6f91dc12980582c0fd3486587294d43fe450092545b36c6",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-12b/zero-shot/12b_step1000.json"
+  },
+  "12b_step13000.json": {
+    "sha256": "1b622c1997897082191d3d3b798a8a934094179f256293980a6e8550ecaa17ce",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-12b/zero-shot/12b_step13000.json"
+  },
+  "12b_step143000.json": {
+    "sha256": "ea269108cdfad6c17b55373d3ea02d832011294587b42060369fc574374b0164",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-12b/zero-shot/12b_step143000.json"
+  },
+  "12b_step3000.json": {
+    "sha256": "84fc8de4a8c1d10af3eedd4ac322f8930efa5b919088480b105aff38b76f3782",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-12b/zero-shot/12b_step3000.json"
+  },
+  "12b_step33000.json": {
+    "sha256": "bc089ae438ecafd6b98cf776fe8ca702b4393452f73f08e73c0bfb888cc881af",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-12b/zero-shot/12b_step33000.json"
+  },
+  "12b_step73000.json": {
+    "sha256": "987963bbf92f7687aa6ad8697bd7da5862d4c91c4a73bc4be79d4cf2be2c8b32",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-12b/zero-shot/12b_step73000.json"
+  },
+  "160m_step1000.json": {
+    "sha256": "7df1c4922635430aaedf6b36e590169010c6c8e3ad46e9ce4c38e869f49a0b66",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-160m/zero-shot/160m_step1000.json"
+  },
+  "160m_step13000.json": {
+    "sha256": "bba72f5d10d44c3da04163058b514859002f291d35d90e91c482c83274cbf5d9",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-160m/zero-shot/160m_step13000.json"
+  },
+  "160m_step143000.json": {
+    "sha256": "47d6986215acd4ab22ab5a82e75d49645bfbb757efc76b0d0f305d62a1362a60",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-160m/zero-shot/160m_step143000.json"
+  },
+  "160m_step3000.json": {
+    "sha256": "a793f236264e61a1a3dec14a3691384153ad328c2c62f180301e0874d8ba81c4",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-160m/zero-shot/160m_step3000.json"
+  },
+  "160m_step33000.json": {
+    "sha256": "aa0586bb1d69f572fd6424bcd3cec6e590b51f5405e7634208d7d4fdd2af6cff",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-160m/zero-shot/160m_step33000.json"
+  },
+  "160m_step73000.json": {
+    "sha256": "b63a62d2d0f7b5f5125ea8ee24fddfcd2c8285d37c9b1bffd3999146576af124",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-160m/zero-shot/160m_step73000.json"
+  },
+  "2.8b_step1000.json": {
+    "sha256": "e41268d8218f519883eadc127d972b3e8aee5ae54702294404f5b5ce54f03ec4",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-2.8b/zero-shot/2.8b_step1000.json"
+  },
+  "2.8b_step13000.json": {
+    "sha256": "c5445f5e1c3118ead3091f329a18465fe88e24f7c416fa5df0b9e92fa21caea8",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-2.8b/zero-shot/2.8b_step13000.json"
+  },
+  "2.8b_step143000.json": {
+    "sha256": "8c7f54862dab8e377eff06935c5c4cf76f68f7c71fb67c3d5137f52b4b2eab99",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-2.8b/zero-shot/2.8b_step143000.json"
+  },
+  "2.8b_step3000.json": {
+    "sha256": "716aa8e35aeb0799ed89a5c2d6eaab8a0085600197423b64ee44851672d572f3",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-2.8b/zero-shot/2.8b_step3000.json"
+  },
+  "2.8b_step33000.json": {
+    "sha256": "18430c22e22abfbd3190452dcdab25a14a2c300a2ead1e4260b6922f0c176acd",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-2.8b/zero-shot/2.8b_step33000.json"
+  },
+  "2.8b_step73000.json": {
+    "sha256": "9e6b9acdb686eeb86b1ada456179d1e549d5aec0737dea74b99f11dd425bd0a5",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-2.8b/zero-shot/2.8b_step73000.json"
+  },
+  "410m_step1000.json": {
+    "sha256": "8e6d08cdfb23d04604032db7654faac5029866ebe2ed73693124f5afe5ada21f",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-410m/zero-shot/410m_step1000.json"
+  },
+  "410m_step13000.json": {
+    "sha256": "59cbb26b326dd0dc7099f6ab39cba9b9c62c719e6d3bb6f1b26d3b9b35963336",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-410m/zero-shot/410m_step13000.json"
+  },
+  "410m_step143000.json": {
+    "sha256": "8c8ec312e6fdd6b70817b4fd917489879a53604949fdd5b68f6e030a78630f0c",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-410m/zero-shot/410m_step143000.json"
+  },
+  "410m_step3000.json": {
+    "sha256": "211b425e2ffc15265b144366f86ff4b23464bd473944fcc68c7f1182a85ab701",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-410m/zero-shot/410m_step3000.json"
+  },
+  "410m_step33000.json": {
+    "sha256": "78002c007750a8b3ee526285feee0806259548df69b4f689a692cc1bbe8d460d",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-410m/zero-shot/410m_step33000.json"
+  },
+  "410m_step73000.json": {
+    "sha256": "72dbb76a6e066261e750f91b7b686ed70e3dd4e48cd4024fc4fcb2f42a6f40d9",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-410m/zero-shot/410m_step73000.json"
+  },
+  "6.9b_step1000.json": {
+    "sha256": "c33db23d4a363343236ccb600ffb415cc61bf3bb6c213828c99d72cfac669e08",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-6.9b/zero-shot/6.9b_step1000.json"
+  },
+  "6.9b_step13000.json": {
+    "sha256": "bc51a71fa9815a25dd7fc23464bb358d08659446bbcb0001ffb1afb86bbbcf73",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-6.9b/zero-shot/6.9b_step13000.json"
+  },
+  "6.9b_step143000.json": {
+    "sha256": "2ee095586f554332db65e5cf09b0c2b2afc31cf621eb93322416852ee469608c",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-6.9b/zero-shot/6.9b_step143000.json"
+  },
+  "6.9b_step3000.json": {
+    "sha256": "7298e6a80d97a0fe1a2cccd6a4a7c01ce11ff432f3647307752ddd03c9a23ca3",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-6.9b/zero-shot/6.9b_step3000.json"
+  },
+  "6.9b_step33000.json": {
+    "sha256": "0f8b185fb4d5cc045c061e7dd138e76350bc59a0ee4c9bfa36b7a8d1cc7d5c91",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-6.9b/zero-shot/6.9b_step33000.json"
+  },
+  "6.9b_step73000.json": {
+    "sha256": "1177e2823632b530d6f4873add6183002f298ea2eb126e4d0cb980a046e73903",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-6.9b/zero-shot/6.9b_step73000.json"
+  },
+  "70m_step1000.json": {
+    "sha256": "80067740d19610dbbfe6ba64bdc6d5be0daf25656223c17b58b17538edc8bd1e",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-70m/zero-shot/70m_step1000.json"
+  },
+  "70m_step13000.json": {
+    "sha256": "e0afa5300f95901e55e05799e130dc95401e9dfbc08dc42ecc61c6f9d8226794",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-70m/zero-shot/70m_step13000.json"
+  },
+  "70m_step143000.json": {
+    "sha256": "2338c75e1345f53da34143298c1d6c23393f24e8d765ac3e86599e956c6a5e4f",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-70m/zero-shot/70m_step143000.json"
+  },
+  "70m_step3000.json": {
+    "sha256": "c4f675067ae6f4fa1a66ad291d01643cfbb39594a05abfe242d14369c20faa30",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-70m/zero-shot/70m_step3000.json"
+  },
+  "70m_step33000.json": {
+    "sha256": "0e13d9926168ebf399a6feee48ee45f5c53a47d18071e6162581854f160f0dd9",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-70m/zero-shot/70m_step33000.json"
+  },
+  "70m_step73000.json": {
+    "sha256": "e3108797bdc4b8f72b65a70a738088710258aa5fcd42e49c0ded6f13af30b1e6",
+    "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/evals/pythia-v1/pythia-70m/zero-shot/70m_step73000.json"
+  },
+  "train.parquet": {
+    "sha256": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+    "url": "https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-2-raw-v1/train-00000-of-00001.parquet"
+  },
+  "validation.parquet": {
+    "sha256": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+    "url": "https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-2-raw-v1/validation-00000-of-00001.parquet"
+  },
+  "wiki.parquet": {
+    "sha256": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91",
+    "url": "https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-2-raw-v1/test-00000-of-00001.parquet"
+  }
+}

@@ -14,7 +14,7 @@
 
 ### 研究篇｜額外資料、計算量和模型選擇
 
-[跨模態原理與實驗](alignment/README.md)　·　[融合與錯配的配對差異](alignment/tables.md)
+[跨模態原理與實驗](alignment/README.md)　·　[融合與錯配的配對差異](alignment/tables.md)　·　[Scaling Law 實驗](scaling/README.md)　·　[留出測試與等算力比較](scaling/tables.md)
 
 ### 時間序列基礎模型｜遮住一段線，模型在學什麼？
 
