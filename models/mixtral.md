@@ -6,6 +6,14 @@
 
 每個位置選兩個 FFN，把兩個輸出依路由分數加權，注意力和嵌入仍共用。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Mixtral of Experts](https://arxiv.org/abs/2401.04088)
+- **模型實作**　[Mistral AI · mistral-inference](https://github.com/mistralai/mistral-inference)
+- **原廠模型**　[mistralai/Mixtral-8x7B-v0.1](https://huggingface.co/mistralai/Mixtral-8x7B-v0.1)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/mixtral.py)
+
 [![Mixtral · 8×7B · 2 routed experts out of 8](../diagrams/mixtral.svg)](../diagrams/mixtral.svg)
 
 ## 適合與限制
@@ -44,8 +52,6 @@ python examples/mixtral.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [mistralai/Mixtral-8x7B-v0.1 / config.json](https://huggingface.co/mistralai/Mixtral-8x7B-v0.1/blob/main/config.json)
-2. [arXiv · 2401.04088](https://arxiv.org/abs/2401.04088)
-3. [模型卡 · mistralai/Mixtral-8x7B-v0.1](https://huggingface.co/mistralai/Mixtral-8x7B-v0.1)

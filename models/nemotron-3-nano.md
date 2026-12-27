@@ -6,6 +6,14 @@
 
 設定字串以 M、E、星號分別指狀態層、專家層與注意力層。52 是操作序列長度，不能當作 52 對注意力和 FFN。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Nemotron 3 Nano: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Model for Agentic Reasoning](https://arxiv.org/abs/2512.20848)
+- **模型實作**　[NVIDIA · modeling_nemotron_h.py](https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16/blob/main/modeling_nemotron_h.py)
+- **原廠模型**　[nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16](https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/nemotron-3-nano.py)
+
 [![Nemotron 3 Nano · 30B-A3B · 52 scheduled operations](../diagrams/nemotron-3-nano.svg)](../diagrams/nemotron-3-nano.svg)
 
 ## 適合與限制
@@ -45,7 +53,6 @@ python examples/nemotron-3-nano.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16 / config.json](https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16/blob/main/config.json)
-2. [模型卡 · nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16](https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16)

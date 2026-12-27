@@ -6,6 +6,14 @@
 
 第 0 層為稠密前饋，後續 27 層設 64 選 6 和 2 個共享專家。這是文字預訓練版。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[ERNIE 4.5 Technical Report](https://github.com/PaddlePaddle/ERNIE/blob/release/v1.5/docs/ERNIE_4_5_Technical_Report.pdf)
+- **訓練框架**　[百度 · ERNIEKit](https://github.com/PaddlePaddle/ERNIE)
+- **原廠模型**　[baidu/ERNIE-4.5-21B-A3B-PT](https://huggingface.co/baidu/ERNIE-4.5-21B-A3B-PT)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/ernie-45.py)
+
 [![ERNIE 4.5 · 21B-A3B · 6 routed plus 2 shared](../diagrams/ernie-45.svg)](../diagrams/ernie-45.svg)
 
 ## 適合與限制
@@ -46,6 +54,6 @@ python examples/ernie-45.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [baidu/ERNIE-4.5-21B-A3B-PT / config.json](https://huggingface.co/baidu/ERNIE-4.5-21B-A3B-PT/blob/main/config.json)

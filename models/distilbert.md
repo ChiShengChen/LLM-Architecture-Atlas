@@ -6,6 +6,14 @@
 
 教師分布只在蒸餾時提供監督，部署時執行六層學生，保留 768 維表示。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter](https://arxiv.org/abs/1910.01108)
+- **模型實作**　[Hugging Face · modeling_distilbert.py](https://github.com/huggingface/transformers/blob/main/src/transformers/models/distilbert/modeling_distilbert.py)
+- **原廠模型**　[distilbert/distilbert-base-uncased](https://huggingface.co/distilbert/distilbert-base-uncased)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/distilbert.py)
+
 [![DistilBERT · uncased · 6 student blocks](../diagrams/distilbert.svg)](../diagrams/distilbert.svg)
 
 ## 適合與限制
@@ -42,7 +50,6 @@ python examples/distilbert.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [distilbert/distilbert-base-uncased / config.json](https://huggingface.co/distilbert/distilbert-base-uncased/blob/main/config.json)
-2. [arXiv · 1910.01108](https://arxiv.org/abs/1910.01108)

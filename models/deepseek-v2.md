@@ -6,6 +6,14 @@
 
 將內容壓進一個 512 維潛在向量，位置鍵另外保存。只有第一層使用稠密 FFN。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model](https://arxiv.org/abs/2405.04434)
+- **模型實作**　[DeepSeek · modeling_deepseek.py](https://huggingface.co/deepseek-ai/DeepSeek-V2/blob/main/modeling_deepseek.py)
+- **原廠模型**　[deepseek-ai/DeepSeek-V2](https://huggingface.co/deepseek-ai/DeepSeek-V2)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/deepseek-v2.py)
+
 [![DeepSeek-V2 · Latent KV plus position key](../diagrams/deepseek-v2.svg)](../diagrams/deepseek-v2.svg)
 
 ## 適合與限制
@@ -45,7 +53,6 @@ python examples/deepseek-v2.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [deepseek-ai/DeepSeek-V2 / config.json](https://huggingface.co/deepseek-ai/DeepSeek-V2/blob/main/config.json)
-2. [arXiv · 2405.04434](https://arxiv.org/abs/2405.04434)

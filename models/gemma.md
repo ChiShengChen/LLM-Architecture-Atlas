@@ -6,6 +6,14 @@
 
 16 個頭各有 256 個通道，注意力投影總寬 4,096，大於 3,072 維主幹。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Gemma: Open Models Based on Gemini Research and Technology](https://arxiv.org/abs/2403.08295)
+- **模型實作**　[Google DeepMind · Gemma 共用實作](https://github.com/google-deepmind/gemma)
+- **原廠模型**　[google/gemma-7b](https://huggingface.co/google/gemma-7b)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/gemma.py)
+
 [![Gemma · 7B · 256 channels per head](../diagrams/gemma.svg)](../diagrams/gemma.svg)
 
 ## 適合與限制
@@ -44,8 +52,6 @@ python examples/gemma.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [unsloth/gemma-7b / config.json](https://huggingface.co/unsloth/gemma-7b/blob/main/config.json)
-2. [arXiv · 2403.08295](https://arxiv.org/pdf/2403.08295)
-3. [模型卡 · google/gemma-7b](https://huggingface.co/google/gemma-7b)

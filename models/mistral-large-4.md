@@ -6,6 +6,16 @@
 
 72 層主幹使用 512 維 KV 潛在向量，索引預算 2,048 個位置，部分層重用選取結果。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Mistral Large 4 · Technical Report](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/assets/technical_report.pdf)
+- **使用範例**　[Mistral AI · vLLM 啟動和 Python 請求](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B#vllm-recommended)
+- **原廠模型**　[mistralai/Mistral-Large-4-1T-A52B](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B)
+
+原廠列出 vLLM 部署與 Python 請求方式。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/mistral-large-4.py)
+
 [![Mistral Large 4 · 1T-A52B · Shared candidate selection](../diagrams/mistral-large-4.svg)](../diagrams/mistral-large-4.svg)
 
 ## 適合與限制
@@ -46,7 +56,6 @@ python examples/mistral-large-4.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [mistralai/Mistral-Large-4-1T-A52B / config.json](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/config.json)
-2. [模型卡 · mistralai/Mistral-Large-4-1T-A52B](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B)

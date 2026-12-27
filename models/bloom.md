@@ -6,6 +6,14 @@
 
 每個頭對遠距位置加不同的線性分數偏置，嵌入後還有 LayerNorm。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[BLOOM: A 176B-Parameter Open-Access Multilingual Language Model](https://arxiv.org/abs/2211.05100)
+- **訓練框架**　[BigScience · Megatron-DeepSpeed](https://github.com/bigscience-workshop/Megatron-DeepSpeed)
+- **原廠模型**　[bigscience/bloom](https://huggingface.co/bigscience/bloom)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/bloom.py)
+
 [![BLOOM · 176B · Head-specific distance slopes](../diagrams/bloom.svg)](../diagrams/bloom.svg)
 
 ## 適合與限制
@@ -41,7 +49,6 @@ python examples/bloom.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [bigscience/bloom / config.json](https://huggingface.co/bigscience/bloom/blob/main/config.json)
-2. [arXiv · 2211.05100](https://arxiv.org/abs/2211.05100)

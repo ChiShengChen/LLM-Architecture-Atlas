@@ -6,6 +6,15 @@
 
 以視覺定位與快速操作為觀察面。將介面上目標框正確率和下一步是否成功分開量。
 
+## 官方論文與程式
+
+- **系統卡**　[Addendum to GPT-6 Astra System Card: GPT-6.1 Terra](https://deploymentsafety.openai.com/gpt-6-1-terra)
+- **Python SDK**　[OpenAI · openai-python](https://github.com/openai/openai-python)
+
+此連結是供應商的用戶端程式。模型內部實作未附，歷史端點也可能已停用。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/gpt-61-terra.py)
+
 [![GPT-6.1 Terra · Visual interaction](../diagrams/gpt-61-terra.svg)](../diagrams/gpt-61-terra.svg)
 
 ## 適合與限制
@@ -33,7 +42,7 @@ python examples/gpt-61-terra.py
 
 另有選用的 `gpt-6.1-terra` [單次連線範例](../docs/method.md#live)。離線執行只列出請求內容，不讀取金鑰。
 
-## 查核來源
+## 其他查核來源
 
 1. [openai.com · introducing gpt 6 1 terra](https://openai.com/index/introducing-gpt-6-1-terra/)
 2. [developers.openai.com · models](https://developers.openai.com/api/docs/models)

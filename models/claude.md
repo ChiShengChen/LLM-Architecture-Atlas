@@ -6,6 +6,15 @@
 
 最初公布的助理處理對話、問答和摘要。可觀察的是遵循任務要求的表現，沒有可核對的逐層模型表。
 
+## 官方論文與程式
+
+- **版本公告**　[Claude 1 · 發布說明](https://www.anthropic.com/news/introducing-claude)
+- **Python SDK**　[Anthropic · anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python)
+
+此連結是供應商的用戶端程式。模型內部實作未附，歷史端點也可能已停用。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/claude.py)
+
 [![Claude 1 · Conversational assistant](../diagrams/claude.svg)](../diagrams/claude.svg)
 
 ## 適合與限制
@@ -30,7 +39,3 @@ python examples/claude.py
 [入口及斷言](../examples/claude.py) · [離線檢查與 API 程式](../atlas/interfaces.py)
 
 預設只用合成範例檢查驗收器能接受正例、拒絕反例。這些資料不是供應商回覆。
-
-## 查核來源
-
-1. [anthropic.com · introducing claude](https://www.anthropic.com/news/introducing-claude)

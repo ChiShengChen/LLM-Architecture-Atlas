@@ -6,6 +6,14 @@
 
 這張圖選擇 4K 版本，32 個頭各自保有 K 和 V。QKV 可以在同一個矩陣內投影。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone](https://arxiv.org/abs/2404.14219)
+- **模型實作**　[Microsoft · modeling_phi3.py](https://huggingface.co/microsoft/Phi-3-mini-4k-instruct/blob/main/modeling_phi3.py)
+- **原廠模型**　[microsoft/Phi-3-mini-4k-instruct](https://huggingface.co/microsoft/Phi-3-mini-4k-instruct)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/phi-3.py)
+
 [![Phi-3 Mini · 4K · 3,072-wide local baseline](../diagrams/phi-3.svg)](../diagrams/phi-3.svg)
 
 ## 適合與限制
@@ -43,7 +51,6 @@ python examples/phi-3.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [microsoft/Phi-3-mini-4k-instruct / config.json](https://huggingface.co/microsoft/Phi-3-mini-4k-instruct/blob/main/config.json)
-2. [模型卡 · microsoft/Phi-3-mini-4k-instruct](https://huggingface.co/microsoft/Phi-3-mini-4k-instruct)

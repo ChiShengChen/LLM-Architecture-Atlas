@@ -6,6 +6,14 @@
 
 72 層主線寬 3,072，專家先投影到 768 維潛在空間。每個位置從 512 選 10 並加一個共享專家。
 
+## 官方論文與程式
+
+- **模型卡**　[Mistral 5 Nano Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)
+- **模型實作**　[Mistral · NemoChonk Preview 專用 vLLM 分支](https://github.com/mistral/Mistral5-NemoChonk-Preview)
+- **原廠模型**　[mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/mistral-5-nano.py)
+
 [![Mistral 5 Nano Preview · 768-wide expert bottleneck](../diagrams/mistral-5-nano.svg)](../diagrams/mistral-5-nano.svg)
 
 ## 適合與限制
@@ -48,8 +56,7 @@ python examples/mistral-5-nano.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [mistralai/NemoChonk-Nano-95B-A7B-Preview / params.json](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/main/params.json)
-2. [模型卡 · mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)
-3. [docs.mistral.ai · 2026 12 17 mistral 5 nano and flash public preview](https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview/)
+2. [docs.mistral.ai · 2026 12 17 mistral 5 nano and flash public preview](https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview/)

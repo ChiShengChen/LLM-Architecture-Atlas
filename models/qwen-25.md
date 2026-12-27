@@ -6,6 +6,14 @@
 
 此基座和 Qwen2 7B 的主要形狀相同。對照時要另記資料與後訓練，並核對基座和指令版的位置設定。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Qwen2.5 Technical Report](https://arxiv.org/abs/2412.15115)
+- **官方專案**　[QwenLM · Qwen 系列共用專案](https://github.com/QwenLM/Qwen3)
+- **原廠模型**　[Qwen/Qwen2.5-7B](https://huggingface.co/Qwen/Qwen2.5-7B)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/qwen-25.py)
+
 [![Qwen2.5 · 7B · Same 28-block geometry](../diagrams/qwen-25.svg)](../diagrams/qwen-25.svg)
 
 ## 適合與限制
@@ -42,8 +50,6 @@ python examples/qwen-25.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [Qwen/Qwen2.5-7B / config.json](https://huggingface.co/Qwen/Qwen2.5-7B/blob/main/config.json)
-2. [arXiv · 2412.15115](https://arxiv.org/abs/2412.15115)
-3. [模型卡 · Qwen/Qwen2.5-7B](https://huggingface.co/Qwen/Qwen2.5-7B)

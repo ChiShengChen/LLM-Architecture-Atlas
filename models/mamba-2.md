@@ -6,6 +6,14 @@
 
 狀態空間對偶性允許在區塊內使用矩陣乘法，在區塊間傳遞遞迴狀態。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality](https://arxiv.org/abs/2405.21060)
+- **模型實作**　[state-spaces · mamba2.py](https://github.com/state-spaces/mamba/blob/main/mamba_ssm/modules/mamba2.py)
+- **原廠模型**　[state-spaces/mamba2-2.7b](https://huggingface.co/state-spaces/mamba2-2.7b)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/mamba-2.py)
+
 [![Mamba-2 · 2.7B · Structured state space duality](../diagrams/mamba-2.svg)](../diagrams/mamba-2.svg)
 
 ## 適合與限制
@@ -37,7 +45,6 @@ python examples/mamba-2.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [state-spaces/mamba2-2.7b / config.json](https://huggingface.co/state-spaces/mamba2-2.7b/blob/main/config.json)
-2. [arXiv · 2405.21060](https://arxiv.org/pdf/2405.21060)

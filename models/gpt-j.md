@@ -6,6 +6,16 @@
 
 注意力和 MLP 讀取同一層輸入，頭內只有 64 個通道使用旋轉位置。
 
+## 官方論文與程式
+
+- **模型卡**　[GPT-J 6B · EleutherAI](https://huggingface.co/EleutherAI/gpt-j-6b)
+- **模型實作**　[原作者 · mesh-transformer-jax](https://github.com/kingoflolz/mesh-transformer-jax)
+- **原廠模型**　[EleutherAI/gpt-j-6b](https://huggingface.co/EleutherAI/gpt-j-6b)
+
+以原作者專案與模型卡為準，未將其他團隊的語料論文列為 GPT-J 論文。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/gpt-j.py)
+
 [![GPT-J · 6B · 64 rotary channels per head](../diagrams/gpt-j.svg)](../diagrams/gpt-j.svg)
 
 ## 適合與限制
@@ -42,7 +52,6 @@ python examples/gpt-j.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [EleutherAI/gpt-j-6b / config.json](https://huggingface.co/EleutherAI/gpt-j-6b/blob/main/config.json)
-2. [模型卡 · EleutherAI/gpt-j-6b](https://huggingface.co/EleutherAI/gpt-j-6b)

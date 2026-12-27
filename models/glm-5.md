@@ -6,6 +6,14 @@
 
 採用 78 層主線與 2,048 個候選位置，較 4.5 改用壓縮 KV 和稀疏注意力。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[GLM-5: from Vibe Coding to Agentic Engineering](https://arxiv.org/abs/2602.15763)
+- **官方專案**　[Z.ai · GLM-5 家族專案與部署說明](https://github.com/zai-org/GLM-5)
+- **原廠模型**　[zai-org/GLM-5](https://huggingface.co/zai-org/GLM-5)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/glm-5.py)
+
 [![GLM-5 · Sparse position indexer](../diagrams/glm-5.svg)](../diagrams/glm-5.svg)
 
 ## 適合與限制
@@ -46,7 +54,6 @@ python examples/glm-5.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [zai-org/GLM-5 / config.json](https://huggingface.co/zai-org/GLM-5/blob/main/config.json)
-2. [模型卡 · zai-org/GLM-5](https://huggingface.co/zai-org/GLM-5)

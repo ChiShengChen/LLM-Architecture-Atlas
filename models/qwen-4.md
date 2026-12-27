@@ -6,6 +6,17 @@
 
 三層 Gated DeltaNet 配一層 QSA，最多 512 個四詞元區塊。35B 主幹之外另有 20B n-gram 表和 2B MTP，殘差有四路。
 
+## 官方論文與程式
+
+- **模型卡**　[Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- **官方專案**　[QwenLM · Qwen4 與 3.8-Flash-Next 共用專案](https://github.com/QwenLM/Qwen4)
+- **原廠模型**　[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- **架構前作**　[Qwen3.8-Next · Qwen4 模型卡引用的設計報告](https://github.com/QwenLM/Qwen4/blob/main/tech_report.pdf)
+
+Qwen4 模型卡另引用 Qwen3.8-Next 架構報告，兩者分開列出。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/qwen-4.py)
+
 [![Qwen4 · 35B-A3B · 10 cycles · 512 sparse blocks](../diagrams/qwen-4.svg)](../diagrams/qwen-4.svg)
 
 ## 適合與限制
@@ -46,8 +57,7 @@ python examples/qwen-4.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [Qwen/Qwen4-35B-A3B / config.json](https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/main/config.json)
-2. [模型卡 · Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
-3. [huggingface.co · qwen4](https://huggingface.co/blog/qwen4)
+2. [huggingface.co · qwen4](https://huggingface.co/blog/qwen4)

@@ -6,6 +6,14 @@
 
 將原本每四層一次的全域注意力改成以小區塊為單位的稀疏注意力，並加入 n-gram 記憶及門控殘差。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[On the Design of Qwen3.8-Next Architecture: Evaluation, Efficiency, and Training Stability](https://github.com/QwenLM/Qwen4/blob/main/tech_report.pdf)
+- **官方專案**　[QwenLM · Qwen4 與 3.8-Flash-Next 共用專案](https://github.com/QwenLM/Qwen4)
+- **原廠模型**　[Qwen/Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/qwen-38.py)
+
 [![Qwen3.8 Flash Next · Sparse micro-block lookup](../diagrams/qwen-38.svg)](../diagrams/qwen-38.svg)
 
 ## 適合與限制
@@ -45,7 +53,6 @@ python examples/qwen-38.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [Qwen/Qwen3.8-Flash-Next / config.json](https://huggingface.co/Qwen/Qwen3.8-Flash-Next/blob/main/config.json)
-2. [模型卡 · Qwen/Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next)

@@ -67,12 +67,12 @@ class Sheet:
         self.text(44,129,m["name"],53,700,INK,limit=1088)
         self.rect(48,161,1084,100,14,MILK)
         if self.open:
-            typ = "REPEATED PART" if self.kind == "subloop" else ("ENC + DEC" if self.kind=="seq" else "DEPTH")
+            typ = "DEPTH SCHEDULE" if self.kind == "subloop" else ("ENC + DEC" if self.kind=="seq" else "DEPTH")
             items = [(typ,depth(m)),("MODEL WIDTH",size(c.get("width"))),
                      ("VOCAB ROWS",size(c.get("vocab"))),
                      ("REPORTED CTX" if m.get("limit_type") else "POSITION FIELD",size(c.get('limit')))]
         else:
-            items = [("EVIDENCE","System view"),("WEIGHTS","Closed"),("LAYER COUNT","Undisclosed"),("REPORTED CTX",size(c.get('limit')))]
+            items = [("EVIDENCE","System view"),("WEIGHTS","Beta unverified" if m["id"]=="grok-2" else "Closed"),("LAYER COUNT","Undisclosed"),("REPORTED CTX",size(c.get('limit')))]
         for j,(lab,value) in enumerate(items):
             x = 72+j*270
             if j:
@@ -136,7 +136,7 @@ class Sheet:
         elif k=="subloop":
             node("Segment input")
             node("Sparse read + local KV","deep")
-            node("Shared computation","focus")
+            node("MoE  ·  8 of 256 + 1 shared","focus")
             node("Segment output")
         elif k in {"csa","qsa","kda","kdsa","muse"}:
             merge={"csa":"mHC  ·  4 streams","qsa":"Gated residual","kda":"AttnRes","kdsa":"AttnRes","muse":"Gated residual"}[k]
@@ -163,7 +163,7 @@ class Sheet:
         if k=="seq":
             tag="Dual stack   /   "+depth(self.m)
         elif k=="subloop":
-            tag="Disclosed segment only"
+            tag="Shared stack   ×   28"
         elif k=="nemotron":
             tag="First 7 of 52 operations"
         elif k=="ced":
@@ -214,7 +214,7 @@ class Sheet:
         if k=="enc" and n!="albert":
             embed = "Tokens + positions"
         if k=="subloop":
-            embed,head="Earlier computation","Remaining computation"
+            embed,head="26 × prelude","24 × coda → LM head"
         if k=="ssm" and n=="mamba-2":
             head="RMSNorm → LM head"
         if n=="bart":
@@ -224,7 +224,7 @@ class Sheet:
         else:
             self.node(x,390,390,head,"deep")
         self.node(x,1050,385,embed)
-        self.node(x,1134,385,"Model input" if k=="subloop" else "Source tokens" if k=="seq" else ("Masked tokens" if k in {"diffusion","enc"} else ("Text + media" if n in VISION else "Input tokens")),"tag")
+        self.node(x,1134,385,"Tokens + media" if k=="subloop" else "Source tokens" if k=="seq" else ("Masked tokens" if k in {"diffusion","enc"} else ("Text + media" if n in VISION else "Input tokens")),"tag")
         if c.get("passes") or k=="diffusion":
             full = k=="loop"
             by = 407 if full else 511
@@ -289,7 +289,7 @@ class Sheet:
         main = m["feature"]
         self.text(669,892,main,23,700,INK,limit=437)
         if k=="subloop":
-            notes=[("Part","Shared segment only"),("Passes","2 × 28 layers"),("Cache","Sparse + local"),("Other sizes","Undisclosed"),("Total depth","Undisclosed")]
+            notes=[("Shared stack","28 layers × 2"),("Query heads","64"),("KV latent","512"),("Index budget","2,048"),("Loop window","128")]
         else:
             if c.get("q"):
                 hv = heads(m)

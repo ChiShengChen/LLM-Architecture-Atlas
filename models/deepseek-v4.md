@@ -6,6 +6,14 @@
 
 CSA 從壓縮摘要中選擇，HCA 使用更強壓縮，搭配近距滑窗。殘差為四路 mHC，前三層另有雜湊路由。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence](https://arxiv.org/abs/2606.19348)
+- **模型實作**　[DeepSeek · V4 Pro inference/model.py](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/blob/main/inference/model.py)
+- **原廠模型**　[deepseek-ai/DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/deepseek-v4.py)
+
 [![DeepSeek-V4 Pro · 4-stream mHC · window 128](../diagrams/deepseek-v4.svg)](../diagrams/deepseek-v4.svg)
 
 ## 適合與限制
@@ -46,7 +54,6 @@ python examples/deepseek-v4.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [deepseek-ai/DeepSeek-V4-Pro / config.json](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/blob/main/config.json)
-2. [模型卡 · deepseek-ai/DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)

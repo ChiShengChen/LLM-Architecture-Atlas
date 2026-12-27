@@ -6,6 +6,17 @@
 
 主幹仍可對到 61 層與 256 選 8。模型卡區分思考和非思考用法，模式切換在輸入模板表達。
 
+## 官方論文與程式
+
+- **模型卡**　[DeepSeek-V3.1](https://huggingface.co/deepseek-ai/DeepSeek-V3.1)
+- **模型實作**　[DeepSeek · V3 inference/model.py](https://github.com/deepseek-ai/DeepSeek-V3/blob/main/inference/model.py)
+- **原廠模型**　[deepseek-ai/DeepSeek-V3.1](https://huggingface.co/deepseek-ai/DeepSeek-V3.1)
+- **基座論文**　[DeepSeek-V3 Technical Report](https://arxiv.org/abs/2412.19437)
+
+發布方明示與 V3 共用結構，並指向 V3 的推論程式。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/deepseek-v31.py)
+
 [![DeepSeek-V3.1 · Hybrid thinking modes](../diagrams/deepseek-v31.svg)](../diagrams/deepseek-v31.svg)
 
 ## 適合與限制
@@ -45,7 +56,6 @@ python examples/deepseek-v31.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [deepseek-ai/DeepSeek-V3.1 / config.json](https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/main/config.json)
-2. [模型卡 · deepseek-ai/DeepSeek-V3.1](https://huggingface.co/deepseek-ai/DeepSeek-V3.1)

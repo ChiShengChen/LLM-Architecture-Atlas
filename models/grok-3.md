@@ -6,6 +6,15 @@
 
 發布時提供針對較難題目的思考選項。搜尋與求解應視為不同實驗條件。
 
+## 官方論文與程式
+
+- **版本公告**　[Grok 3 Beta · 發布說明](https://x.ai/news/grok-3)
+- **Python SDK**　[xAI · xai-sdk-python](https://github.com/xai-org/xai-sdk-python)
+
+此連結是供應商的用戶端程式。模型內部實作未附，歷史端點也可能已停用。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/grok-3.py)
+
 [![Grok 3 Beta · Reasoning modes](../diagrams/grok-3.svg)](../diagrams/grok-3.svg)
 
 ## 適合與限制
@@ -30,7 +39,3 @@ python examples/grok-3.py
 [入口及斷言](../examples/grok-3.py) · [離線檢查與 API 程式](../atlas/interfaces.py)
 
 預設只用合成範例檢查驗收器能接受正例、拒絕反例。這些資料不是供應商回覆。
-
-## 查核來源
-
-1. [x.ai · grok 3](https://x.ai/news/grok-3)

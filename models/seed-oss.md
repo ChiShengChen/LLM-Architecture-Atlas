@@ -6,6 +6,14 @@
 
 設定把 80 個查詢頭映射到 8 組 KV，位置欄位為 524,288。此處選用基座而非聊天版。
 
+## 官方論文與程式
+
+- **模型卡**　[Seed-OSS · 36B Base](https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Base)
+- **官方專案**　[ByteDance Seed · seed-oss](https://github.com/ByteDance-Seed/seed-oss)
+- **原廠模型**　[ByteDance-Seed/Seed-OSS-36B-Base](https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Base)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/seed-oss.py)
+
 [![Seed-OSS · 36B Base · 80 Q heads · 8 KV heads](../diagrams/seed-oss.svg)](../diagrams/seed-oss.svg)
 
 ## 適合與限制
@@ -42,6 +50,6 @@ python examples/seed-oss.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [ByteDance-Seed/Seed-OSS-36B-Base / config.json](https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Base/blob/main/config.json)

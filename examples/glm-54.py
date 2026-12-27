@@ -1,5 +1,5 @@
-"""Run from any directory. GLM-5.4 / 28 shared layers · 2 passes.
-以單一區塊呼叫兩遍測試權重共享。內部 FFN 使用示例值，沒有重現第二輪的跨輪 KV 重用，未知規格保持空白。
+"""Run from any directory. GLM-5.4 / 78 layers · 106 visits.
+以單一稀疏區塊呼叫兩遍測試權重共享。完整深度由設定計算，縮小版未執行前後段及跨輪 KV 重用。 非文字輸入只用三個合成特徵，不含真實感知塔。 保留 top-8，候選專家池縮到 16 個，使用簡化 softmax 路由。
 """
 import sys
 from pathlib import Path
@@ -15,6 +15,7 @@ def experiment(seed=7):
     assert result["output"] == [1, 12, 67]
     assert result["earlier_logit_change"] < 1e-5
     assert result["stack_calls"] == 2 * result["unique_blocks"]
+    assert result["tiny_router"]["top"] == 8
     return result
 
 

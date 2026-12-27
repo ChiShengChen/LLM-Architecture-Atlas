@@ -6,6 +6,15 @@
 
 先把子層輸出加回主幹，再做 LayerNorm。檢查第一個位置時，右側字詞必須完全不可見。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Improving Language Understanding by Generative Pre-Training](https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf)
+- **模型實作**　[OpenAI · train.py](https://github.com/openai/finetune-transformer-lm/blob/master/train.py)
+- **轉換／託管權重**　[openai-community/openai-gpt](https://huggingface.co/openai-community/openai-gpt)
+- **官方專案**　[OpenAI · finetune-transformer-lm](https://github.com/openai/finetune-transformer-lm)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/gpt-1.py)
+
 [![GPT-1 · 12-layer causal decoder](../diagrams/gpt-1.svg)](../diagrams/gpt-1.svg)
 
 ## 適合與限制
@@ -42,8 +51,6 @@ python examples/gpt-1.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [openai-community/openai-gpt / config.json](https://huggingface.co/openai-community/openai-gpt/blob/main/config.json)
-2. [cdn.openai.com · language_understanding_paper.pdf](https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf)
-3. [github.com · finetune transformer lm](https://github.com/openai/finetune-transformer-lm)

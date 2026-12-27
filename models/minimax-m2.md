@@ -6,6 +6,14 @@
 
 每頭 128 個通道只有 64 個做旋轉。模型以 48 個查詢頭及 8 個 KV 頭配合稀疏 FFN。
 
+## 官方論文與程式
+
+- **版本公告**　[MiniMax M2 & Agent](https://www.minimax.io/news/minimax-m2)
+- **官方專案**　[MiniMax · M2 部署專案](https://github.com/MiniMax-AI/MiniMax-M2)
+- **原廠模型**　[MiniMaxAI/MiniMax-M2](https://huggingface.co/MiniMaxAI/MiniMax-M2)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/minimax-m2.py)
+
 [![MiniMax M2 · 256-way routing · 8 active](../diagrams/minimax-m2.svg)](../diagrams/minimax-m2.svg)
 
 ## 適合與限制
@@ -44,7 +52,6 @@ python examples/minimax-m2.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [MiniMaxAI/MiniMax-M2 / config.json](https://huggingface.co/MiniMaxAI/MiniMax-M2/blob/main/config.json)
-2. [模型卡 · MiniMaxAI/MiniMax-M2](https://huggingface.co/MiniMaxAI/MiniMax-M2)

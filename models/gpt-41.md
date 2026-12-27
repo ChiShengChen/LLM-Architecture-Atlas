@@ -6,6 +6,15 @@
 
 原廠以約一百萬詞元的長輸入、寫程式及指令遵循為重點。評估可把修改要求與來源分散放置。
 
+## 官方論文與程式
+
+- **版本公告**　[GPT-4.1 · 發布說明](https://openai.com/index/gpt-4-1/)
+- **Python SDK**　[OpenAI · openai-python](https://github.com/openai/openai-python)
+
+此連結是供應商的用戶端程式。模型內部實作未附，歷史端點也可能已停用。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/gpt-41.py)
+
 [![GPT-4.1 · Long-context coding](../diagrams/gpt-41.svg)](../diagrams/gpt-41.svg)
 
 ## 適合與限制
@@ -34,7 +43,3 @@ python examples/gpt-41.py
 [入口及斷言](../examples/gpt-41.py) · [離線檢查與 API 程式](../atlas/interfaces.py)
 
 預設只用合成範例檢查驗收器能接受正例、拒絕反例。這些資料不是供應商回覆。
-
-## 查核來源
-
-1. [openai.com · gpt 4 1](https://openai.com/index/gpt-4-1/)

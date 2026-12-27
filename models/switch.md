@@ -6,6 +6,14 @@
 
 編碼及解碼各有六個稀疏前饋層。路由器只選一個專家，並乘上該專家機率。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity](https://arxiv.org/abs/2101.03961)
+- **部分實作**　[Mesh TensorFlow · moe.py / Switch 路由](https://github.com/tensorflow/mesh/blob/master/mesh_tensorflow/transformer/moe.py)
+- **原廠模型**　[google/switch-base-8](https://huggingface.co/google/switch-base-8)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/switch.py)
+
 [![Switch Base · 8 experts · Top-1 every other FFN](../diagrams/switch.svg)](../diagrams/switch.svg)
 
 ## 適合與限制
@@ -43,7 +51,6 @@ python examples/switch.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [google/switch-base-8 / config.json](https://huggingface.co/google/switch-base-8/blob/main/config.json)
-2. [arXiv · 2101.03961](https://arxiv.org/pdf/2101.03961)

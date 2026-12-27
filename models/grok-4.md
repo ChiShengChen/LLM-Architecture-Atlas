@@ -6,6 +6,15 @@
 
 將搜尋結果和程式計算納入回答工作流。保留工具是否啟用、查詢時間和證據版本。
 
+## 官方論文與程式
+
+- **模型卡**　[Grok 4 · Model Card](https://spacexsi.com/safety/model-cards/grok-4)
+- **Python SDK**　[xAI · xai-sdk-python](https://github.com/xai-org/xai-sdk-python)
+
+此連結是供應商的用戶端程式。模型內部實作未附，歷史端點也可能已停用。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/grok-4.py)
+
 [![Grok 4 · Search and computation](../diagrams/grok-4.svg)](../diagrams/grok-4.svg)
 
 ## 適合與限制
@@ -31,6 +40,6 @@ python examples/grok-4.py
 
 預設只用合成範例檢查驗收器能接受正例、拒絕反例。這些資料不是供應商回覆。
 
-## 查核來源
+## 其他查核來源
 
 1. [x.ai · grok 4](https://x.ai/news/grok-4)

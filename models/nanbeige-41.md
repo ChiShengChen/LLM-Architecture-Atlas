@@ -6,6 +6,14 @@
 
 保留作 4.2 的對照。此版是 32 層、2,560 維，20 個查詢頭共用 4 組 KV。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Nanbeige4.1-3B: A Small General Model that Reasons, Aligns, and Acts](https://arxiv.org/abs/2602.13367)
+- **使用範例**　[Nanbeige · Quickstart](https://huggingface.co/Nanbeige/Nanbeige4.1-3B#quickstart)
+- **原廠模型**　[Nanbeige/Nanbeige4.1-3B](https://huggingface.co/Nanbeige/Nanbeige4.1-3B)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/nanbeige-41.py)
+
 [![Nanbeige 4.1 · 3B · 32 distinct decoder layers](../diagrams/nanbeige-41.svg)](../diagrams/nanbeige-41.svg)
 
 ## 適合與限制
@@ -42,7 +50,6 @@ python examples/nanbeige-41.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [Nanbeige/Nanbeige4.1-3B / config.json](https://huggingface.co/Nanbeige/Nanbeige4.1-3B/blob/main/config.json)
-2. [模型卡 · Nanbeige/Nanbeige4.1-3B](https://huggingface.co/Nanbeige/Nanbeige4.1-3B)

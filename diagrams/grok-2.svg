@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1180" height="1280" viewBox="0 0 1180 1280" role="img" aria-labelledby="title desc">
-<title id="title">Grok-2 Beta</title><desc id="desc">以問答和資訊歸納為觀察點，保留當時的 Beta 名稱，不沿用 Grok-1 的八專家圖。</desc>
+<title id="title">Grok-2 Beta</title><desc id="desc">此處記錄 Grok-2 Beta 發布時提供的問答和資訊歸納服務。xAI 後來另釋出 Grok 2 權重，兩者是否為完全相同的檢查點未確認。</desc>
 <rect x="0" y="0" width="1180" height="1280" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2" stroke-dasharray="none"/>
 <rect x="0" y="0" width="1180" height="10" rx="0" fill="#51479C" stroke="none" stroke-width="2" stroke-dasharray="none"/>
 <text x="48" y="56" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="17.00" fill="#51479C" letter-spacing="2">LLM   /   ARCHITECTURE ATLAS</text>
@@ -10,7 +10,7 @@
 <text x="72" y="235" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="28.00" fill="#112E3B" letter-spacing="0">System view</text>
 <polyline points="320,182 320,239" fill="none" stroke="#D7E2E4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="342" y="196" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="15.00" fill="#45616C" letter-spacing="1.2">WEIGHTS</text>
-<text x="342" y="235" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="28.00" fill="#112E3B" letter-spacing="0">Closed</text>
+<text x="342" y="235" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="26.79" fill="#112E3B" letter-spacing="0">Beta unverified</text>
 <polyline points="590,182 590,239" fill="none" stroke="#D7E2E4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="612" y="196" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="15.00" fill="#45616C" letter-spacing="1.2">LAYER COUNT</text>
 <text x="612" y="235" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="28.00" fill="#112E3B" letter-spacing="0">Undisclosed</text>

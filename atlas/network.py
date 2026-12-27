@@ -212,5 +212,7 @@ def exercise(m, seed=7, length=12):
     if "kv" in c and "head" in c:
         report["reference_KV_bytes_1_call_512_tokens_fp16"] = kv_bytes(c, 512)
     if c.get("passes"):
-        report["reference_shared_segment_visits"] = c.get("layers",c.get("repeated"))*net.passes
+        report["reference_shared_segment_visits"] = c.get("repeated", c.get("layers"))*net.passes
+        if "repeated" in c:
+            report["reference_total_visits"] = c["prefix"] + report["reference_shared_segment_visits"] + c["suffix"]
     return report

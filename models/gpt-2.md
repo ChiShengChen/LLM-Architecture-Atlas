@@ -6,6 +6,14 @@
 
 對照 GPT-1，LayerNorm 移到兩個子層的入口，堆疊頂部另有一次 LayerNorm。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Language Models are Unsupervised Multitask Learners](https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf)
+- **模型實作**　[OpenAI · src/model.py](https://github.com/openai/gpt-2/blob/master/src/model.py)
+- **轉換／託管權重**　[openai-community/gpt2](https://huggingface.co/openai-community/gpt2)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/gpt-2.py)
+
 [![GPT-2 · small · Pre-LN and final LayerNorm](../diagrams/gpt-2.svg)](../diagrams/gpt-2.svg)
 
 ## 適合與限制
@@ -42,8 +50,6 @@ python examples/gpt-2.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [openai-community/gpt2 / config.json](https://huggingface.co/openai-community/gpt2/blob/main/config.json)
-2. [cdn.openai.com · language_models_are_unsupervised_multitask_learners.pdf](https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf)
-3. [github.com · model.py](https://github.com/openai/gpt-2/blob/master/src/model.py)

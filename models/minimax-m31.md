@@ -6,6 +6,18 @@
 
 M3 開頭的三個完整注意力層在此改用稀疏注意力。FFN 的前三層仍然是稠密路徑，兩個排程不同。
 
+## 官方論文與程式
+
+- **技術文章**　[MiniMax M3.1 Flash · Redefining Agent Performance and Cost](https://www.minimax.io/blog/minimax-m31f)
+- **部分實作**　[MiniMax · MSA 稀疏注意力核心](https://github.com/MiniMax-AI/MSA)
+- **原廠模型**　[MiniMaxAI/MiniMax-M3.1-Flash](https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash)
+- **方法論文**　[MiniMax Sparse Attention](https://arxiv.org/abs/2606.13392)
+- **部分實作**　[MiniMax · M3.1 Flash 影像預處理](https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash/blob/main/image_processor.py)
+
+MSA 連結涵蓋注意力核心。版本差異與部署需求請對照 3.1 Flash 文件。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/minimax-m31.py)
+
 [![MiniMax M3.1 Flash · Sparse attention in all 60](../diagrams/minimax-m31.svg)](../diagrams/minimax-m31.svg)
 
 ## 適合與限制
@@ -46,7 +58,6 @@ python examples/minimax-m31.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [MiniMaxAI/MiniMax-M3.1-Flash / config.json](https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash/blob/main/config.json)
-2. [模型卡 · MiniMaxAI/MiniMax-M3.1-Flash](https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash)

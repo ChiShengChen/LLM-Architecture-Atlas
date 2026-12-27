@@ -6,6 +6,14 @@
 
 同一組 22 層依序走兩趟，每趟末尾都做 RMSNorm。48 個查詢頭各寬 128，主線只有 3,072 維。3B 是非嵌入參數口徑。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Nanbeige4.2-3B: Unlocking Agentic Capabilities in a Compact Model](https://arxiv.org/abs/2607.22083)
+- **模型實作**　[Nanbeige · modeling_nanbeige.py](https://huggingface.co/Nanbeige/Nanbeige4.2-3B/blob/main/modeling_nanbeige.py)
+- **原廠模型**　[Nanbeige/Nanbeige4.2-3B](https://huggingface.co/Nanbeige/Nanbeige4.2-3B)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/nanbeige-42.py)
+
 [![Nanbeige 4.2 · 3B · 22 distinct layers · 44 visits](../diagrams/nanbeige-42.svg)](../diagrams/nanbeige-42.svg)
 
 ## 適合與限制
@@ -45,9 +53,6 @@ python examples/nanbeige-42.py
 
 完整深度的[權重共享實驗](../labs/loop_depth.py)會驗證 44 次呼叫、前向等價和反向梯度相加。[推導與結果](../docs/survey.md#loop)
 
-## 查核來源
+## 其他查核來源
 
 1. [Nanbeige/Nanbeige4.2-3B / config.json](https://huggingface.co/Nanbeige/Nanbeige4.2-3B/blob/main/config.json)
-2. [模型卡 · Nanbeige/Nanbeige4.2-3B](https://huggingface.co/Nanbeige/Nanbeige4.2-3B)
-3. [Nanbeige/Nanbeige4.2-3B / modeling_nanbeige.py](https://huggingface.co/Nanbeige/Nanbeige4.2-3B/blob/main/modeling_nanbeige.py)
-4. [arXiv · 2607.22083](https://arxiv.org/abs/2607.22083)

@@ -6,6 +6,15 @@
 
 技術報告揭露 Transformer 式預測與多模態輸入，刻意省略模型尺寸和內部配置。圖保留單一未知核心。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[GPT-4 Technical Report](https://arxiv.org/abs/2303.08774)
+- **Python SDK**　[OpenAI · openai-python](https://github.com/openai/openai-python)
+
+此連結是供應商的用戶端程式。模型內部實作未附，歷史端點也可能已停用。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/gpt-4.py)
+
 [![GPT-4 · Multimodal Transformer](../diagrams/gpt-4.svg)](../diagrams/gpt-4.svg)
 
 ## 適合與限制
@@ -30,7 +39,3 @@ python examples/gpt-4.py
 [入口及斷言](../examples/gpt-4.py) · [離線檢查與 API 程式](../atlas/interfaces.py)
 
 預設只用合成範例檢查驗收器能接受正例、拒絕反例。這些資料不是供應商回覆。
-
-## 查核來源
-
-1. [arXiv · 2303.08774](https://arxiv.org/pdf/2303.08774)

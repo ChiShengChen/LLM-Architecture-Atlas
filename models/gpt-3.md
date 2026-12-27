@@ -6,6 +6,16 @@
 
 論文表 2.1 指定 96 層與 96 頭。稠密和局部帶狀注意力交替，未假定局部帶寬。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Language Models are Few-Shot Learners](https://arxiv.org/abs/2005.14165)
+- **Python SDK**　[OpenAI · openai-python](https://github.com/openai/openai-python)
+- **實驗材料**　[OpenAI · GPT-3 評測資料及語料統計](https://github.com/openai/gpt-3)
+
+原廠專案附研究資料與統計。SDK 僅示範用戶端，175B 模型本體未附。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/gpt-3.py)
+
 [![GPT-3 · 175B · Dense and local layers](../diagrams/gpt-3.svg)](../diagrams/gpt-3.svg)
 
 ## 適合與限制
@@ -40,7 +50,3 @@ python examples/gpt-3.py
 [入口及斷言](../examples/gpt-3.py) · [小型主幹](../atlas/network.py) · [注意力、遞迴與專家實作](../atlas/layers.py)
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
-
-## 查核來源
-
-1. [arXiv · 2005.14165](https://arxiv.org/pdf/2005.14165)

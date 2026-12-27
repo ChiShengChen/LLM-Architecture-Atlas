@@ -6,6 +6,14 @@
 
 每八層有一層注意力，每隔一層以 MoE 取代稠密 FFN。兩個週期須分開計數。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Jamba: A Hybrid Transformer-Mamba Language Model](https://arxiv.org/abs/2403.19887)
+- **模型實作**　[AI21 Labs · modeling_jamba.py](https://huggingface.co/ai21labs/Jamba-v0.1/blob/main/modeling_jamba.py)
+- **原廠模型**　[ai21labs/Jamba-v0.1](https://huggingface.co/ai21labs/Jamba-v0.1)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/jamba.py)
+
 [![Jamba · v0.1 · 4 attention + 28 Mamba](../diagrams/jamba.svg)](../diagrams/jamba.svg)
 
 ## 適合與限制
@@ -44,7 +52,6 @@ python examples/jamba.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [ai21labs/Jamba-v0.1 / config.json](https://huggingface.co/ai21labs/Jamba-v0.1/blob/main/config.json)
-2. [arXiv · 2403.19887](https://arxiv.org/abs/2403.19887)

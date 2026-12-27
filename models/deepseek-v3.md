@@ -6,6 +6,14 @@
 
 前三層用稠密 FFN，後續從 256 個專家選 8 個再加 1 個共享專家。多 token 預測是額外訓練目標。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[DeepSeek-V3 Technical Report](https://arxiv.org/abs/2412.19437)
+- **模型實作**　[DeepSeek · V3 inference/model.py](https://github.com/deepseek-ai/DeepSeek-V3/blob/main/inference/model.py)
+- **原廠模型**　[deepseek-ai/DeepSeek-V3](https://huggingface.co/deepseek-ai/DeepSeek-V3)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/deepseek-v3.py)
+
 [![DeepSeek-V3 · 3 dense then 58 routed](../diagrams/deepseek-v3.svg)](../diagrams/deepseek-v3.svg)
 
 ## 適合與限制
@@ -46,7 +54,6 @@ python examples/deepseek-v3.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [deepseek-ai/DeepSeek-V3 / config.json](https://huggingface.co/deepseek-ai/DeepSeek-V3/blob/main/config.json)
-2. [arXiv · 2412.19437](https://arxiv.org/abs/2412.19437)

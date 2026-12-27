@@ -6,6 +6,14 @@
 
 Flash 增至 92 層和 5,632 維，仍為 512 選 10。專家潛在維度增到 1,536，索引候選數仍是 2,048。
 
+## 官方論文與程式
+
+- **模型卡**　[Mistral 5 Flash Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview)
+- **模型實作**　[Mistral · NemoChonk Preview 專用 vLLM 分支](https://github.com/mistral/Mistral5-NemoChonk-Preview)
+- **原廠模型**　[mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/mistral-5-flash.py)
+
 [![Mistral 5 Flash Preview · 1,536-wide expert bottleneck](../diagrams/mistral-5-flash.svg)](../diagrams/mistral-5-flash.svg)
 
 ## 適合與限制
@@ -48,7 +56,7 @@ python examples/mistral-5-flash.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [mistralai/NemoChonk-Flash-422B-A24B-Preview / params.json](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/blob/main/params.json)
 2. [mistral.ai · mistral 5](https://mistral.ai/news/mistral-5/)

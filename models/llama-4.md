@@ -6,6 +6,14 @@
 
 文字和影像早期融合，局部旋轉層與不套 RoPE 的全域層交錯。10M 是官方宣稱上限，形狀參照轉換設定。
 
+## 官方論文與程式
+
+- **模型卡**　[Llama 4 Scout · 17B-16E](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E)
+- **模型實作**　[Meta · Llama 4 / model.py](https://github.com/meta-llama/llama-models/blob/main/models/llama4/model.py)
+- **原廠模型**　[meta-llama/Llama-4-Scout-17B-16E](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/llama-4.py)
+
 [![Llama 4 Scout · 17B-16E · Early fusion · 1 of 16](../diagrams/llama-4.svg)](../diagrams/llama-4.svg)
 
 ## 適合與限制
@@ -47,8 +55,7 @@ python examples/llama-4.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [mlx-community/Llama-4-Scout-17B-16E-4bit / config.json](https://huggingface.co/mlx-community/Llama-4-Scout-17B-16E-4bit/blob/main/config.json)
 2. [ai.meta.com · llama 4 multimodal intelligence](https://ai.meta.com/blog/llama-4-multimodal-intelligence)
-3. [模型卡 · meta-llama/Llama-4-Scout-17B-16E](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E)

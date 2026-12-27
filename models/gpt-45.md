@@ -6,6 +6,15 @@
 
 這次發表著重擴大非監督學習和自然對話，可以用保留事實的改寫測試語氣控制。
 
+## 官方論文與程式
+
+- **系統卡**　[GPT-4.5 system card](https://openai.com/index/gpt-4-5-system-card/)
+- **Python SDK**　[OpenAI · openai-python](https://github.com/openai/openai-python)
+
+此連結是供應商的用戶端程式。模型內部實作未附，歷史端點也可能已停用。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/gpt-45.py)
+
 [![GPT-4.5 · Broad pretraining](../diagrams/gpt-45.svg)](../diagrams/gpt-45.svg)
 
 ## 適合與限制
@@ -31,6 +40,6 @@ python examples/gpt-45.py
 
 預設只用合成範例檢查驗收器能接受正例、拒絕反例。這些資料不是供應商回覆。
 
-## 查核來源
+## 其他查核來源
 
 1. [openai.com · introducing gpt 4 5](https://openai.com/index/introducing-gpt-4-5/)

@@ -6,6 +6,14 @@
 
 十層使用短程門控卷積，其餘六層使用分組注意力，混合次序依 full_attn_idxs 決定。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[LFM2 Technical Report](https://arxiv.org/abs/2511.23404)
+- **訓練框架**　[Liquid AI · liquid-finetune](https://github.com/Liquid4All/liquid-finetune)
+- **原廠模型**　[LiquidAI/LFM2-1.2B](https://huggingface.co/LiquidAI/LFM2-1.2B)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/lfm-2.py)
+
 [![LFM2 · 1.2B · 10 short conv + 6 attention](../diagrams/lfm-2.svg)](../diagrams/lfm-2.svg)
 
 ## 適合與限制
@@ -41,7 +49,6 @@ python examples/lfm-2.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [LiquidAI/LFM2-1.2B / config.json](https://huggingface.co/LiquidAI/LFM2-1.2B/blob/main/config.json)
-2. [模型卡 · LiquidAI/LFM2-1.2B](https://huggingface.co/LiquidAI/LFM2-1.2B)

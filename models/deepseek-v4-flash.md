@@ -6,6 +6,14 @@
 
 與 V4 Pro 保留相同類型的壓縮注意力，主幹縮為 43 層，候選位置上限 512，專家庫縮到 256 個。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence](https://arxiv.org/abs/2606.19348)
+- **模型實作**　[DeepSeek · V4 Flash inference/model.py](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/main/inference/model.py)
+- **原廠模型**　[deepseek-ai/DeepSeek-V4-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/deepseek-v4-flash.py)
+
 [![DeepSeek-V4 Flash · 43 blocks · 512 candidates](../diagrams/deepseek-v4-flash.svg)](../diagrams/deepseek-v4-flash.svg)
 
 ## 適合與限制
@@ -46,7 +54,6 @@ python examples/deepseek-v4-flash.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [deepseek-ai/DeepSeek-V4-Flash / config.json](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/main/config.json)
-2. [模型卡 · deepseek-ai/DeepSeek-V4-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash)

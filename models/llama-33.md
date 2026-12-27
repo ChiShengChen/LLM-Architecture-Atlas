@@ -6,6 +6,17 @@
 
 保留 80 層的 70B 級結構，選取指令版本以區分主幹形狀、詞表與聊天格式。
 
+## 官方論文與程式
+
+- **模型卡**　[Llama 3.3 · 70B Instruct](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct)
+- **模型實作**　[Meta · Llama 3 系列 / model.py](https://github.com/meta-llama/llama-models/blob/main/models/llama3/model.py)
+- **原廠模型**　[meta-llama/Llama-3.3-70B-Instruct](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct)
+- **家族論文**　[The Llama 3 Herd of Models](https://arxiv.org/abs/2407.21783)
+
+此版以模型卡為準，所列家族論文早於 3.3。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/llama-33.py)
+
 [![Llama 3.3 · 70B Instruct · 70B instruction checkpoint](../diagrams/llama-33.svg)](../diagrams/llama-33.svg)
 
 ## 適合與限制
@@ -44,7 +55,6 @@ python examples/llama-33.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [unsloth/Llama-3.3-70B-Instruct / config.json](https://huggingface.co/unsloth/Llama-3.3-70B-Instruct/blob/main/config.json)
-2. [模型卡 · meta-llama/Llama-3.3-70B-Instruct](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct)

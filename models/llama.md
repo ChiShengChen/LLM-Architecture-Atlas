@@ -6,6 +6,16 @@
 
 每層做兩次 RMSNorm，旋轉查詢與鍵，再以 SiLU 門乘上另一支線性投影。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[LLaMA: Open and Efficient Foundation Language Models](https://arxiv.org/abs/2302.13971)
+- **模型實作**　[Meta · llama_v1 / model.py](https://github.com/meta-llama/llama/blob/llama_v1/llama/model.py)
+- **原廠索引**　[Meta · README 末段的原版分支說明](https://github.com/meta-llama/llama)
+
+連結指到最初版本的分支。主分支後來已改為 Llama 2。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/llama.py)
+
 [![LLaMA · 7B · RMSNorm plus gated FFN](../diagrams/llama.svg)](../diagrams/llama.svg)
 
 ## 適合與限制
@@ -41,8 +51,3 @@ python examples/llama.py
 [入口及斷言](../examples/llama.py) · [小型主幹](../atlas/network.py) · [注意力、遞迴與專家實作](../atlas/layers.py)
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
-
-## 查核來源
-
-1. [arXiv · 2302.13971](https://arxiv.org/pdf/2302.13971)
-2. [github.com · llama](https://github.com/meta-llama/llama)

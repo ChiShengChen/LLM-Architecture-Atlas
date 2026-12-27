@@ -6,6 +6,16 @@
 
 DevDay 公布的 128K 版本能接收多份文件，適合測試證據的位置與順序。
 
+## 官方論文與程式
+
+- **版本公告**　[GPT-4 Turbo · 發布說明](https://openai.com/index/new-models-and-developer-products-announced-at-devday/)
+- **Python SDK**　[OpenAI · openai-python](https://github.com/openai/openai-python)
+- **家族論文**　[GPT-4 Technical Report](https://arxiv.org/abs/2303.08774)
+
+GPT-4 的報告可作背景，Turbo 的版本差異以公告為準。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/gpt-4-turbo.py)
+
 [![GPT-4 Turbo · Long-context API](../diagrams/gpt-4-turbo.svg)](../diagrams/gpt-4-turbo.svg)
 
 ## 適合與限制
@@ -34,7 +44,3 @@ python examples/gpt-4-turbo.py
 [入口及斷言](../examples/gpt-4-turbo.py) · [離線檢查與 API 程式](../atlas/interfaces.py)
 
 預設只用合成範例檢查驗收器能接受正例、拒絕反例。這些資料不是供應商回覆。
-
-## 查核來源
-
-1. [openai.com · new models and developer products announced at devday](https://openai.com/index/new-models-and-developer-products-announced-at-devday/)

@@ -6,6 +6,14 @@
 
 56 個查詢分成 8 組，每組 7 頭。這裡選的是原始 4K 版本。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Yi: Open Foundation Models by 01.AI](https://arxiv.org/abs/2403.04652)
+- **官方專案**　[01.AI · Yi](https://github.com/01-ai/Yi)
+- **原廠模型**　[01-ai/Yi-34B](https://huggingface.co/01-ai/Yi-34B)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/yi.py)
+
 [![Yi · 34B · 7 queries per KV group](../diagrams/yi.svg)](../diagrams/yi.svg)
 
 ## 適合與限制
@@ -42,7 +50,6 @@ python examples/yi.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [01-ai/Yi-34B / config.json](https://huggingface.co/01-ai/Yi-34B/blob/main/config.json)
-2. [模型卡 · 01-ai/Yi-34B](https://huggingface.co/01-ai/Yi-34B)

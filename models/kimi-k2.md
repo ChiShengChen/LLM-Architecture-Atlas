@@ -6,6 +6,14 @@
 
 K2 基座每層使用 64 個查詢頭，路由從 384 條候選分支選 8 個，另有共享專家。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Kimi K2: Open Agentic Intelligence](https://arxiv.org/abs/2507.20534)
+- **模型實作**　[Moonshot · modeling_deepseek.py](https://huggingface.co/moonshotai/Kimi-K2-Base/blob/main/modeling_deepseek.py)
+- **原廠模型**　[moonshotai/Kimi-K2-Base](https://huggingface.co/moonshotai/Kimi-K2-Base)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/kimi-k2.py)
+
 [![Kimi K2 · Base · 384-way expert bank](../diagrams/kimi-k2.svg)](../diagrams/kimi-k2.svg)
 
 ## 適合與限制
@@ -45,7 +53,6 @@ python examples/kimi-k2.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [moonshotai/Kimi-K2-Base / config.json](https://huggingface.co/moonshotai/Kimi-K2-Base/blob/main/config.json)
-2. [模型卡 · moonshotai/Kimi-K2-Base](https://huggingface.co/moonshotai/Kimi-K2-Base)

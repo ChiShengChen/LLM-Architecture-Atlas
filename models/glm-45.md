@@ -6,6 +6,14 @@
 
 前三層稠密，後續 160 選 8。注意力的 96 個頭各寬 128，投影總寬超過主幹。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[GLM-4.5: Agentic, Reasoning, and Coding (ARC) Foundation Models](https://arxiv.org/abs/2508.06471)
+- **官方專案**　[Z.ai · GLM-4.5](https://github.com/zai-org/GLM-4.5)
+- **原廠模型**　[zai-org/GLM-4.5](https://huggingface.co/zai-org/GLM-4.5)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/glm-45.py)
+
 [![GLM-4.5 · 96 Q heads · 8 KV heads](../diagrams/glm-45.svg)](../diagrams/glm-45.svg)
 
 ## 適合與限制
@@ -46,7 +54,6 @@ python examples/glm-45.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [zai-org/GLM-4.5 / config.json](https://huggingface.co/zai-org/GLM-4.5/blob/main/config.json)
-2. [模型卡 · zai-org/GLM-4.5](https://huggingface.co/zai-org/GLM-4.5)

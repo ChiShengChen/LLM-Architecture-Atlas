@@ -6,6 +6,16 @@
 
 前三層仍做完整注意力，之後用 MSA 選 128 個位置為單位的區塊。專家層也從第四層開始。
 
+## 官方論文與程式
+
+- **方法論文**　[MiniMax Sparse Attention](https://arxiv.org/abs/2606.13392)
+- **部分實作**　[MiniMax · MSA 稀疏注意力核心](https://github.com/MiniMax-AI/MSA)
+- **原廠模型**　[MiniMaxAI/MiniMax-M3](https://huggingface.co/MiniMaxAI/MiniMax-M3)
+
+方法論文與核心程式說明 MSA。完整模型的設定另見模型頁。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/minimax-m3.py)
+
 [![MiniMax M3 · 3 full then sparse attention](../diagrams/minimax-m3.svg)](../diagrams/minimax-m3.svg)
 
 ## 適合與限制
@@ -46,8 +56,7 @@ python examples/minimax-m3.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [MiniMaxAI/MiniMax-M3 / config.json](https://huggingface.co/MiniMaxAI/MiniMax-M3/blob/main/config.json)
-2. [模型卡 · MiniMaxAI/MiniMax-M3](https://huggingface.co/MiniMaxAI/MiniMax-M3)
-3. [模型卡 · MiniMaxAI/MiniMax-M3.1-Flash](https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash)
+2. [模型卡 · MiniMaxAI/MiniMax-M3.1-Flash](https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash)

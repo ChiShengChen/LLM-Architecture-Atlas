@@ -6,6 +6,14 @@
 
 本尺寸開啟 multi_query 與 parallel_attn，71 個查詢頭共讀一個鍵值頭。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[The Falcon Series of Open Language Models](https://arxiv.org/abs/2311.16867)
+- **模型實作**　[TII · modeling_falcon.py](https://huggingface.co/tiiuae/falcon-7b/blob/main/modeling_falcon.py)
+- **原廠模型**　[tiiuae/falcon-7b](https://huggingface.co/tiiuae/falcon-7b)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/falcon.py)
+
 [![Falcon · 7B · 71 query heads · one KV](../diagrams/falcon.svg)](../diagrams/falcon.svg)
 
 ## 適合與限制
@@ -41,7 +49,6 @@ python examples/falcon.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [tiiuae/falcon-7b / config.json](https://huggingface.co/tiiuae/falcon-7b/blob/main/config.json)
-2. [模型卡 · tiiuae/falcon-7b](https://huggingface.co/tiiuae/falcon-7b)

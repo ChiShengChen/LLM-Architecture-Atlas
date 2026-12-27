@@ -6,6 +6,16 @@
 
 官方 API 目錄將此版定位於高難度推理與長程任務，支援圖文輸入及工具。
 
+## 官方論文與程式
+
+- **系統卡**　[Claude Fable 5.2 & Claude Mythos 5.2 System Card](https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf)
+- **Python SDK**　[Anthropic · anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python)
+- **原廠索引**　[Anthropic · Model system cards](https://www.anthropic.com/system-cards)
+
+此連結是供應商的用戶端程式。模型內部實作未附，歷史端點也可能已停用。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/claude-fable-52.py)
+
 [![Claude Fable 5.2 · High-effort reasoning](../diagrams/claude-fable-52.svg)](../diagrams/claude-fable-52.svg)
 
 ## 適合與限制
@@ -37,7 +47,7 @@ python examples/claude-fable-52.py
 
 另有選用的 `claude-fable-5-2` [單次連線範例](../docs/method.md#live)。離線執行只列出請求內容，不讀取金鑰。
 
-## 查核來源
+## 其他查核來源
 
 1. [anthropic.com · fable](https://www.anthropic.com/claude/fable)
 2. [platform.claude.com · overview](https://platform.claude.com/docs/en/about-claude/models/overview)

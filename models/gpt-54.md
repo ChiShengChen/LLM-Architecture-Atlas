@@ -6,6 +6,15 @@
 
 畫面觀察後由模型提出下一步，再由受控環境執行。畫面座標和實際點擊結果可分別紀錄。
 
+## 官方論文與程式
+
+- **系統卡**　[GPT-5.4 Thinking System Card](https://deploymentsafety.openai.com/gpt-5-4-thinking)
+- **Python SDK**　[OpenAI · openai-python](https://github.com/openai/openai-python)
+
+這份系統卡聚焦 Thinking 版本。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/gpt-54.py)
+
 [![GPT-5.4 · Computer use](../diagrams/gpt-54.svg)](../diagrams/gpt-54.svg)
 
 ## 適合與限制
@@ -31,6 +40,6 @@ python examples/gpt-54.py
 
 預設只用合成範例檢查驗收器能接受正例、拒絕反例。這些資料不是供應商回覆。
 
-## 查核來源
+## 其他查核來源
 
 1. [openai.com · introducing gpt 5 4](https://openai.com/index/introducing-gpt-5-4/)

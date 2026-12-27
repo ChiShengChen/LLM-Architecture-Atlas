@@ -6,6 +6,14 @@
 
 每層只直接讀最近 4,096 個位置，32,768 是設定位置值。資訊可逐層從更遠位置傳來。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Mistral 7B](https://arxiv.org/abs/2310.06825)
+- **模型實作**　[Mistral AI · mistral-inference](https://github.com/mistralai/mistral-inference)
+- **原廠模型**　[mistralai/Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/mistral.py)
+
 [![Mistral · 7B v0.1 · Window of 4,096 tokens](../diagrams/mistral.svg)](../diagrams/mistral.svg)
 
 ## 適合與限制
@@ -43,7 +51,6 @@ python examples/mistral.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [mistralai/Mistral-7B-v0.1 / config.json](https://huggingface.co/mistralai/Mistral-7B-v0.1/blob/main/config.json)
-2. [arXiv · 2310.06825](https://arxiv.org/abs/2310.06825)

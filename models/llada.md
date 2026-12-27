@@ -6,6 +6,14 @@
 
 先遮住答案位置，再用雙向網路估計缺失 token，依排程分步保留預測或重新遮罩。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Large Language Diffusion Models](https://arxiv.org/abs/2502.09992)
+- **模型實作**　[ML-GSAI · LLaDA](https://github.com/ML-GSAI/LLaDA)
+- **原廠模型**　[GSAI-ML/LLaDA-8B-Base](https://huggingface.co/GSAI-ML/LLaDA-8B-Base)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/llada.py)
+
 [![LLaDA · 8B Base · Iterative mask prediction](../diagrams/llada.svg)](../diagrams/llada.svg)
 
 ## 適合與限制
@@ -42,7 +50,6 @@ python examples/llada.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [GSAI-ML/LLaDA-8B-Base / config.json](https://huggingface.co/GSAI-ML/LLaDA-8B-Base/blob/main/config.json)
-2. [arXiv · 2502.09992](https://arxiv.org/abs/2502.09992)

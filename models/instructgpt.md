@@ -6,6 +6,15 @@
 
 先收集人工示範，再用排序資料擬合獎勵，最後用 PPO 調整策略。部署時不必把評分器串在每次回答之後。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Training language models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155)
+- **Python SDK**　[OpenAI · openai-python](https://github.com/openai/openai-python)
+
+論文描述偏好訓練。SDK 只涵蓋 API 用戶端，沒有原訓練程式。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/instructgpt.py)
+
 [![InstructGPT · SFT / reward / PPO](../diagrams/instructgpt.svg)](../diagrams/instructgpt.svg)
 
 ## 適合與限制
@@ -30,7 +39,3 @@ python examples/instructgpt.py
 [入口及斷言](../examples/instructgpt.py) · [離線檢查與 API 程式](../atlas/interfaces.py)
 
 預設只用合成範例檢查驗收器能接受正例、拒絕反例。這些資料不是供應商回覆。
-
-## 查核來源
-
-1. [arXiv · 2203.02155](https://arxiv.org/abs/2203.02155)

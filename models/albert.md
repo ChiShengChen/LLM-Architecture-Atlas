@@ -6,6 +6,14 @@
 
 先用 128 維查表再投影到 768 維，單一層群反覆呼叫 12 次。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[ALBERT: A Lite BERT for Self-supervised Learning of Language Representations](https://arxiv.org/abs/1909.11942)
+- **模型實作**　[Google Research · modeling.py](https://github.com/google-research/albert/blob/master/modeling.py)
+- **轉換／託管權重**　[albert/albert-base-v2](https://huggingface.co/albert/albert-base-v2)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/albert.py)
+
 [![ALBERT Base v2 · 128 to 768 · shared block](../diagrams/albert.svg)](../diagrams/albert.svg)
 
 ## 適合與限制
@@ -43,7 +51,6 @@ python examples/albert.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [albert/albert-base-v2 / config.json](https://huggingface.co/albert/albert-base-v2/blob/main/config.json)
-2. [arXiv · 1909.11942](https://arxiv.org/abs/1909.11942)

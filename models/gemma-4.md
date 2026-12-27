@@ -6,6 +6,14 @@
 
 局部頭寬 256、16 組 KV。全域頭寬 512、4 組 KV，並共用鍵值投影。五個局部層搭配一個全域層。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Gemma 4 Technical Report](https://arxiv.org/abs/2607.02770)
+- **模型實作**　[Google DeepMind · Gemma 共用實作](https://github.com/google-deepmind/gemma)
+- **原廠模型**　[google/gemma-4-31B-it](https://huggingface.co/google/gemma-4-31B-it)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/gemma-4.py)
+
 [![Gemma 4 · 31B IT · Local KV 16 · global KV 4](../diagrams/gemma-4.svg)](../diagrams/gemma-4.svg)
 
 ## 適合與限制
@@ -45,8 +53,7 @@ python examples/gemma-4.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [google/gemma-4-31B-it / config.json](https://huggingface.co/google/gemma-4-31B-it/blob/main/config.json)
-2. [模型卡 · google/gemma-4-31B-it](https://huggingface.co/google/gemma-4-31B-it)
-3. [huggingface.co · gemma4](https://huggingface.co/blog/gemma4)
+2. [huggingface.co · gemma4](https://huggingface.co/blog/gemma4)

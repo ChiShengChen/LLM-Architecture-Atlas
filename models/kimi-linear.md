@@ -6,6 +6,14 @@
 
 20 個 Kimi Delta Attention 層做逐通道遺忘，7 個全域層採潛在注意力，包括最後一層。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Kimi Linear: An Expressive, Efficient Attention Architecture](https://arxiv.org/abs/2510.26692)
+- **模型實作**　[Moonshot · modeling_kimi.py](https://huggingface.co/moonshotai/Kimi-Linear-48B-A3B-Instruct/blob/main/modeling_kimi.py)
+- **原廠模型**　[moonshotai/Kimi-Linear-48B-A3B-Instruct](https://huggingface.co/moonshotai/Kimi-Linear-48B-A3B-Instruct)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/kimi-linear.py)
+
 [![Kimi Linear · 48B-A3B · 20 KDA and 7 MLA](../diagrams/kimi-linear.svg)](../diagrams/kimi-linear.svg)
 
 ## 適合與限制
@@ -45,8 +53,6 @@ python examples/kimi-linear.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [moonshotai/Kimi-Linear-48B-A3B-Instruct / config.json](https://huggingface.co/moonshotai/Kimi-Linear-48B-A3B-Instruct/blob/main/config.json)
-2. [模型卡 · moonshotai/Kimi-Linear-48B-A3B-Instruct](https://huggingface.co/moonshotai/Kimi-Linear-48B-A3B-Instruct)
-3. [arXiv · 2510.26692](https://arxiv.org/abs/2510.26692)

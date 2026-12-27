@@ -6,6 +6,15 @@
 
 原廠明確提到 MoE，但路由分支數與層別未充分公開。此頁採早期 1M 情境，後來研究亦測試更長序列。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context](https://arxiv.org/abs/2403.05530)
+- **Python SDK**　[Google · python-genai](https://github.com/googleapis/python-genai)
+
+此連結是供應商的用戶端程式。模型內部實作未附，歷史端點也可能已停用。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/gemini-15.py)
+
 [![Gemini 1.5 Pro · MoE · public description](../diagrams/gemini-15.svg)](../diagrams/gemini-15.svg)
 
 ## 適合與限制
@@ -35,7 +44,6 @@ python examples/gemini-15.py
 
 預設只用合成範例檢查驗收器能接受正例、拒絕反例。這些資料不是供應商回覆。
 
-## 查核來源
+## 其他查核來源
 
 1. [blog.google · google gemini next generation model february 2024](https://blog.google/innovation-and-ai/products/google-gemini-next-generation-model-february-2024/)
-2. [arXiv · 2403.05530](https://arxiv.org/abs/2403.05530)

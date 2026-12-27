@@ -6,6 +6,14 @@
 
 每個子層進出都正規化，4,096 局部視窗與全域注意力交替，另限制部分 logits 的幅度。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Gemma 2: Improving Open Language Models at a Practical Size](https://arxiv.org/abs/2408.00118)
+- **模型實作**　[Google DeepMind · Gemma 共用實作](https://github.com/google-deepmind/gemma)
+- **原廠模型**　[google/gemma-2-9b](https://huggingface.co/google/gemma-2-9b)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/gemma-2.py)
+
 [![Gemma 2 · 9B · Local and global · 1 to 1](../diagrams/gemma-2.svg)](../diagrams/gemma-2.svg)
 
 ## 適合與限制
@@ -45,7 +53,6 @@ python examples/gemma-2.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [unsloth/gemma-2-9b / config.json](https://huggingface.co/unsloth/gemma-2-9b/blob/main/config.json)
-2. [arXiv · 2408.00118](https://arxiv.org/pdf/2408.00118)

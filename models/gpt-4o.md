@@ -6,6 +6,15 @@
 
 原廠描述單一端到端模型處理多種模態，實際可用輸出依產品與端點而異。
 
+## 官方論文與程式
+
+- **系統卡**　[GPT-4o System Card](https://arxiv.org/abs/2410.21276)
+- **Python SDK**　[OpenAI · openai-python](https://github.com/openai/openai-python)
+
+此連結是供應商的用戶端程式。模型內部實作未附，歷史端點也可能已停用。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/gpt-4o.py)
+
 [![GPT-4o · Native multimodal model](../diagrams/gpt-4o.svg)](../diagrams/gpt-4o.svg)
 
 ## 適合與限制
@@ -31,6 +40,6 @@ python examples/gpt-4o.py
 
 預設只用合成範例檢查驗收器能接受正例、拒絕反例。這些資料不是供應商回覆。
 
-## 查核來源
+## 其他查核來源
 
 1. [openai.com · hello gpt 4o](https://openai.com/index/hello-gpt-4o/)

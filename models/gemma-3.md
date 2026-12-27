@@ -6,6 +6,14 @@
 
 以 1,024 的局部視窗為主，每六層週期放入全域層。視覺塔的輸出經投影進入文字序列。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Gemma 3 Technical Report](https://arxiv.org/abs/2503.19786)
+- **模型實作**　[Google DeepMind · Gemma 共用實作](https://github.com/google-deepmind/gemma)
+- **原廠模型**　[google/gemma-3-4b-it](https://huggingface.co/google/gemma-3-4b-it)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/gemma-3.py)
+
 [![Gemma 3 · 4B IT · 5 local per global cycle](../diagrams/gemma-3.svg)](../diagrams/gemma-3.svg)
 
 ## 適合與限制
@@ -45,7 +53,6 @@ python examples/gemma-3.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [unsloth/gemma-3-4b-it / config.json](https://huggingface.co/unsloth/gemma-3-4b-it/blob/main/config.json)
-2. [arXiv · 2503.19786](https://arxiv.org/pdf/2503.19786)

@@ -6,6 +6,15 @@
 
 以圖像與文字交叉檢索為代表，使用原始 Pro 發表時間，不把後續 Flash 規格併入。
 
+## 官方論文與程式
+
+- **模型卡**　[Gemini 3 Pro · Model Card](https://deepmind.google/models/model-cards/gemini-3-pro/)
+- **Python SDK**　[Google · python-genai](https://github.com/googleapis/python-genai)
+
+此連結是供應商的用戶端程式。模型內部實作未附，歷史端點也可能已停用。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/gemini-3.py)
+
 [![Gemini 3 Pro · Cross-modal reasoning](../diagrams/gemini-3.svg)](../diagrams/gemini-3.svg)
 
 ## 適合與限制
@@ -31,6 +40,6 @@ python examples/gemini-3.py
 
 預設只用合成範例檢查驗收器能接受正例、拒絕反例。這些資料不是供應商回覆。
 
-## 查核來源
+## 其他查核來源
 
 1. [blog.google · gemini 3](https://blog.google/products/gemini/gemini-3/)

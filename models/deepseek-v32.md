@@ -6,6 +6,14 @@
 
 先用較輕量的索引器選候選位置，再讓主要注意力從中讀取。位置選擇和 FFN 專家選擇是兩個不同的 top-k。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models](https://arxiv.org/abs/2512.02556)
+- **模型實作**　[DeepSeek · V3.2 inference/model.py](https://huggingface.co/deepseek-ai/DeepSeek-V3.2/blob/main/inference/model.py)
+- **原廠模型**　[deepseek-ai/DeepSeek-V3.2](https://huggingface.co/deepseek-ai/DeepSeek-V3.2)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/deepseek-v32.py)
+
 [![DeepSeek-V3.2 · Indexer selects up to 2,048](../diagrams/deepseek-v32.svg)](../diagrams/deepseek-v32.svg)
 
 ## 適合與限制
@@ -46,8 +54,6 @@ python examples/deepseek-v32.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [deepseek-ai/DeepSeek-V3.2 / config.json](https://huggingface.co/deepseek-ai/DeepSeek-V3.2/blob/main/config.json)
-2. [arXiv · 2512.02556](https://arxiv.org/abs/2512.02556)
-3. [模型卡 · deepseek-ai/DeepSeek-V3.2](https://huggingface.co/deepseek-ai/DeepSeek-V3.2)

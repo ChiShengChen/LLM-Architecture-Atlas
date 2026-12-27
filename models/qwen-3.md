@@ -6,6 +6,14 @@
 
 對每頭查詢和鍵做尺度控制。40,960 是配置位置欄位，模型卡另列原生 32,768 與 YaRN 延伸用法。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Qwen3 Technical Report](https://arxiv.org/abs/2505.09388)
+- **官方專案**　[QwenLM · Qwen 系列共用專案](https://github.com/QwenLM/Qwen3)
+- **原廠模型**　[Qwen/Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/qwen-3.py)
+
 [![Qwen3 · 8B · 32 queries with QK norm](../diagrams/qwen-3.svg)](../diagrams/qwen-3.svg)
 
 ## 適合與限制
@@ -42,7 +50,6 @@ python examples/qwen-3.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [Qwen/Qwen3-8B / config.json](https://huggingface.co/Qwen/Qwen3-8B/blob/main/config.json)
-2. [模型卡 · Qwen/Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B)

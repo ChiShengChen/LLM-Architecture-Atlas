@@ -6,6 +6,14 @@
 
 相鄰時間步混合後，分別更新帶衰減的加權分子與分母，通道混合處理特徵。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[RWKV: Reinventing RNNs for the Transformer Era](https://arxiv.org/abs/2305.13048)
+- **模型實作**　[BlinkDL · RWKV-v4 / src/model.py](https://github.com/BlinkDL/RWKV-LM/blob/main/RWKV-v4/src/model.py)
+- **轉換／託管權重**　[RWKV/rwkv-4-430m-pile](https://huggingface.co/RWKV/rwkv-4-430m-pile)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/rwkv-4.py)
+
 [![RWKV-4 · 430M · Weighted key-value recurrence](../diagrams/rwkv-4.svg)](../diagrams/rwkv-4.svg)
 
 ## 適合與限制
@@ -39,8 +47,6 @@ python examples/rwkv-4.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [RWKV/rwkv-4-430m-pile / config.json](https://huggingface.co/RWKV/rwkv-4-430m-pile/blob/main/config.json)
-2. [arXiv · 2305.13048](https://arxiv.org/pdf/2305.13048)
-3. [模型卡 · RWKV/rwkv-4-430m-pile](https://huggingface.co/RWKV/rwkv-4-430m-pile)

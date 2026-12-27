@@ -6,6 +6,15 @@
 
 此版針對大量文件及可分工的請求。資料依來源分組後，分別產出有格式的紀錄。
 
+## 官方論文與程式
+
+- **模型卡**　[Gemini Helium · Model Card](https://deepmind.google/models/model-cards/gemini-helium/)
+- **Python SDK**　[Google · python-genai](https://github.com/googleapis/python-genai)
+
+此連結是供應商的用戶端程式。模型內部實作未附，歷史端點也可能已停用。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/gemini-helium.py)
+
 [![Gemini Helium · High-volume inference](../diagrams/gemini-helium.svg)](../diagrams/gemini-helium.svg)
 
 ## 適合與限制
@@ -37,7 +46,7 @@ python examples/gemini-helium.py
 
 另有選用的 `gemini-helium` [單次連線範例](../docs/method.md#live)。離線執行只列出請求內容，不讀取金鑰。
 
-## 查核來源
+## 其他查核來源
 
 1. [blog.google · introducing gemini helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
 2. [ai.google.dev · models](https://ai.google.dev/gemini-api/docs/models)

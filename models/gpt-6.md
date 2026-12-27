@@ -6,6 +6,15 @@
 
 發布時以長專案和工具協作為重點。Codex 的跨視窗筆記屬工作環境行為，不能反推模型具備永久內部狀態。
 
+## 官方論文與程式
+
+- **系統卡**　[GPT-6 Astra System Card](https://deploymentsafety.openai.com/gpt-6-astra)
+- **Python SDK**　[OpenAI · openai-python](https://github.com/openai/openai-python)
+
+此連結是供應商的用戶端程式。模型內部實作未附，歷史端點也可能已停用。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/gpt-6.py)
+
 [![GPT-6 Astra · Cross-window work](../diagrams/gpt-6.svg)](../diagrams/gpt-6.svg)
 
 ## 適合與限制
@@ -31,6 +40,6 @@ python examples/gpt-6.py
 
 預設只用合成範例檢查驗收器能接受正例、拒絕反例。這些資料不是供應商回覆。
 
-## 查核來源
+## 其他查核來源
 
 1. [openai.com · gpt 6 astra](https://openai.com/index/gpt-6-astra/)

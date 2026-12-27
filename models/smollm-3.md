@@ -6,6 +6,14 @@
 
 每四層有一層略過旋轉位置，其餘層照常注入角度。輸入和輸出矩陣共用權重。
 
+## 官方論文與程式
+
+- **技術文章**　[SmolLM3: smol, multilingual, long-context reasoner](https://huggingface.co/blog/smollm3)
+- **訓練框架**　[Hugging Face · SmolLM](https://github.com/huggingface/smollm)
+- **原廠模型**　[HuggingFaceTB/SmolLM3-3B](https://huggingface.co/HuggingFaceTB/SmolLM3-3B)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/smollm-3.py)
+
 [![SmolLM3 · 3B · Every fourth layer skips RoPE](../diagrams/smollm-3.svg)](../diagrams/smollm-3.svg)
 
 ## 適合與限制
@@ -42,7 +50,6 @@ python examples/smollm-3.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [HuggingFaceTB/SmolLM3-3B / config.json](https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/main/config.json)
-2. [模型卡 · HuggingFaceTB/SmolLM3-3B](https://huggingface.co/HuggingFaceTB/SmolLM3-3B)

@@ -6,6 +6,14 @@
 
 開放的是基礎預訓練權重。64 層各選兩個專家，並在注意力與 FFN 分支外做正規化。
 
+## 官方論文與程式
+
+- **版本公告**　[Open Release of Grok-1](https://x.ai/news/grok-os)
+- **模型實作**　[xAI · model.py](https://github.com/xai-org/grok-1/blob/main/model.py)
+- **原廠模型**　[xai-org/grok-1](https://huggingface.co/xai-org/grok-1)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/grok-1.py)
+
 [![Grok-1 · 314B · 48 Q heads · 8 experts](../diagrams/grok-1.svg)](../diagrams/grok-1.svg)
 
 ## 適合與限制
@@ -45,9 +53,7 @@ python examples/grok-1.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [hpcai-tech/grok-1 / config.json](https://huggingface.co/hpcai-tech/grok-1/blob/main/config.json)
 2. [github.com · grok 1](https://github.com/xai-org/grok-1)
-3. [x.ai · grok os](https://x.ai/news/grok-os)
-4. [github.com · model.py](https://github.com/xai-org/grok-1/blob/main/model.py)

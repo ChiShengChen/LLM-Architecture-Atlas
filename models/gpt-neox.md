@@ -6,6 +6,14 @@
 
 44 層中各自平行處理注意力和 MLP，兩支可分別正規化，並旋轉每頭的四分之一通道。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[GPT-NeoX-20B: An Open-Source Autoregressive Language Model](https://arxiv.org/abs/2204.06745)
+- **訓練框架**　[EleutherAI · GPT-NeoX](https://github.com/EleutherAI/gpt-neox)
+- **原廠模型**　[EleutherAI/gpt-neox-20b](https://huggingface.co/EleutherAI/gpt-neox-20b)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/gpt-neox.py)
+
 [![GPT-NeoX · 20B · Parallel residual paths](../diagrams/gpt-neox.svg)](../diagrams/gpt-neox.svg)
 
 ## 適合與限制
@@ -42,7 +50,6 @@ python examples/gpt-neox.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [EleutherAI/gpt-neox-20b / config.json](https://huggingface.co/EleutherAI/gpt-neox-20b/blob/main/config.json)
-2. [arXiv · 2204.06745](https://arxiv.org/abs/2204.06745)

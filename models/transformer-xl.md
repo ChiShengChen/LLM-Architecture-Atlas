@@ -6,6 +6,14 @@
 
 每層讀取上一段已停止梯度的隱狀態。1,600 指這份設定的記憶長度，並非硬性全文上限。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context](https://arxiv.org/abs/1901.02860)
+- **模型實作**　[原作者 · Transformer-XL](https://github.com/kimiyoung/transformer-xl)
+- **轉換／託管權重**　[transfo-xl/transfo-xl-wt103](https://huggingface.co/transfo-xl/transfo-xl-wt103)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/transformer-xl.py)
+
 [![Transformer-XL · WT103 · 1,600 cached positions](../diagrams/transformer-xl.svg)](../diagrams/transformer-xl.svg)
 
 ## 適合與限制
@@ -41,7 +49,6 @@ python examples/transformer-xl.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [transfo-xl/transfo-xl-wt103 / config.json](https://huggingface.co/transfo-xl/transfo-xl-wt103/blob/main/config.json)
-2. [arXiv · 1901.02860](https://arxiv.org/abs/1901.02860)

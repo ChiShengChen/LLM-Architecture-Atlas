@@ -6,6 +6,17 @@
 
 官方將 Haiku 定位於低延遲分類與路由工作。範例模擬先按風險和需求選擇處理路徑。
 
+## 官方論文與程式
+
+- **系統卡**　[Claude Haiku 5.5 System Card](https://www.anthropic.com/claude-haiku-5-5-system-card)
+- **Python SDK**　[Anthropic · anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python)
+- **原廠索引**　[Anthropic · Model system cards](https://www.anthropic.com/system-cards)
+- **版本公告**　[Introducing Claude Haiku 5.5](https://www.anthropic.com/news/claude-haiku-5-5)
+
+系統卡網址取自原廠索引。本次未能直接讀取文件，另附官方索引與發布頁。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/claude-haiku-55.py)
+
 [![Claude Haiku 5.5 · Classification and routing](../diagrams/claude-haiku-55.svg)](../diagrams/claude-haiku-55.svg)
 
 ## 適合與限制
@@ -37,7 +48,7 @@ python examples/claude-haiku-55.py
 
 另有選用的 `claude-haiku-5-5` [單次連線範例](../docs/method.md#live)。離線執行只列出請求內容，不讀取金鑰。
 
-## 查核來源
+## 其他查核來源
 
 1. [platform.claude.com · overview](https://platform.claude.com/docs/en/about-claude/models/overview)
 2. [platform.claude.com · create](https://platform.claude.com/docs/en/api/messages/create)

@@ -6,6 +6,14 @@
 
 選 70B 是為了呈現 GQA。此版 64 個查詢頭只配 8 個 KV 頭，7B 和 13B 不套用這個數字。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Llama 2: Open Foundation and Fine-Tuned Chat Models](https://arxiv.org/abs/2307.09288)
+- **模型實作**　[Meta · llama/model.py](https://github.com/meta-llama/llama/blob/main/llama/model.py)
+- **原廠模型**　[meta-llama/Llama-2-70b-hf](https://huggingface.co/meta-llama/Llama-2-70b-hf)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/llama-2.py)
+
 [![Llama 2 · 70B · 8 queries per KV group](../diagrams/llama-2.svg)](../diagrams/llama-2.svg)
 
 ## 適合與限制
@@ -44,7 +52,6 @@ python examples/llama-2.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [NousResearch/Llama-2-70b-hf / config.json](https://huggingface.co/NousResearch/Llama-2-70b-hf/blob/main/config.json)
-2. [arXiv · 2307.09288](https://arxiv.org/pdf/2307.09288)

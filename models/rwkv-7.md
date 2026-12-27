@@ -6,6 +6,15 @@
 
 用可調衰減、移除舊關聯與寫入新關聯的矩陣狀態取代逐位置的 KV 清單。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[RWKV-7 "Goose" with Expressive Dynamic State Evolution](https://arxiv.org/abs/2503.14456)
+- **模型實作**　[RWKV · modeling_rwkv7.py](https://huggingface.co/RWKV/RWKV7-Goose-World2.8-0.1B-HF/blob/main/modeling_rwkv7.py)
+- **原廠模型**　[RWKV/RWKV7-Goose-World2.8-0.1B-HF](https://huggingface.co/RWKV/RWKV7-Goose-World2.8-0.1B-HF)
+- **官方專案**　[BlinkDL · RWKV-LM / RWKV-v7](https://github.com/BlinkDL/RWKV-LM)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/rwkv-7.py)
+
 [![RWKV-7 · Goose 0.1B · Generalized delta update](../diagrams/rwkv-7.svg)](../diagrams/rwkv-7.svg)
 
 ## 適合與限制
@@ -39,7 +48,6 @@ python examples/rwkv-7.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [RWKV/RWKV7-Goose-World2.8-0.1B-HF / config.json](https://huggingface.co/RWKV/RWKV7-Goose-World2.8-0.1B-HF/blob/main/config.json)
-2. [arXiv · 2503.14456](https://arxiv.org/pdf/2503.14456)

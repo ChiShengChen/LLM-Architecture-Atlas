@@ -6,6 +6,15 @@
 
 在同一寬度與資料順序下比較不同訓練步的表示。注意力與前饋採平行殘差。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling](https://arxiv.org/abs/2304.01373)
+- **官方專案**　[EleutherAI · Pythia](https://github.com/EleutherAI/pythia)
+- **原廠模型**　[EleutherAI/pythia-6.9b](https://huggingface.co/EleutherAI/pythia-6.9b)
+- **訓練框架**　[EleutherAI · GPT-NeoX](https://github.com/EleutherAI/gpt-neox)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/pythia.py)
+
 [![Pythia · 6.9B · Checkpoint comparison](../diagrams/pythia.svg)](../diagrams/pythia.svg)
 
 ## 適合與限制
@@ -42,7 +51,6 @@ python examples/pythia.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [EleutherAI/pythia-6.9b / config.json](https://huggingface.co/EleutherAI/pythia-6.9b/blob/main/config.json)
-2. [arXiv · 2304.01373](https://arxiv.org/abs/2304.01373)

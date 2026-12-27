@@ -6,6 +6,15 @@
 
 可交付需要多步工具的工作，重點是步驟之間如何依先前結果修正計畫。
 
+## 官方論文與程式
+
+- **系統卡**　[GPT-5.5 System Card](https://openai.com/index/gpt-5-5-system-card/)
+- **Python SDK**　[OpenAI · openai-python](https://github.com/openai/openai-python)
+
+此連結是供應商的用戶端程式。模型內部實作未附，歷史端點也可能已停用。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/gpt-55.py)
+
 [![GPT-5.5 · Multi-step delegation](../diagrams/gpt-55.svg)](../diagrams/gpt-55.svg)
 
 ## 適合與限制
@@ -31,6 +40,6 @@ python examples/gpt-55.py
 
 預設只用合成範例檢查驗收器能接受正例、拒絕反例。這些資料不是供應商回覆。
 
-## 查核來源
+## 其他查核來源
 
 1. [openai.com · introducing gpt 5 5](https://openai.com/index/introducing-gpt-5-5/)

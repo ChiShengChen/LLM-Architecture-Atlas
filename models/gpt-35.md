@@ -6,6 +6,16 @@
 
 以原始 ChatGPT 的 GPT-3.5 系列為範圍，訓練用示範對話及人類排序，對話歷史是應用層輸入。
 
+## 官方論文與程式
+
+- **版本公告**　[GPT-3.5 · ChatGPT launch · 發布說明](https://openai.com/index/chatgpt/)
+- **Python SDK**　[OpenAI · openai-python](https://github.com/openai/openai-python)
+- **方法背景**　[Training language models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155)
+
+初版 ChatGPT 的發布說明引用 InstructGPT 的方法。這兩份文件描述不同模型。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/gpt-35.py)
+
 [![GPT-3.5 · ChatGPT launch · Dialogue with feedback](../diagrams/gpt-35.svg)](../diagrams/gpt-35.svg)
 
 ## 適合與限制
@@ -30,7 +40,3 @@ python examples/gpt-35.py
 [入口及斷言](../examples/gpt-35.py) · [離線檢查與 API 程式](../atlas/interfaces.py)
 
 預設只用合成範例檢查驗收器能接受正例、拒絕反例。這些資料不是供應商回覆。
-
-## 查核來源
-
-1. [openai.com · chatgpt](https://openai.com/index/chatgpt/)

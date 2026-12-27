@@ -6,6 +6,14 @@
 
 感知編碼器處理非文字輸入，語言主幹有查詢鍵正規化、注意力輸出門和可學殘差門，256 選 8。
 
+## 官方論文與程式
+
+- **模型卡**　[Muse Spark Open · 816B-A42B](https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B)
+- **使用範例**　[Meta · Muse Spark Open Quickstart](https://github.com/meta-models/meta-oss-cookbook/blob/main/muse-spark/quickstart/README.md)
+- **原廠模型**　[meta-models/Muse-Spark-Open-816B-A42B](https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/muse-spark-open.py)
+
 [![Muse Spark Open · 816B · 128 Q heads · 16 KV heads](../diagrams/muse-spark-open.svg)](../diagrams/muse-spark-open.svg)
 
 ## 適合與限制
@@ -43,7 +51,6 @@ python examples/muse-spark-open.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
-1. [模型卡 · meta-models/Muse-Spark-Open-816B-A42B](https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B)
-2. [huggingface.co · muse_spark](https://huggingface.co/docs/transformers/main/model_doc/muse_spark)
+1. [huggingface.co · muse_spark](https://huggingface.co/docs/transformers/main/model_doc/muse_spark)

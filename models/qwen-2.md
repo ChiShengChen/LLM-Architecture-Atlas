@@ -6,6 +6,14 @@
 
 28 個查詢只使用 4 個 KV 頭，和 Qwen1.5 的 32 組獨立鍵值形成對照。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Qwen2 Technical Report](https://arxiv.org/abs/2407.10671)
+- **官方專案**　[QwenLM · Qwen 系列共用專案](https://github.com/QwenLM/Qwen3)
+- **原廠模型**　[Qwen/Qwen2-7B](https://huggingface.co/Qwen/Qwen2-7B)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/qwen-2.py)
+
 [![Qwen2 · 7B · 7 queries per group](../diagrams/qwen-2.svg)](../diagrams/qwen-2.svg)
 
 ## 適合與限制
@@ -42,7 +50,6 @@ python examples/qwen-2.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [Qwen/Qwen2-7B / config.json](https://huggingface.co/Qwen/Qwen2-7B/blob/main/config.json)
-2. [arXiv · 2407.10671](https://arxiv.org/abs/2407.10671)

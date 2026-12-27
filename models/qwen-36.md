@@ -6,6 +6,14 @@
 
 沿用四十層混合結構與 8 個路由加 1 個共享專家。把版本差異與拓撲差異分開記錄。
 
+## 官方論文與程式
+
+- **技術文章**　[Qwen3.6 · 35B-A3B](https://qwen.ai/blog?id=qwen3.6-35b-a3b)
+- **官方專案**　[QwenLM · Next、3.5、3.6 系列共用專案](https://github.com/QwenLM/Qwen3.8)
+- **原廠模型**　[Qwen/Qwen3.6-35B-A3B](https://huggingface.co/Qwen/Qwen3.6-35B-A3B)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/qwen-36.py)
+
 [![Qwen3.6 · 35B-A3B · Shared geometry with 3.5](../diagrams/qwen-36.svg)](../diagrams/qwen-36.svg)
 
 ## 適合與限制
@@ -45,7 +53,6 @@ python examples/qwen-36.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [Qwen/Qwen3.6-35B-A3B / config.json](https://huggingface.co/Qwen/Qwen3.6-35B-A3B/blob/main/config.json)
-2. [模型卡 · Qwen/Qwen3.6-35B-A3B](https://huggingface.co/Qwen/Qwen3.6-35B-A3B)

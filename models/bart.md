@@ -6,6 +6,14 @@
 
 雙向閱讀被刪改或重排的文字，再由左至右重建。編碼器與解碼器各 12 層，採用絕對位置。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension](https://arxiv.org/abs/1910.13461)
+- **官方專案**　[Meta · fairseq / BART](https://github.com/facebookresearch/fairseq/blob/main/examples/bart/README.md)
+- **原廠模型**　[facebook/bart-large](https://huggingface.co/facebook/bart-large)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/bart.py)
+
 [![BART Large · Denoising encoder + decoder](../diagrams/bart.svg)](../diagrams/bart.svg)
 
 ## 適合與限制
@@ -42,7 +50,6 @@ python examples/bart.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [facebook/bart-large / config.json](https://huggingface.co/facebook/bart-large/blob/main/config.json)
-2. [arXiv · 1910.13461](https://arxiv.org/abs/1910.13461)

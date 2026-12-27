@@ -6,6 +6,14 @@
 
 不同深度的視覺特徵除了進入輸入序列，也會注入語言主幹早期層。圖中數字只描述文字部分。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Qwen3-VL Technical Report](https://arxiv.org/abs/2511.21631)
+- **官方專案**　[QwenLM · Qwen3-VL](https://github.com/QwenLM/Qwen3-VL)
+- **原廠模型**　[Qwen/Qwen3-VL-8B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/qwen-3-vl.py)
+
 [![Qwen3-VL · 8B Instruct · DeepStack feature injection](../diagrams/qwen-3-vl.svg)](../diagrams/qwen-3-vl.svg)
 
 ## 適合與限制
@@ -42,7 +50,6 @@ python examples/qwen-3-vl.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [Qwen/Qwen3-VL-8B-Instruct / config.json](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/blob/main/config.json)
-2. [模型卡 · Qwen/Qwen3-VL-8B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct)

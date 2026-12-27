@@ -6,6 +6,15 @@
 
 發表時提供不同推理強度。要固定題目與取樣次數，才能衡量強度和成功率。
 
+## 官方論文與程式
+
+- **系統卡**　[OpenAI o3-mini System Card](https://openai.com/index/o3-mini-system-card/)
+- **Python SDK**　[OpenAI · openai-python](https://github.com/openai/openai-python)
+
+此連結是供應商的用戶端程式。模型內部實作未附，歷史端點也可能已停用。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/o3-mini.py)
+
 [![OpenAI o3-mini · Selectable effort](../diagrams/o3-mini.svg)](../diagrams/o3-mini.svg)
 
 ## 適合與限制
@@ -31,6 +40,6 @@ python examples/o3-mini.py
 
 預設只用合成範例檢查驗收器能接受正例、拒絕反例。這些資料不是供應商回覆。
 
-## 查核來源
+## 其他查核來源
 
 1. [openai.com · openai o3 mini](https://openai.com/index/openai-o3-mini/)

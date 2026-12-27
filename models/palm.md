@@ -6,6 +6,15 @@
 
 每個頭寬 256，48 個查詢共用一組 K、V。注意力與 SwiGLU 分支平行，兩支結果加回主幹。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[PaLM: Scaling Language Modeling with Pathways](https://arxiv.org/abs/2204.02311)
+- **Python SDK**　[Google · 早期生成式 AI SDK（已停止維護）](https://github.com/google-gemini/deprecated-generative-ai-python)
+
+這份 SDK 屬於早期 API 生態，無法用它重現論文中的 540B 訓練或推論。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/palm.py)
+
 [![PaLM · 540B · 48 queries share one KV](../diagrams/palm.svg)](../diagrams/palm.svg)
 
 ## 適合與限制
@@ -40,7 +49,3 @@ python examples/palm.py
 [入口及斷言](../examples/palm.py) · [小型主幹](../atlas/network.py) · [注意力、遞迴與專家實作](../atlas/layers.py)
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
-
-## 查核來源
-
-1. [arXiv · 2204.02311](https://arxiv.org/pdf/2204.02311)

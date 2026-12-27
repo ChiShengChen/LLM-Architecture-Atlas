@@ -17,7 +17,7 @@ FIELDS = {"layers":"層數", "width":"主線寬度", "q":"Q 頭", "kv":"KV 頭",
           "ff":"中間維度", "vocab":"詞表列數", "limit":"位置欄位", "passes":"執行趟數",
           "experts":"候選專家", "top":"每次選取", "shared":"共享專家", "dense":"稠密前綴層數",
           "window":"局部視窗", "latent":"KV 潛在維度", "index":"索引預算",
-          "expert_latent":"專家潛在維度", "repeated":"共用區段層數", "global_kv":"全域 KV 頭",
+          "expert_latent":"專家潛在維度", "prefix":"前段層數", "repeated":"共用區段層數", "suffix":"尾段層數", "global_kv":"全域 KV 頭",
           "global_head":"全域每頭寬度", "mla_rope":"位置鍵維度"}
 
 
@@ -42,6 +42,53 @@ def facts(m):
     if m["id"]=="qwen-4":
         names["index"]="索引 token 預算"
     return [[label,size(c[k])] for k,label in names.items() if k in c]
+
+
+def links(m):
+    info = m["official"]
+    return [info["publication"], info["code"], *([info["weights"]] if "weights" in info else []),
+            *info.get("more", [])]
+
+
+def anchor(item, label=None):
+    if not item:
+        return "—"
+    label = (label or item["title"]).replace("|", "∣")
+    return f"[{label}]({item['url']})"
+
+
+def official_section(m):
+    lines = ["## 官方論文與程式", ""]
+    lines.extend(f"- **{item['type']}**　{anchor(item)}" for item in links(m))
+    note = m["official"].get("note")
+    if note:
+        lines.extend(["", note])
+    lines.extend(["", "[全部模型的官方連結](../docs/official.md) · "
+                  f"[本圖鑑的 Python 示範](../examples/{m['id']}.py)"])
+    return "\n".join(lines)
+
+
+def official_index(models):
+    page = ["# 官方論文與程式總表", "",
+            "[回圖鑑](../README.md) · [比較表 CSV](../data/comparison.csv) · [資料定義](method.md)", "",
+            "點模型名稱可看單篇筆記、原始文獻全名和相關家族報告。點文獻、程式或權重欄可直達外部來源。",
+            "模型實作可以閱讀網路本體，部分實作只含特定模組。官方專案可能只提供部署方式。"
+            "Python SDK 只含服務用戶端，歷史版本可能已停用。權重欄的「—」表示沒有在本表列出對應檢查點。", "",
+            "　·　".join(f"[{y}](#{y})" for y in sorted({m["year"] for m in models}))]
+    year = None
+    for m in models:
+        if year != m["year"]:
+            year = m["year"]
+            page += ["", f"## {year}", "", "| 模型與說明 | 文獻 | 原廠程式 | 權重 | 圖鑑示範 |",
+                     "|---|---|---|---|---|"]
+        key, o = m["id"], m["official"]
+        pub, code, wt = o["publication"], o["code"], o.get("weights")
+        identifier = pub["url"].split("/abs/")[-1] if pub["url"].startswith("https://arxiv.org/abs/") else ""
+        label = pub["type"] + (" · " + identifier if identifier else "")
+        values = [f"[{m['name']}](../models/{key}.md)", anchor(pub, label), anchor(code, code["type"]),
+                  anchor(wt, wt["type"] if wt else None), f"[Python](../examples/{key}.py)"]
+        page.append("| " + " | ".join(values) + " |")
+    return "\n".join(page) + "\n"
 
 
 def cite(u):
@@ -121,6 +168,8 @@ def card(m, no, prev, nxt):
 
 {m["description"]}
 
+{official_section(m)}
+
 [![{m['name']} · {m['feature']}](../diagrams/{i}.svg)](../diagrams/{i}.svg)
 
 ## 適合與限制
@@ -160,7 +209,16 @@ python examples/{i}.py
         if m.get("api"):
             base+=f"\n\n另有選用的 `{m['api']}` [單次連線範例](../docs/method.md#live)。離線執行只列出請求內容，不讀取金鑰。"
         base+="\n"
-    return base+"\n## 查核來源\n\n"+"".join(f"{j}. [{cite(u)}]({u})\n" for j,u in enumerate(m["sources"],1))
+    extra = remaining_sources(m)
+    return base + ("\n## 其他查核來源\n\n" + "".join(
+        f"{j}. [{cite(u)}]({u})\n" for j,u in enumerate(extra,1)) if extra else "")
+
+
+def remaining_sources(m):
+    def key(u):
+        return u.split("#")[0].rstrip("/").replace("arxiv.org/pdf/", "arxiv.org/abs/")
+    seen = {key(item["url"]) for item in links(m)}
+    return [u for u in m["sources"] if key(u) not in seen]
 
 
 def build(check=False, html=None):
@@ -177,7 +235,9 @@ def build(check=False, html=None):
     table=StringIO()
     csvfile=csv.writer(table, lineterminator="\n")
     cols=["year","org","id","name","status","kind","mixer","pos","act","feature","limit_type","api"]
-    csvfile.writerow(cols+list(FIELDS)+["description","advantage","limitation","sources"])
+    link_fields = [f"{k}_{f}" for k in ("publication","code","weights") for f in ("type","title","url")]
+    csvfile.writerow(cols+list(FIELDS)+["description","advantage","limitation","sources"]+
+                     link_fields+["related_urls","reference_note"])
     packed=[]
     old=0
     for no,m in enumerate(models,1):
@@ -188,15 +248,20 @@ def build(check=False, html=None):
         put(f"models/{i}.md",card(m,no,models[no-2]["id"],models[no%len(models)]["id"]))
         if html:
             packed.append(dict(**m,svg=svg,practice=lesson(m),facts=facts(m),label=LABELS[m["status"]],no=no,
-                               citations=[cite(u) for u in m["sources"]]))
+                               extra=[dict(url=u,title=cite(u)) for u in remaining_sources(m)]))
         cfg=m["config"]
+        info=m["official"]
+        pub,code=info["publication"],info["code"]
+        refs = [info.get(k,{}).get(f,"") for k in ("publication","code","weights") for f in ("type","title","url")]
         csvfile.writerow([m.get(f,"") for f in cols]+[cfg.get(f,"") for f in FIELDS]+
-                         [m["description"],m["advantage"],m["limitation"]," ".join(m["sources"])])
+                         [m["description"],m["advantage"],m["limitation"]," ".join(m["sources"])]+refs+
+                         [" ".join(x["url"] for x in info.get("more", [])),info.get("note","")])
         if m["year"]!=old:
             old=m["year"]
-            index.append(f"\n## {old}\n\n| 模型與評析 | 重點 | 深度 | Q / KV | 專家 k / N + 共用 | 檔案 |\n|---|---|---:|---:|---:|---|\n")
+            index.append(f"\n## {old}\n\n| 模型與評析 | 重點 | 深度 | Q / KV | 專家 k / N + 共用 | 官方來源 | 本專案 |\n|---|---|---:|---:|---:|---|---|\n")
         topic=m["mixer"] if structural(m) else "◌ "+m["feature"]
-        index.append(f"| [{m['name']}](models/{i}.md) | {topic} | {depth(m)} | {heads(m)} | {routed(m)} | [圖](diagrams/{i}.svg) · [Py](examples/{i}.py) |\n")
+        index.append(f"| [{m['name']}](models/{i}.md) | {topic} | {depth(m)} | {heads(m)} | {routed(m)} | {anchor(pub,'文獻')} · {anchor(code,'SDK' if code['type']=='Python SDK' else '程式')} | [圖](diagrams/{i}.svg) · [示範](examples/{i}.py) |\n")
+    put("docs/official.md",official_index(models))
     put("data/comparison.csv",table.getvalue())
     put("README.md",(ROOT/"docs/intro.md.in").read_text("utf-8").rstrip()+"\n"+"".join(index))
     if html:

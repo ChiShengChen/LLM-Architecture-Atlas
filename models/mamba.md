@@ -6,6 +6,14 @@
 
 擴張投影與因果卷積後，輸入決定更新與讀出參數。選擇性掃描和門控合在同一殘差子層。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Mamba: Linear-Time Sequence Modeling with Selective State Spaces](https://arxiv.org/abs/2312.00752)
+- **模型實作**　[state-spaces · mamba_simple.py](https://github.com/state-spaces/mamba/blob/main/mamba_ssm/modules/mamba_simple.py)
+- **原廠模型**　[state-spaces/mamba-2.8b](https://huggingface.co/state-spaces/mamba-2.8b)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/mamba.py)
+
 [![Mamba · 2.8B · Input-dependent state update](../diagrams/mamba.svg)](../diagrams/mamba.svg)
 
 ## 適合與限制
@@ -38,7 +46,6 @@ python examples/mamba.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [state-spaces/mamba-2.8b-hf / config.json](https://huggingface.co/state-spaces/mamba-2.8b-hf/blob/main/config.json)
-2. [arXiv · 2312.00752](https://arxiv.org/abs/2312.00752)

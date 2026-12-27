@@ -6,6 +6,14 @@
 
 第一層保留稠密 FFN，其餘層從 64 個小專家中選 6 個，另有 2 個共享專家承擔通用變換。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models](https://arxiv.org/abs/2401.06066)
+- **模型實作**　[DeepSeek · modeling_deepseek.py](https://huggingface.co/deepseek-ai/deepseek-moe-16b-base/blob/main/modeling_deepseek.py)
+- **原廠模型**　[deepseek-ai/deepseek-moe-16b-base](https://huggingface.co/deepseek-ai/deepseek-moe-16b-base)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/deepseek-moe.py)
+
 [![DeepSeekMoE · 16B · Fine-grained experts](../diagrams/deepseek-moe.svg)](../diagrams/deepseek-moe.svg)
 
 ## 適合與限制
@@ -46,7 +54,6 @@ python examples/deepseek-moe.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [deepseek-ai/deepseek-moe-16b-base / config.json](https://huggingface.co/deepseek-ai/deepseek-moe-16b-base/blob/main/config.json)
-2. [arXiv · 2401.06066](https://arxiv.org/abs/2401.06066)

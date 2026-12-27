@@ -6,6 +6,14 @@
 
 保留雙向主幹，取消下一句預測並動態更換遮罩。設定的 514 列位置包含特殊索引。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[RoBERTa: A Robustly Optimized BERT Pretraining Approach](https://arxiv.org/abs/1907.11692)
+- **官方專案**　[Meta · fairseq / RoBERTa](https://github.com/facebookresearch/fairseq/blob/main/examples/roberta/README.md)
+- **原廠模型**　[FacebookAI/roberta-base](https://huggingface.co/FacebookAI/roberta-base)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/roberta.py)
+
 [![RoBERTa Base · Dynamic masking during training](../diagrams/roberta.svg)](../diagrams/roberta.svg)
 
 ## 適合與限制
@@ -42,7 +50,6 @@ python examples/roberta.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [FacebookAI/roberta-base / config.json](https://huggingface.co/FacebookAI/roberta-base/blob/main/config.json)
-2. [arXiv · 1907.11692](https://arxiv.org/abs/1907.11692)

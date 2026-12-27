@@ -6,6 +6,16 @@
 
 前 20 層因果編碼，後 20 層解碼。解碼端的全域 KV 取自編碼端末層，仍只允許讀取過去。以 1214 設定對照首版技術報告。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression](https://arxiv.org/abs/2609.19969)
+- **模型實作**　[DeepSeek · 1214 版 inference/model.py](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/main/inference/model.py)
+- **原廠模型**　[deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+
+論文說明 Flash 架構。程式與權重均固定選用 1214 這個發布版。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/deepseek-v41.py)
+
 [![DeepSeek-V4.1 Flash 1214 · 20 causal encoder + 20 decoder](../diagrams/deepseek-v41.svg)](../diagrams/deepseek-v41.svg)
 
 ## 適合與限制
@@ -46,9 +56,7 @@ python examples/deepseek-v41.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [deepseek-ai/DeepSeek-V4.1-Flash-1214 / config.json](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/main/config.json)
-2. [模型卡 · deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
-3. [模型卡 · deepseek-ai/DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)
-4. [arXiv · 2609.19969](https://arxiv.org/abs/2609.19969)
+2. [模型卡 · deepseek-ai/DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)

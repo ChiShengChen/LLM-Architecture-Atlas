@@ -26,6 +26,8 @@ p{margin:0 0 14px}article{background:white;border:1px solid var(--edge);border-r
 figure{margin:0;background:white;display:flex;align-items:center;flex-direction:column;padding:18px}
 figure img{width:100%;height:auto;display:block;cursor:zoom-in;max-width:920px}
 figcaption{display:flex;flex-wrap:wrap;gap:8px;width:100%;padding:8px 1% 0}figcaption .btn,figcaption button{font-size:13px;padding:6px 12px}
+.links{display:grid;gap:7px;margin:.6rem 0 1rem}.links a{display:flex;gap:10px;align-items:baseline;border:1px solid var(--edge);border-radius:8px;padding:8px 10px;font-size:14px;line-height:1.5;text-decoration:none;background:#f7faf9}
+.links a:hover,.links a:focus-visible{background:#e3f5ee;text-decoration:underline}.links b{font-size:12px;flex-shrink:0;color:var(--quiet)}.links span{overflow-wrap:anywhere;min-width:0}
 .notes{padding:27px 25px;min-width:0;border-left:1px solid var(--edge)}
 .box{border-left:4px solid #07876c;padding:7px 15px 8px;background:#edf8f3;margin:14px 0;border-radius:0 8px 8px 0}
 .warn{background:#fff4e8;border-color:#d37129}.private .label{color:var(--lilac)}
@@ -48,7 +50,7 @@ dialog::backdrop{background:#0f293dde}dialog button{position:sticky;top:10px;lef
 <body>
 <header><h1>LLM Architecture Atlas</h1><div>2018 — 2026　/　152 個模型　·　2026.12.27</div></header>
 <nav aria-label="選取模型">
-<input type="search" id="search" aria-label="搜尋" placeholder="搜尋模型、廠牌、MLA、混合架構…">
+<input type="search" id="search" aria-label="搜尋" placeholder="搜尋模型、論文、arXiv 編號、程式…">
 <select id="year" aria-label="年份"><option value="">所有年份</option></select>
 <select id="type" aria-label="證據類型"><option value="">全部類型</option><option value="net">結構圖</option><option value="api">介面圖</option><option value="live">含 API 範例</option></select>
 <span id="count" role="status"></span><button id="clear">重設</button><button id="compare">並排比較</button>
@@ -68,19 +70,24 @@ const uri=m=>"data:image/svg+xml;charset=utf-8,"+encodeURIComponent(m.svg);
 const by=id=>all.find(m=>m.id===id);
 const first="nanbeige-42";let chosen=by(location.hash.slice(1))?.id||first,dual=false,subset=all;
 const fmt=n=>n==null?"—":Number(n).toLocaleString('en-US');
-const match=(m,q,y,t)=>(!y||m.year==+y)&&(!t||(t==="net"?m.status!=="interface":t==="api"?m.status==="interface":!!m.api))&&q.toLowerCase().trim().split(/\s+/).every(w=>[m.id,m.name,m.org,m.feature,m.mixer,m.act,m.pos,m.description,m.advantage,m.limitation,m.config.experts?"moe 專家":"",m.api].join(' ').toLowerCase().includes(w));
+const match=(m,q,y,t)=>(!y||m.year==+y)&&(!t||(t==="net"?m.status!=="interface":t==="api"?m.status==="interface":!!m.api))&&q.toLowerCase().trim().split(/\s+/).every(w=>[m.id,m.name,m.org,m.feature,m.mixer,m.act,m.pos,m.description,m.advantage,m.limitation,m.config.experts?"moe 專家":"",m.api,...refItems(m).flatMap(a=>[a.type,a.title,a.url])].join(' ').toLowerCase().includes(w));
 function options(ms){return ms.map(m=>'<option value="'+m.id+'">'+m.year+'　'+e(m.name)+'</option>').join('')}
+function refItems(m){const o=m.official;return [o.publication,o.code,o.weights,...(o.more||[])].filter(Boolean)}
+function official(m){
+ const rows=refItems(m).map(a=>'<a href="'+e(a.url)+'" target="_blank" rel="noopener noreferrer"><b>'+e(a.type)+'</b><span>'+e(a.title)+' ↗</span></a>').join('');
+ return '<h3>官方論文與程式</h3><div class="links">'+rows+'</div>'+(m.official.note?'<p class="mini">'+e(m.official.note)+'</p>':'')
+}
 function sheet(m){
  const closed=m.status==="interface",cmd="python demo.py "+m.id;
  return '<article class="sheet '+(closed?'private':'')+'"><figure><img src="'+uri(m)+'" data-zoom="'+m.id+'" alt="'+e(m.name)+'"><figcaption><button data-zoom="'+m.id+'">放大檢視</button><a class="btn" download="'+m.id+'.svg" href="'+uri(m)+'">儲存 SVG</a></figcaption></figure>'+
- '<section class="notes"><div class="label">'+e(m.org)+'　/　'+m.year+'　·　'+e(m.label)+'</div><h2>'+e(m.name)+'</h2><p>'+e(m.description)+'</p>'+
+ '<section class="notes"><div class="label">'+e(m.org)+'　/　'+m.year+'　·　'+e(m.label)+'</div><h2>'+e(m.name)+'</h2><p>'+e(m.description)+'</p>'+official(m)+
  '<div class="box"><h3>優點</h3>'+e(m.advantage)+'</div><div class="box warn"><h3>限制</h3>'+e(m.limitation)+'</div>'+
  (m.facts.length?'<details><summary>規格與欄位</summary><table>'+m.facts.map(([a,b])=>'<tr><td>'+e(a)+'</td><td>'+e(b)+'</td></tr>').join('')+'</table></details>':'')+
  '<details open><summary>Python 實驗</summary><pre>'+cmd+'</pre><p>'+e(m.practice)+'</p><p class="mini">'+(closed?'合成輸入測試，不代表服務實測。':'縮小版隨機權重，只驗證代表機制。')+(m.api?' 另有選用連線程式，使用前請看費用說明。':'')+'</p></details>'+
- '<details><summary>原始來源 · '+m.sources.length+'</summary><ol>'+m.sources.map((u,j)=>'<li><a rel="noopener noreferrer" target="_blank" href="'+e(u)+'">'+e(m.citations[j])+'</a></li>').join('')+'</ol></details></section></article>'
+ (m.extra.length?'<details><summary>其他查核來源 · '+m.extra.length+'</summary><ol>'+m.extra.map(a=>'<li><a rel="noopener noreferrer" target="_blank" href="'+e(a.url)+'">'+e(a.title)+'</a></li>').join('')+'</ol></details>':'')+'</section></article>'
 }
 function matrix(a,b){
- const val=m=>{const c=m.config;return [m.label,m.mixer,m.feature,c.layers?(m.kind==="seq"?c.layers+" + "+c.layers:c.layers+(c.passes?" × "+c.passes:"")):c.repeated?"局部 28 × 2":"—",fmt(c.width),c.q?c.q+" / "+(c.kv??"—"):"—",c.top?c.top+" / "+c.experts+(c.shared?" + "+c.shared:""):"—",fmt(c.limit)]};
+ const val=m=>{const c=m.config;return [m.label,m.mixer,m.feature,c.repeated?[c.prefix,c.repeated+" × "+c.passes,c.suffix].join(" + "):c.layers?(m.kind==="seq"?c.layers+" + "+c.layers:c.layers+(c.passes?" × "+c.passes:"")):"—",fmt(c.width),c.q?c.q+" / "+(c.kv??"—"):"—",c.top?c.top+" / "+c.experts+(c.shared?" + "+c.shared:""):"—",fmt(c.limit)]};
  const x=val(a),y=val(b);
  return '<div class="matrix"><table><tr><th>比較項目</th><th>'+e(a.name)+'</th><th>'+e(b.name)+'</th></tr>'+["證據","機制或輸入","設計重點","深度","主線寬度","Q / KV","路由 / 總數 + 共用","位置或公告量級"].map((s,i)=>'<tr class="'+(x[i]!==y[i]?'diff':'')+'"><td>'+s+'</td><td>'+e(x[i])+'</td><td>'+e(y[i])+'</td></tr>').join('')+'</table></div>';
 }

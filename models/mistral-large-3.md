@@ -6,6 +6,16 @@
 
 公開 params.json 列出三層稠密前綴、512 維 KV 潛在表示及 4 個路由分支。位置欄位和產品上限分開解讀。
 
+## 官方論文與程式
+
+- **技術文件**　[Mistral Large 3 25.12 · Technical Documentation for Downstream Providers](https://legal.mistral.ai/documents/Mistral%20Large%203%20-%20Technical%20Documentation%20for%20Downstream%20Providers.pdf)
+- **使用範例**　[Mistral AI · 推論指令與範例](https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512)
+- **原廠模型**　[mistralai/Mistral-Large-3-675B-Instruct-2512](https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512)
+
+範例取自原廠模型頁，執行時使用第三方推論框架。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/mistral-large-3.py)
+
 [![Mistral Large 3 · 675B · 128 routed experts · 4 active](../diagrams/mistral-large-3.svg)](../diagrams/mistral-large-3.svg)
 
 ## 適合與限制
@@ -45,7 +55,7 @@ python examples/mistral-large-3.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [mistralai/Mistral-Large-3-675B-Instruct-2512 / params.json](https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512/blob/main/params.json)
 2. [mistral.ai · mistral 3](https://mistral.ai/news/mistral-3)

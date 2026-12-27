@@ -6,6 +6,14 @@
 
 此尺寸仍是 32 對 32，使用 Qwen2 類別名稱也不代表已採分組鍵值。
 
+## 官方論文與程式
+
+- **技術文章**　[Introducing Qwen1.5](https://qwenlm.github.io/blog/qwen1.5/)
+- **官方專案**　[QwenLM · Qwen 系列共用專案](https://github.com/QwenLM/Qwen3)
+- **原廠模型**　[Qwen/Qwen1.5-7B](https://huggingface.co/Qwen/Qwen1.5-7B)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/qwen-15.py)
+
 [![Qwen1.5 · 7B · 32 independent KV heads](../diagrams/qwen-15.svg)](../diagrams/qwen-15.svg)
 
 ## 適合與限制
@@ -42,7 +50,6 @@ python examples/qwen-15.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [Qwen/Qwen1.5-7B / config.json](https://huggingface.co/Qwen/Qwen1.5-7B/blob/main/config.json)
-2. [模型卡 · Qwen/Qwen1.5-7B](https://huggingface.co/Qwen/Qwen1.5-7B)

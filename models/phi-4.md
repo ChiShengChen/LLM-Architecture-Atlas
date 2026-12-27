@@ -6,6 +6,14 @@
 
 文字版把查詢頭增加至 40，卻只保留 10 組 KV。對照 Phi-3 Mini 時先計算每個位置的快取。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Phi-4 Technical Report](https://arxiv.org/abs/2412.08905)
+- **使用範例**　[Microsoft · PhiCookBook](https://github.com/microsoft/PhiCookBook)
+- **原廠模型**　[microsoft/phi-4](https://huggingface.co/microsoft/phi-4)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/phi-4.py)
+
 [![Phi-4 · 14B · 40 queries · 10 KV groups](../diagrams/phi-4.svg)](../diagrams/phi-4.svg)
 
 ## 適合與限制
@@ -42,7 +50,6 @@ python examples/phi-4.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [microsoft/phi-4 / config.json](https://huggingface.co/microsoft/phi-4/blob/main/config.json)
-2. [模型卡 · microsoft/phi-4](https://huggingface.co/microsoft/phi-4)

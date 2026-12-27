@@ -6,6 +6,18 @@
 
 主模型延用 V3 級主幹，加入冷啟動、強化學習和資料再訓練。這張圖不適用於 Qwen 或 Llama 蒸餾版。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning](https://arxiv.org/abs/2501.12948)
+- **模型實作**　[DeepSeek-R1 · modeling_deepseek.py](https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/main/modeling_deepseek.py)
+- **原廠模型**　[deepseek-ai/DeepSeek-R1](https://huggingface.co/deepseek-ai/DeepSeek-R1)
+- **基座論文**　[DeepSeek-V3 Technical Report](https://arxiv.org/abs/2412.19437)
+- **官方專案**　[DeepSeek · R1 專案與評測說明](https://github.com/deepseek-ai/DeepSeek-R1)
+
+首列為 R1 的推理訓練論文。V3 報告用於比對基座架構。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/deepseek-r1.py)
+
 [![DeepSeek-R1 · V3 base · reasoning RL](../diagrams/deepseek-r1.svg)](../diagrams/deepseek-r1.svg)
 
 ## 適合與限制
@@ -46,8 +58,6 @@ python examples/deepseek-r1.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [deepseek-ai/DeepSeek-R1 / config.json](https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/main/config.json)
-2. [模型卡 · deepseek-ai/DeepSeek-R1](https://huggingface.co/deepseek-ai/DeepSeek-R1)
-3. [arXiv · 2412.19437](https://arxiv.org/abs/2412.19437)

@@ -6,6 +6,15 @@
 
 在 93 層內安排 69 個 KDA 和 24 個門控 MLA 層，另用 AttnRes 跨層混合，再把專家路由搬進潛在空間。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Kimi K3 · Technical Report](https://github.com/MoonshotAI/Kimi-K3/blob/main/k3_tech_report.pdf)
+- **模型實作**　[Moonshot · modeling_kimi_k3.py](https://huggingface.co/moonshotai/Kimi-K3/blob/main/modeling_kimi_k3.py)
+- **原廠模型**　[moonshotai/Kimi-K3](https://huggingface.co/moonshotai/Kimi-K3)
+- **官方專案**　[Moonshot · Kimi K3](https://github.com/MoonshotAI/Kimi-K3)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/kimi-k3.py)
+
 [![Kimi K3 · 69 KDA + 24 gated MLA](../diagrams/kimi-k3.svg)](../diagrams/kimi-k3.svg)
 
 ## 適合與限制
@@ -45,7 +54,6 @@ python examples/kimi-k3.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [moonshotai/Kimi-K3 / config.json](https://huggingface.co/moonshotai/Kimi-K3/blob/main/config.json)
-2. [模型卡 · moonshotai/Kimi-K3](https://huggingface.co/moonshotai/Kimi-K3)

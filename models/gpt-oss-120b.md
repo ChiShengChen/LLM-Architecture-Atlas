@@ -6,6 +6,14 @@
 
 和 20B 版一樣每層選四條分支，候選池從 32 擴至 128，堆疊從 24 擴至 36 層。
 
+## 官方論文與程式
+
+- **模型卡**　[gpt-oss-120b & gpt-oss-20b Model Card](https://arxiv.org/abs/2508.10925)
+- **模型實作**　[OpenAI · PyTorch 參考實作](https://github.com/openai/gpt-oss/blob/main/gpt_oss/torch/model.py)
+- **原廠模型**　[openai/gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/gpt-oss-120b.py)
+
 [![gpt-oss · 120B · 4 of 128 · window 128](../diagrams/gpt-oss-120b.svg)](../diagrams/gpt-oss-120b.svg)
 
 ## 適合與限制
@@ -45,7 +53,7 @@ python examples/gpt-oss-120b.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [openai/gpt-oss-120b / config.json](https://huggingface.co/openai/gpt-oss-120b/blob/main/config.json)
 2. [openai.com · introducing gpt oss](https://openai.com/index/introducing-gpt-oss/)

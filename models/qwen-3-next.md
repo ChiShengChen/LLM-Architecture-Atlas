@@ -6,6 +6,14 @@
 
 每四層有三層用門控差分更新矩陣狀態，第四層用全注意力。512 個專家中每步選 10 個。
 
+## 官方論文與程式
+
+- **技術文章**　[Qwen3-Next: Towards Ultimate Training & Inference Efficiency](https://qwen.ai/blog?id=qwen3-next)
+- **官方專案**　[QwenLM · Next、3.5、3.6 系列共用專案](https://github.com/QwenLM/Qwen3.8)
+- **原廠模型**　[Qwen/Qwen3-Next-80B-A3B-Instruct](https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/qwen-3-next.py)
+
 [![Qwen3-Next · 80B-A3B · 3 recurrent then 1 full](../diagrams/qwen-3-next.svg)](../diagrams/qwen-3-next.svg)
 
 ## 適合與限制
@@ -45,7 +53,6 @@ python examples/qwen-3-next.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [Qwen/Qwen3-Next-80B-A3B-Instruct / config.json](https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/main/config.json)
-2. [模型卡 · Qwen/Qwen3-Next-80B-A3B-Instruct](https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct)

@@ -6,6 +6,17 @@
 
 8B 主幹改用 8 個 KV 頭和 128,256 列詞表，和 Llama 2 的小尺寸配置不同。
 
+## 官方論文與程式
+
+- **模型卡**　[Meta Llama 3 · 8B](https://huggingface.co/meta-llama/Meta-Llama-3-8B)
+- **模型實作**　[Meta · Llama 3 / model.py](https://github.com/meta-llama/llama3/blob/main/llama/model.py)
+- **原廠模型**　[meta-llama/Meta-Llama-3-8B](https://huggingface.co/meta-llama/Meta-Llama-3-8B)
+- **家族論文**　[The Llama 3 Herd of Models](https://arxiv.org/abs/2407.21783)
+
+模型卡對應最初的 8B 版。家族論文另含後續版本的實驗。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/llama-3.py)
+
 [![Llama 3 · 8B · GQA reaches the 8B tier](../diagrams/llama-3.svg)](../diagrams/llama-3.svg)
 
 ## 適合與限制
@@ -44,7 +55,6 @@ python examples/llama-3.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [NousResearch/Meta-Llama-3-8B / config.json](https://huggingface.co/NousResearch/Meta-Llama-3-8B/blob/main/config.json)
-2. [模型卡 · meta-llama/Meta-Llama-3-8B](https://huggingface.co/meta-llama/Meta-Llama-3-8B)

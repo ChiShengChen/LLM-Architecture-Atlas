@@ -6,6 +6,15 @@
 
 介面接受文字、圖像、聲音、影片及文件。測試以來源檔案與逐欄答案的關係為主。
 
+## 官方論文與程式
+
+- **模型卡**　[Gemini 4 Carbon · Model Card](https://deepmind.google/models/model-cards/gemini-4-carbon/)
+- **Python SDK**　[Google · python-genai](https://github.com/googleapis/python-genai)
+
+此連結是供應商的用戶端程式。模型內部實作未附，歷史端點也可能已停用。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/gemini-4-carbon.py)
+
 [![Gemini 4 Carbon · Multimodal reasoning](../diagrams/gemini-4-carbon.svg)](../diagrams/gemini-4-carbon.svg)
 
 ## 適合與限制
@@ -37,7 +46,7 @@ python examples/gemini-4-carbon.py
 
 另有選用的 `gemini-4-carbon` [單次連線範例](../docs/method.md#live)。離線執行只列出請求內容，不讀取金鑰。
 
-## 查核來源
+## 其他查核來源
 
 1. [blog.google · introducing gemini 4 carbon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/)
 2. [ai.google.dev · models](https://ai.google.dev/gemini-api/docs/models)

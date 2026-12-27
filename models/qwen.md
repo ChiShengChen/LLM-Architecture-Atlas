@@ -6,6 +6,14 @@
 
 設定的 seq_length 為 8,192，max_position_embeddings 為 32,768。門控雙分支合計 22,016，每支 11,008。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Qwen Technical Report](https://arxiv.org/abs/2309.16609)
+- **模型實作**　[Qwen · modeling_qwen.py](https://huggingface.co/Qwen/Qwen-7B/blob/main/modeling_qwen.py)
+- **原廠模型**　[Qwen/Qwen-7B](https://huggingface.co/Qwen/Qwen-7B)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/qwen.py)
+
 [![Qwen · 7B · Dynamic NTK · base 8,192](../diagrams/qwen.svg)](../diagrams/qwen.svg)
 
 ## 適合與限制
@@ -42,9 +50,6 @@ python examples/qwen.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [Qwen/Qwen-7B / config.json](https://huggingface.co/Qwen/Qwen-7B/blob/main/config.json)
-2. [arXiv · 2309.16609](https://arxiv.org/abs/2309.16609)
-3. [Qwen/Qwen-7B / modeling_qwen.py](https://huggingface.co/Qwen/Qwen-7B/blob/main/modeling_qwen.py)
-4. [模型卡 · Qwen/Qwen-7B](https://huggingface.co/Qwen/Qwen-7B)

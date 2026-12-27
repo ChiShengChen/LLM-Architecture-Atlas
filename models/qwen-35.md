@@ -6,6 +6,16 @@
 
 文字主幹每組放三層 Gated DeltaNet 和一層門控注意力，各接 MoE。視覺塔另計。
 
+## 官方論文與程式
+
+- **技術文章**　[Qwen3.5 · 原生多模態智能體](https://qwen.ai/blog?id=qwen3.5)
+- **官方專案**　[QwenLM · Next、3.5、3.6 系列共用專案](https://github.com/QwenLM/Qwen3.8)
+- **原廠模型**　[Qwen/Qwen3.5-35B-A3B](https://huggingface.co/Qwen/Qwen3.5-35B-A3B)
+
+延伸資料中的 Gated Delta Networks 論文說明採用的方法。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/qwen-35.py)
+
 [![Qwen3.5 · 35B-A3B · 10 groups of 3 plus 1](../diagrams/qwen-35.svg)](../diagrams/qwen-35.svg)
 
 ## 適合與限制
@@ -45,8 +55,7 @@ python examples/qwen-35.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [Qwen/Qwen3.5-35B-A3B / config.json](https://huggingface.co/Qwen/Qwen3.5-35B-A3B/blob/main/config.json)
-2. [模型卡 · Qwen/Qwen3.5-35B-A3B](https://huggingface.co/Qwen/Qwen3.5-35B-A3B)
-3. [arXiv · 2412.06464](https://arxiv.org/abs/2412.06464)
+2. [arXiv · 2412.06464](https://arxiv.org/abs/2412.06464)

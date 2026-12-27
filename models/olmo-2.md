@@ -6,6 +6,14 @@
 
 先正規化查詢與鍵，子層計算後再做 RMSNorm，最後加回主線。這和 GPT-1 的加完再正規化不同。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[2 OLMo 2 Furious](https://arxiv.org/abs/2501.00656)
+- **訓練框架**　[AllenAI · OLMo](https://github.com/allenai/OLMo)
+- **原廠模型**　[allenai/OLMo-2-1124-7B](https://huggingface.co/allenai/OLMo-2-1124-7B)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/olmo-2.py)
+
 [![OLMo 2 · 7B · Normalize branch outputs](../diagrams/olmo-2.svg)](../diagrams/olmo-2.svg)
 
 ## 適合與限制
@@ -42,8 +50,6 @@ python examples/olmo-2.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [allenai/OLMo-2-1124-7B / config.json](https://huggingface.co/allenai/OLMo-2-1124-7B/blob/main/config.json)
-2. [arXiv · 2501.00656](https://arxiv.org/abs/2501.00656)
-3. [模型卡 · allenai/OLMo-2-1124-7B](https://huggingface.co/allenai/OLMo-2-1124-7B)

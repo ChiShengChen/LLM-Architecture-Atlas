@@ -6,6 +6,17 @@
 
 保留 K3 的 69 加 24 層配置，將全域路徑換成帶索引的稀疏讀取，每次最多選 2,048 個位置。
 
+## 官方論文與程式
+
+- **技術文章**　[Kimi K3.1 Pro · Advancing Open Intelligence](https://www.kimi.com/en/blog/kimi-k3-1-pro)
+- **部分實作**　[Moonshot · K3.1 Pro 編碼程式 encoding_k3.py](https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/main/encoding_k3.py)
+- **原廠模型**　[moonshotai/Kimi-K3.1-Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)
+- **家族實作**　[K3 基座 · modeling_kimi_k3.py](https://huggingface.co/moonshotai/Kimi-K3/blob/main/modeling_kimi_k3.py)
+
+原廠編碼程式對應 3.1 Pro。另列 K3 的實作作為對照，不視為 3.1 的完整實作。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/kimi-k31.py)
+
 [![Kimi K3.1 Pro · 69 KDA + 24 gated DSA](../diagrams/kimi-k31.svg)](../diagrams/kimi-k31.svg)
 
 ## 適合與限制
@@ -46,7 +57,6 @@ python examples/kimi-k31.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [moonshotai/Kimi-K3.1-Pro / config.json](https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/main/config.json)
-2. [模型卡 · moonshotai/Kimi-K3.1-Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)

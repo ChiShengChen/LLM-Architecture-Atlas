@@ -6,6 +6,14 @@
 
 這個尺寸採用 Pre-LN 和 ReLU，保留 GPT 式學習位置，適合把 FFN 啟動函數獨立抽換。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[OPT: Open Pre-trained Transformer Language Models](https://arxiv.org/abs/2205.01068)
+- **訓練框架**　[Meta · metaseq](https://github.com/facebookresearch/metaseq)
+- **原廠模型**　[facebook/opt-6.7b](https://huggingface.co/facebook/opt-6.7b)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/opt.py)
+
 [![OPT · 6.7B · ReLU decoder reference](../diagrams/opt.svg)](../diagrams/opt.svg)
 
 ## 適合與限制
@@ -42,7 +50,6 @@ python examples/opt.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [facebook/opt-6.7b / config.json](https://huggingface.co/facebook/opt-6.7b/blob/main/config.json)
-2. [arXiv · 2205.01068](https://arxiv.org/abs/2205.01068)

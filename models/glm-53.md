@@ -6,6 +6,17 @@
 
 設定中 index_topk_freq 為 4，候選上限為 2,048，前三層是稠密 FFN。
 
+## 官方論文與程式
+
+- **技術文章**　[GLM-5.3 · Frontier Coding with Emergent Cyber Capabilities](https://z.ai/blog/glm-5.3)
+- **官方專案**　[Z.ai · GLM-5 家族專案與部署說明](https://github.com/zai-org/GLM-5)
+- **原廠模型**　[zai-org/GLM-5.3](https://huggingface.co/zai-org/GLM-5.3)
+- **家族論文**　[GLM-5: from Vibe Coding to Agentic Engineering](https://arxiv.org/abs/2602.15763)
+
+版本細節以 5.3 技術文章為準。家族論文描述原始 GLM-5。
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/glm-53.py)
+
 [![GLM-5.3 · Index frequency 4 · top 2,048](../diagrams/glm-53.svg)](../diagrams/glm-53.svg)
 
 ## 適合與限制
@@ -46,7 +57,6 @@ python examples/glm-53.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [zai-org/GLM-5.3 / config.json](https://huggingface.co/zai-org/GLM-5.3/blob/main/config.json)
-2. [模型卡 · zai-org/GLM-5.3](https://huggingface.co/zai-org/GLM-5.3)

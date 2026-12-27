@@ -6,6 +6,14 @@
 
 此版是 30 層稠密主幹，32 頭查詢對應 32 頭 KV，保留作後續 DeepSeekMoE 的比較點。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[DeepSeek LLM: Scaling Open-Source Language Models with Longtermism](https://arxiv.org/abs/2401.02954)
+- **官方專案**　[DeepSeek · DeepSeek-LLM](https://github.com/deepseek-ai/DeepSeek-LLM)
+- **原廠模型**　[deepseek-ai/deepseek-llm-7b-base](https://huggingface.co/deepseek-ai/deepseek-llm-7b-base)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/deepseek-llm.py)
+
 [![DeepSeek LLM · 7B · Dense predecessor to MoE](../diagrams/deepseek-llm.svg)](../diagrams/deepseek-llm.svg)
 
 ## 適合與限制
@@ -42,6 +50,6 @@ python examples/deepseek-llm.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [deepseek-ai/deepseek-llm-7b-base / config.json](https://huggingface.co/deepseek-ai/deepseek-llm-7b-base/blob/main/config.json)

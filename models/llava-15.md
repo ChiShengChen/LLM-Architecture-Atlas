@@ -6,6 +6,14 @@
 
 336 像素圖經 14 像素 patch 切成 24×24 個區塊，經視覺編碼器及 MLP 投影後送入文字主幹。
 
+## 官方論文與程式
+
+- **論文／技術報告**　[Improved Baselines with Visual Instruction Tuning](https://arxiv.org/abs/2310.03744)
+- **官方專案**　[原作者 · LLaVA](https://github.com/haotian-liu/LLaVA)
+- **原廠模型**　[liuhaotian/llava-v1.5-7b](https://huggingface.co/liuhaotian/llava-v1.5-7b)
+
+[全部模型的官方連結](../docs/official.md) · [本圖鑑的 Python 示範](../examples/llava-15.py)
+
 [![LLaVA 1.5 · 7B · CLIP patches to Vicuna tokens](../diagrams/llava-15.svg)](../diagrams/llava-15.svg)
 
 ## 適合與限制
@@ -42,8 +50,7 @@ python examples/llava-15.py
 
 使用隨機權重與縮小後的尺寸，執行一個代表週期。數值僅供檢查運算流程，不衡量原模型能力。
 
-## 查核來源
+## 其他查核來源
 
 1. [llava-hf/llava-1.5-7b-hf / config.json](https://huggingface.co/llava-hf/llava-1.5-7b-hf/blob/main/config.json)
-2. [arXiv · 2310.03744](https://arxiv.org/abs/2310.03744)
-3. [lmsys/vicuna-7b-v1.5 / config.json](https://huggingface.co/lmsys/vicuna-7b-v1.5/blob/main/config.json)
+2. [lmsys/vicuna-7b-v1.5 / config.json](https://huggingface.co/lmsys/vicuna-7b-v1.5/blob/main/config.json)
