@@ -6,6 +6,14 @@
 
 [官方論文與程式總表](docs/official.md)　·　[閱讀比較與推導](docs/survey.md)　·　[規格與限制](docs/method.md)　·　[比較表 CSV](data/comparison.csv)　·　[結構化資料](data/models.json)
 
+### 影音導讀｜大語言模型的演變
+
+[![從 GPT-1 到 2026 年，22 層怎麼執行 44 次？華語旁白、繁體中文字幕，片長 3 分 50 秒](video/cover.jpg)](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/video/LLM-Evolution-zh-TW.mp4)
+
+**[觀看或下載影片](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/video/LLM-Evolution-zh-TW.mp4)**　·　[12 章筆記與官方資料](video/README.md)　·　[繁中字幕](video/LLM-Evolution-zh-TW.srt)
+
+跟著「鑰匙放在哪裡？」看模型怎麼選線索、存鍵值和分配運算。00:37 有兩題看圖練習，02:54 回到 Nanbeige 的 22 層之謎。影片採用 AI 合成華語旁白與原創配樂。
+
 [![Nanbeige architecture](diagrams/nanbeige-42.svg)](models/nanbeige-42.md)
 
 ### 查論文與原廠實作
