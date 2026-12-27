@@ -1,0 +1,25 @@
+"""Run from any directory. RWKV-4 · 430M / Weighted key-value recurrence.
+依序更新帶衰減的分子及分母，展示 WKV 與 token shift。用固定衰減取代完整 time-first 與通道別參數。
+"""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from demo import main, run
+
+MODEL_ID = "rwkv-4"
+
+
+def experiment(seed=7):
+    result = run(MODEL_ID, seed=seed)
+    assert result["output"] == [1, 12, 67]
+    assert result["earlier_logit_change"] < 1e-5
+    return result
+
+
+if __name__ == "__main__":
+    if len(sys.argv) == 1:
+        import json
+        print(json.dumps(experiment(), ensure_ascii=False, indent=2))
+    else:
+        main(MODEL_ID)

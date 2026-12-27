@@ -1,0 +1,13 @@
+{
+  "physical_blocks": 22,
+  "block_calls": 44,
+  "query_heads": 48,
+  "kv_heads": 8,
+  "toy_head_width": 4,
+  "toy_shared_stack_parameters": 3079296,
+  "toy_untied_stack_parameters": 6158592,
+  "equal_before_perturbation": true,
+  "max_gradient_sum_error": 0.0,
+  "max_logit_change_after_perturbation": 0.008804650134892511,
+  "reference_full_separate_kv_GiB": 44.0
+}

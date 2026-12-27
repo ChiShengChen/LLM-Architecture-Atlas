@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="1280" viewBox="0 0 1180 1280" role="img" aria-labelledby="title desc">
+<title id="title">T5 Base</title><desc id="desc">雙向編碼器讀來源，因果解碼器額外用交叉注意力查詢來源。512 是此設定位置欄位，使用相對位置桶。</desc>
+<rect x="0" y="0" width="1180" height="1280" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="0" y="0" width="1180" height="10" rx="0" fill="#087861" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<text x="48" y="56" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="17.00" fill="#087861" letter-spacing="2">LLM   /   ARCHITECTURE ATLAS</text>
+<text x="1132" y="56" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-weight="600" font-size="18.00" fill="#45616C" letter-spacing="0">Google    /    2019      •      008</text>
+<text x="44" y="129" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="53.00" fill="#112E3B" letter-spacing="0">T5 Base</text>
+<rect x="48" y="161" width="1084" height="100" rx="14" fill="#F6F9F9" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<text x="72" y="196" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="15.00" fill="#45616C" letter-spacing="1.2">ENC + DEC</text>
+<text x="72" y="235" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="28.00" fill="#112E3B" letter-spacing="0">12 + 12</text>
+<polyline points="320,182 320,239" fill="none" stroke="#D7E2E4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="342" y="196" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="15.00" fill="#45616C" letter-spacing="1.2">MODEL WIDTH</text>
+<text x="342" y="235" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="28.00" fill="#112E3B" letter-spacing="0">768</text>
+<polyline points="590,182 590,239" fill="none" stroke="#D7E2E4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="612" y="196" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="15.00" fill="#45616C" letter-spacing="1.2">VOCAB ROWS</text>
+<text x="612" y="235" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="28.00" fill="#112E3B" letter-spacing="0">32,128</text>
+<polyline points="860,182 860,239" fill="none" stroke="#D7E2E4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="882" y="196" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="15.00" fill="#45616C" letter-spacing="1.2">POSITION FIELD</text>
+<text x="882" y="235" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="28.00" fill="#112E3B" letter-spacing="0">512</text>
+<text x="49" y="308" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="17.00" fill="#087861" letter-spacing="1.3">01    /    DATA FLOW</text>
+<text x="596" y="308" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-weight="500" font-size="17.00" fill="#45616C" letter-spacing="0">read upward</text>
+<text x="645" y="308" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="17.00" fill="#087861" letter-spacing="1.3">02    /    MECHANISM</text>
+<rect x="48" y="331" width="548" height="851" rx="24" fill="#F6F9F9" stroke="#D7E2E4" stroke-width="2" stroke-dasharray="none"/>
+<rect x="69" y="459" width="476" height="544" rx="20" fill="#E0F5EE" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<text x="87" y="490" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="16.26" fill="#087861" letter-spacing="0">Dual stack   /   12 + 12</text>
+<polyline points="292,924.5 292,877.25" fill="none" stroke="#112E3B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="292,877.25 297,887.25 287,887.25" fill="#112E3B"/>
+<rect x="123.0" y="924.5" width="338" height="53" rx="12" fill="#112E3B" stroke="#112E3B" stroke-width="2" stroke-dasharray="none"/>
+<text x="292" y="958.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-weight="650" font-size="22.00" fill="#FFFFFF" letter-spacing="0">Encoder self-attention</text>
+<polyline points="292,823.25 292,776.0" fill="none" stroke="#112E3B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="292,776.0 297,786.0 287,786.0" fill="#112E3B"/>
+<rect x="123.0" y="823.25" width="338" height="53" rx="12" fill="#087861" stroke="#087861" stroke-width="2" stroke-dasharray="none"/>
+<text x="292" y="856.75" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-weight="650" font-size="22.00" fill="#FFFFFF" letter-spacing="0">Encoder FFN</text>
+<polyline points="292,722.0 292,674.75" fill="none" stroke="#112E3B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="292,674.75 297,684.75 287,684.75" fill="#112E3B"/>
+<rect x="123.0" y="722.0" width="338" height="53" rx="12" fill="#E0F5EE" stroke="#087861" stroke-width="2" stroke-dasharray="none"/>
+<text x="292" y="755.5" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-weight="650" font-size="22.00" fill="#087861" letter-spacing="0">Encoder memory</text>
+<polyline points="292,620.75 292,573.5" fill="none" stroke="#112E3B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="292,573.5 297,583.5 287,583.5" fill="#112E3B"/>
+<rect x="123.0" y="620.75" width="338" height="53" rx="12" fill="#112E3B" stroke="#112E3B" stroke-width="2" stroke-dasharray="none"/>
+<text x="292" y="654.25" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-weight="650" font-size="22.00" fill="#FFFFFF" letter-spacing="0">Decoder cross-attention</text>
+<rect x="123.0" y="519.5" width="338" height="53" rx="12" fill="#087861" stroke="#087861" stroke-width="2" stroke-dasharray="none"/>
+<text x="292" y="553.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-weight="650" font-size="22.00" fill="#FFFFFF" letter-spacing="0">Decoder FFN</text>
+<polyline points="292,1022 292,978.5" fill="none" stroke="#112E3B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="292,978.5 297,988.5 287,988.5" fill="#112E3B"/>
+<polyline points="292,519.5 292,420" fill="none" stroke="#112E3B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="292,420 297,430 287,430" fill="#112E3B"/>
+<polyline points="292,1106 292,1078" fill="none" stroke="#112E3B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="292,1078 297,1088 287,1088" fill="#112E3B"/>
+<rect x="97.0" y="362.0" width="390" height="56" rx="12" fill="#112E3B" stroke="#112E3B" stroke-width="2" stroke-dasharray="none"/>
+<text x="292" y="397" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-weight="650" font-size="22.00" fill="#FFFFFF" letter-spacing="0">Final norm → LM head</text>
+<rect x="99.5" y="1022.0" width="385" height="56" rx="12" fill="#FFFFFF" stroke="#8BA2AB" stroke-width="2" stroke-dasharray="none"/>
+<text x="292" y="1057" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-weight="650" font-size="22.00" fill="#112E3B" letter-spacing="0">Source embeddings</text>
+<rect x="99.5" y="1106.0" width="385" height="56" rx="12" fill="#E0F5EE" stroke="#087861" stroke-width="2" stroke-dasharray="none"/>
+<text x="292" y="1141" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-weight="650" font-size="22.00" fill="#087861" letter-spacing="0">Source tokens</text>
+<rect x="415.5" y="575.75" width="163" height="35" rx="12" fill="#E0F5EE" stroke="#087861" stroke-width="2" stroke-dasharray="none"/>
+<text x="497" y="600.25" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-weight="650" font-size="22.00" fill="#087861" letter-spacing="0">Causal self</text>
+<polyline points="491,611.25 491,647.25 462.0,647.25" fill="none" stroke="#087861" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="462.0,647.25 472.0,642.25 472.0,652.25" fill="#087861"/>
+<text x="521" y="564.25" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-weight="600" font-size="15.00" fill="#45616C" letter-spacing="0">target</text>
+<rect x="643" y="331" width="489" height="439" rx="23" fill="#FFFFFF" stroke="#D7E2E4" stroke-width="2" stroke-dasharray="none"/>
+<text x="671" y="377" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="27.00" fill="#112E3B" letter-spacing="0">Feed-forward</text>
+<rect x="712.0" y="413.0" width="350" height="48" rx="12" fill="#E0F5EE" stroke="#087861" stroke-width="2" stroke-dasharray="none"/>
+<text x="887" y="444" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-weight="650" font-size="22.00" fill="#087861" letter-spacing="0">Down projection</text>
+<rect x="717.0" y="503.0" width="340" height="48" rx="12" fill="#087861" stroke="#087861" stroke-width="2" stroke-dasharray="none"/>
+<text x="887" y="534" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-weight="650" font-size="22.00" fill="#FFFFFF" letter-spacing="0">ReLU</text>
+<rect x="712.0" y="684.0" width="350" height="48" rx="12" fill="#FFFFFF" stroke="#8BA2AB" stroke-width="2" stroke-dasharray="none"/>
+<text x="887" y="715" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-weight="650" font-size="22.00" fill="#112E3B" letter-spacing="0">Hidden state</text>
+<polyline points="887,503 887,462" fill="none" stroke="#112E3B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="887,462 892,472 882,472" fill="#112E3B"/>
+<rect x="717.0" y="589.5" width="340" height="51" rx="12" fill="#FFFFFF" stroke="#8BA2AB" stroke-width="2" stroke-dasharray="none"/>
+<text x="887" y="622" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-weight="650" font-size="22.00" fill="#112E3B" letter-spacing="0">Expand</text>
+<polyline points="887,684 887,642" fill="none" stroke="#112E3B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="887,642 892,652 882,652" fill="#112E3B"/>
+<polyline points="887,589 887,552" fill="none" stroke="#112E3B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="887,552 892,562 882,562" fill="#112E3B"/>
+<text x="646" y="819" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="17.00" fill="#087861" letter-spacing="1.3">03    /    LAYER NOTES</text>
+<rect x="643" y="843" width="489" height="339" rx="23" fill="#F6F9F9" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<text x="669" y="892" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="23.00" fill="#112E3B" letter-spacing="0">12 encoder + 12 decoder</text>
+<polyline points="669,915 1105,915" fill="none" stroke="#D7E2E4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="669" y="947" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="500" font-size="18.00" fill="#45616C" letter-spacing="0">Mixer</text>
+<text x="1106" y="947" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="19.00" fill="#112E3B" letter-spacing="0">MHA</text>
+<polyline points="669,964 1105,964" fill="none" stroke="#D7E2E4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="669" y="996" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="500" font-size="18.00" fill="#45616C" letter-spacing="0">Q / KV</text>
+<text x="1106" y="996" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="19.00" fill="#112E3B" letter-spacing="0">12 / 12   ·   d = 64</text>
+<polyline points="669,1013 1105,1013" fill="none" stroke="#D7E2E4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="669" y="1045" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="500" font-size="18.00" fill="#45616C" letter-spacing="0">Position</text>
+<text x="1106" y="1045" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="19.00" fill="#112E3B" letter-spacing="0">bucket bias</text>
+<polyline points="669,1062 1105,1062" fill="none" stroke="#D7E2E4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="669" y="1094" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="500" font-size="18.00" fill="#45616C" letter-spacing="0">Inner width</text>
+<text x="1106" y="1094" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="19.00" fill="#112E3B" letter-spacing="0">3,072</text>
+<polyline points="669,1111 1105,1111" fill="none" stroke="#D7E2E4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="669" y="1143" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="500" font-size="18.00" fill="#45616C" letter-spacing="0">Stack</text>
+<text x="1106" y="1143" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="19.00" fill="#112E3B" letter-spacing="0">Enc + dec</text>
+<polyline points="48,1211 1132,1211" fill="none" stroke="#D7E2E4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="48" y="1252" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="16.00" fill="#087861" letter-spacing="1">MODEL SPEC</text>
+<text x="319" y="1252" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-weight="500" font-size="17.00" fill="#45616C" letter-spacing="0">t5    /    schematic</text>
+<text x="1132" y="1252" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-weight="600" font-size="17.00" fill="#45616C" letter-spacing="0">2026  ·  12  ·  27</text>
+</svg>
