@@ -1,66 +1,58 @@
 # LLM Architecture Atlas
 
-**從 GPT-1 到 2026 年的語言模型架構圖鑑**　·　繁體中文導讀　·　English diagrams　·　CPU Python
+**基礎模型架構圖鑑**　·　2018–2026　·　繁體中文
 
-為什麼有些 3B 模型只存 22 層，卻會執行 44 次？為什麼比較大的模型反而需要較小的 KV 快取？這裡把每個模型的資料流、設計取捨、原始依據和能跑的實驗放在一起。
+[逐年索引](#catalog) · [Python](#quickstart) · [排行榜](#results) · [看影片](#videos) · [EEG 專題](timeseries/eeg.md)
 
-[官方論文與程式總表](docs/official.md)　·　[閱讀比較與推導](docs/survey.md)　·　[規格與限制](docs/method.md)　·　[比較表 CSV](data/comparison.csv)　·　[結構化資料](data/models.json)
+從 GPT-1 讀到多模態與生理訊號。為什麼只存 22 層權重，卻要做 44 次層計算？找到「藍盒」和「鑰匙」就能判斷鑰匙在哪一盒嗎？換一頂腦波帽，通道順序還重要嗎？點圖看架構與實驗。
 
-### 實務篇｜從架構讀到部署
+<table>
+<tr>
+<th width="29%"><a href="#catalog">語言模型<br>152 篇</a></th>
+<th width="40%"><a href="multimodal/README.md">多模態<br>49 篇</a></th>
+<th width="31%"><a href="timeseries/README.md">時間序列<br>69 篇</a></th>
+</tr>
+<tr>
+<td align="center"><a href="models/nanbeige-42.md"><img src="diagrams/nanbeige-42.svg" alt="Nanbeige 4.2 讓同一組 22 層權重執行兩趟"></a></td>
+<td align="center"><a href="multimodal/models/clip.md"><img src="multimodal/diagrams/clip.svg" alt="CLIP 分別編碼影像與文字，再計算向量相似度"></a></td>
+<td align="center"><a href="timeseries/models/lcm.md"><img src="timeseries/diagrams/lcm-pretraining.svg" alt="LCMv1 的教師與學生分支如何對齊表示和重建腦波"></a></td>
+</tr>
+<tr>
+<td align="center"><b>Nanbeige</b><br><a href="docs/survey.md">架構演變</a><br><a href="docs/official.md">官方來源</a></td>
+<td align="center"><b>CLIP</b><br><a href="multimodal/review.md">跨模態比較</a><br><a href="multimodal/index.csv">資料來源</a></td>
+<td align="center"><b>LCMv1</b><br><a href="timeseries/review.md">時序綜述</a><br><a href="timeseries/index.csv">資料來源</a></td>
+</tr>
+</table>
 
-**[跨分冊工作台](practice/README.md)**　·　[架構演化與數學](practice/architecture.md)　·　[訓練與推論成本](practice/training.md)　·　[270 筆分類 CSV](practice/crosswalk.csv)　·　[下載離線計算器](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/practice/Atlas-Lab.html)
+[三冊索引 CSV](practice/crosswalk.csv) 共 **270 筆條目**。同一研究可從不同角度收錄，跨冊有重複。每篇附架構圖或公開介面圖、優缺點、來源與 Python 範例。只公開 API 的模型會標明可驗證的範圍。
 
-**[真實權重與實驗協定](bench/README.md)**　·　[EEG 校正曲線與跨域比較](bench/eeg.md)　·　[失敗案例與洩漏](bench/failures.md)　·　[結果與配對區間](bench/tables.md)　·　[來源及資料重疊](bench/sources.md)
+**按任務閱讀**　[文件檢索 ColPali](multimodal/models/colpali.md) · [時間序列預測](timeseries/README.md#forecast) · [腦波 EEG](timeseries/README.md#eeg) · [心電 ECG](timeseries/README.md#ecg) · [其他生理訊號](timeseries/README.md#bio)
 
-### 研究篇｜額外資料、計算量和模型選擇
+**作者研究**　[Chi-Sheng Chen 的 13 篇 EEG 作品](timeseries/eeg.md) 已計入時序分冊。先看 [LCMv1 預訓練架構](timeseries/diagrams/lcm-pretraining.svg)、[CPU 檢查](timeseries/lcm_run.json) 與 [三個種子的重作結果](timeseries/models/lcm.md#lcm-reproduction)，再比較 [SPD Token Transformer](timeseries/models/spdeeg.md) 保留的空間關係。
 
-**[公開排行榜](leaderboard/README.md)**　·　[下載互動版 HTML](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/leaderboard/Atlas-Rank.html)　·　[成績 CSV](leaderboard/scores.csv)　·　[收錄與更新](leaderboard/CONTRIBUTING.md)
+<a id="quickstart"></a>
 
-同一批 IV-2a 測試試次，[跨人零校正](leaderboard/README.md#bnci-zero)和[本人前一場訓練](leaderboard/README.md#bnci-within)的第一名不同。再看 [WikiText-2 固定資料量](leaderboard/README.md#byte-end)和[近似等算力](scaling/tables.md)，哪種條件下加大模型才划算？
+## Python 快速開始
 
-[跨模態原理與實驗](alignment/README.md)　·　[融合與錯配的配對差異](alignment/tables.md)　·　[Scaling Law 實驗](scaling/README.md)　·　[留出測試與等算力比較](scaling/tables.md)
+建議使用 Python 3.12。下載專案後，只用標準函式庫就能跑這四個範例，無需 API 金鑰或預訓練權重。
 
-### 時間序列基礎模型｜遮住一段線，模型在學什麼？
+```bash
+git clone https://github.com/ChiShengChen/LLM-Architecture-Atlas.git
+cd LLM-Architecture-Atlas
+python -m practice.cost nanbeige-42 --context 4096
+python multimodal/demo.py colpali
+python timeseries/demo.py lcm
+python timeseries/demo.py heartlang
+```
 
-**[69 篇時間序列、EEG 與 ECG 圖鑑](timeseries/README.md)**　·　[比較綜述與論文數據](timeseries/review.md)　·　[2 分 32 秒華語動畫](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/timeseries/video/Time-Series-FM-zh-TW.mp4)　·　[逐字稿與字幕](timeseries/video/README.md)　·　[論文與程式表](timeseries/index.csv)
+- **語言模型**　`calls` 顯示 22 層跑兩趟共 44 次。單一序列、FP16、兩趟分開存 KV 時，4,096 個詞元的 `kv_bytes` 換算為 704 MiB。把長度改成 262,144，估值升至 44 GiB。[計算假設](practice/training.md)
+- **圖文檢索**　比較 `separate` 和 `bound`。在合成的紅藍盒子範例中，分開比對兩個詞會選到紅盒，要求兩者出現在同一處才會選到藍盒。[看推導](multimodal/models/colpali.md)
+- **生理訊號**　LCM 範例會顯示 352 個片段中有 264 個被遮住。HeartLang 的兩組合成波形峰距同為 800 毫秒，半高寬卻相差 46 毫秒。[看心搏圖解](timeseries/models/heartlang.md)
 
-從 [Chronos-3](timeseries/models/chronos3.md) 的預測區間，看到 [BrainOmni2](timeseries/models/brainomni2.md) 如何處理電極位置，再用 [HeartLang](timeseries/models/heartlang.md) 比較心搏間隔與波形。執行 `python timeseries/experiments.py` 可以驗證四個合成反例，包括受試者重疊如何讓分數虛高。分冊另列前導方法和專項對照，和多模態分冊分開計數。
+<details>
+<summary><b>安裝 PyTorch，驗證 22 層共享權重，或執行全部語言範例</b></summary>
 
-**[EEG 研究專題　·　Chi-Sheng Chen 的 13 篇作品](timeseries/eeg.md)**　·　[LCM 預訓練架構圖](timeseries/diagrams/lcm-pretraining.svg)　·　[1 分 35 秒華語動畫](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/timeseries/video/EEG-LCM-zh-TW.mp4)　·　[字幕與逐字稿](timeseries/video/eeg.md)
-
-### 多模態基礎模型｜鑰匙在哪個盒子裡？
-
-**[49 篇多模態模型圖鑑](multimodal/README.md)**　·　[跨架構比較與論文實驗](multimodal/review.md)　·　[1 分 54 秒華語動畫](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/multimodal/video/Multimodal-FM-zh-TW.mp4)　·　[文獻與程式表](multimodal/index.csv)
-
-從 [CLIP](multimodal/models/clip.md) 的整圖檢索，到 [ColPali](multimodal/models/colpali.md) 的局部比對，再看影音同步、圖像生成、機器人動作與 [EEG／MEG 跨感測器學習](multimodal/models/brainomni2.md)。執行 `python multimodal/demo.py colpali`，試著找出為什麼兩個詞各自匹配，答案仍然可能錯。分冊和主圖鑑有重疊，分開計數。
-
-### 影音導讀｜大語言模型的演變
-
-[![從 GPT-1 到 2026 年，22 層怎麼執行 44 次？華語旁白、繁體中文字幕，片長 3 分 50 秒](video/cover.jpg)](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/video/LLM-Evolution-zh-TW.mp4)
-
-**[觀看或下載影片](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/video/LLM-Evolution-zh-TW.mp4)**　·　[12 章筆記與官方資料](video/README.md)　·　[繁中字幕](video/LLM-Evolution-zh-TW.srt)
-
-跟著「鑰匙放在哪裡？」看模型怎麼選線索、存鍵值和分配運算。00:37 有兩題看圖練習，02:54 回到 Nanbeige 的 22 層之謎。影片採用 AI 合成華語旁白與原創配樂。
-
-[![Nanbeige architecture](diagrams/nanbeige-42.svg)](models/nanbeige-42.md)
-
-### 查論文與原廠實作
-
-每一列的「文獻」和「程式」可直接開啟原廠來源。[總表](docs/official.md) 另列權重與程式類型。進入模型頁可看到文獻全名和適用版本。表內「示範」連到本專案自行撰寫的 Python 實驗。SDK 指供應商的 API 用戶端，不包含底層模型。
-
-### 三條讀法
-
-| 想弄懂什麼 | 建議順序 | 跑完後看什麼 |
-|---|---|---|
-| 從零讀 Transformer | [GPT-1](models/gpt-1.md) → [GPT-2](models/gpt-2.md) → [LLaMA](models/llama.md) → [Llama 2](models/llama-2.md) | 正規化在加法前還是後、Q 與 KV 頭數是否相同 |
-| 推論記憶體去了哪 | [Mistral](models/mistral.md) → [Mixtral](models/mixtral.md) → [DeepSeek-V3](models/deepseek-v3.md) → [V4.1](models/deepseek-v41.md) | 視窗、啟用專家、壓縮快取與跨層讀取各改了哪一項 |
-| 深度與時間狀態 | [ALBERT](models/albert.md) → [Mamba](models/mamba.md) → [RWKV-7](models/rwkv-7.md) → [Nanbeige](models/nanbeige-42.md) → [Qwen4](models/qwen-4.md) | 迴圈是沿層、沿時間，還是對遮罩位置反覆預測 |
-
-<table><tr><td width="50%"><a href="models/gpt-1.md"><img alt="GPT-1 Post-LN" src="diagrams/gpt-1.svg"/></a></td><td width="50%"><a href="models/qwen-4.md"><img alt="Qwen4 hybrid" src="diagrams/qwen-4.svg"/></a></td></tr><tr><td><a href="models/deepseek-v41.md"><img alt="DeepSeek causal encoder-decoder" src="diagrams/deepseek-v41.svg"/></a></td><td><a href="models/gpt-63-astra.md"><img alt="GPT-6.3 Astra interface only" src="diagrams/gpt-63-astra.svg"/></a></td></tr></table>
-
-### 本機執行
-
-需要 Python 3.10 以上。預設不下載模型、不讀 API 金鑰、不發出網路請求。只跑閉源介面練習可省略 PyTorch 安裝。
+在專案根目錄執行。Windows PowerShell 啟用環境請改用 `.venv\Scripts\Activate.ps1`。
 
 ```bash
 python -m venv .venv
@@ -69,28 +61,124 @@ python -m pip install -r requirements.txt
 python demo.py --list
 python demo.py nanbeige-42
 python labs/loop_depth.py
+```
+
+最後一行應得到 `physical_blocks = 22`、`block_calls = 44`。這個縮小寬度的實驗另比較共享權重與獨立副本的梯度。[實驗輸出](data/loop-depth.json) · [152 份範例結果](data/demo-results.jsonl) · [重現說明](docs/method.md#results)
+
+```bash
 python examples/gpt-1.py
 python demo.py qwen-4 --length 24
 python demo.py gpt-63-astra
 python demo.py all > results.jsonl
-python -m unittest discover -s tests -v
+python timeseries/experiments.py
+```
+
+預設使用隨機權重或合成案例。要量測預訓練模型的表現，請依[公開權重實驗指南](bench/README.md)準備額外套件、資料與權重。
+
+</details>
+
+<a id="results"></a>
+
+## 實測與排行榜
+
+**[V10 公開排行榜](leaderboard/README.md)** 按資料、切分、訓練預算與指標分成 **54 組**，每組獨立排名。2026-12-28 的 258 筆成績包含 215 筆本庫實測、42 筆 Pythia 作者評測重算、1 筆解析基準。
+
+[語言](leaderboard/README.md#wiki-256)　·　[圖文](leaderboard/README.md#cifar-prompt)　·　[預測](leaderboard/README.md#etth2-48)　·　[EEG](leaderboard/README.md#bnci-zero)　·　[ECG](leaderboard/README.md#ptb-macro)　·　[成績 CSV](leaderboard/scores.csv)　·　[JSON 與來源](leaderboard/scores.json)　·　[新增結果](leaderboard/CONTRIBUTING.md)
+
+### 有了新使用者的腦波標記，還會選同一個模型嗎？
+
+用 BCI IV-2a 同一批資料測試兩種方法。9 位受試者在第二場共完成 2,592 個試次，先算每人的四分類平衡準確率，再對 9 人取平均。差值為 EEGPT 減去對數共變異數，單位是百分點。
+
+| 可用的訓練資料 | EEGPT | 對數共變異數 | 差值與配對 95% 區間 |
+|---|---:|---:|---:|
+| [只用其他 8 人](leaderboard/README.md#bnci-zero) | 43.71% | 36.73% | +6.98 ［+2.55, +12.19］ |
+| [加上本人 32 筆校正](leaderboard/README.md#bnci-k32) | 48.38% | 48.42% | −0.04 ［−2.33, +2.38］ |
+| [只用本人第一場 288 筆](leaderboard/README.md#bnci-within) | 55.59% | 67.67% | −12.08 ［−16.59, −7.64］ |
+
+EEGPT 在沒有個人標記時領先。加入 32 筆後，兩者幾乎打平，差值區間跨過零。只用本人第一場訓練時，對數共變異數領先。訓練資料的來源和數量都在變，無法把差距單獨歸因於預訓練。[校正曲線與限制](bench/eeg.md) · [九種方法全表](bench/eeg_tables.md)
+
+### 再改一個條件，結論還成立嗎？
+
+- **[V8　兩個頻帶對得上嗎？](alignment/README.md)** 在 IV-2a 用本人第一場訓練。只看 8–13 Hz 頻帶時，第二場的準確率為 52.20%。加入 13–30 Hz 後升至 61.84%。測試時把新增的頻帶循環錯開一個試次，準確率降到 43.17%。[實驗設計圖](alignment/flow.svg) · [圖文、EEG、ECG 與預測結果](alignment/tables.md)
+- **[V9　同樣的算力，該加大模型嗎？](scaling/README.md)** 在 WikiText-2 上比較參數量為 35,136 和 435,456 的兩個模型，以每個位元組的負對數概似（nat/byte）衡量驗證損失。各訓練 2,048 步時，大模型的平均驗證損失較低（1.7904 對 2.0113）。用 `6ND` 估算，兩者各分配約 375.68 GFLOP 時，小模型可訓練 1,740 步，大模型只能訓練 140 步，此時小模型的損失較低（2.0511 對 2.5745）。[規模熱圖](scaling/grid.svg) · [逐格誤差和計算假設](scaling/tables.md)
+
+**離線工具**　下載 [Atlas Lab 容量試算與校正曲線](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/practice/Atlas-Lab.html) 或 [Atlas Rank 互動排行榜](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/leaderboard/Atlas-Rank.html)，把 HTML 存到裝置後用瀏覽器開啟。可在本機切換比較條件。
+
+<details>
+<summary><b>V3–V7 實務篇與重現步驟</b></summary>
+
+| 工程問題 | 方法與證據 |
+|---|---|
+| 哪些位置可以交換資訊？ | [V3 架構推導](practice/architecture.md) · [GQA、RoPE、SSM、SPD 的 Python 對照](practice/mechanisms.py) |
+| 訓練、微調與部署要多少資源？ | [V4 訓練與推論成本](practice/training.md) · [容量估算程式](practice/cost.py) |
+| 預訓練權重比簡單基準好多少？ | [V5 實驗協定](bench/README.md) · [數值與配對區間](bench/tables.md) |
+| 換受試者或資料集後還有效嗎？ | [V6 跨人與跨域](bench/eeg.md) · [原始結果](bench/results/eeg.json) |
+| 分數為什麼可能虛高？ | [V7 失敗案例與資料洩漏](bench/failures.md) · [權重來源與資料重疊](bench/sources.md) |
+
+只需 Python 3.12 標準函式庫即可用 `python -S -m leaderboard.check` 核對 V8–V10 已保存的結果和報表。安裝根目錄的 PyTorch 套件後，可驗證圖鑑、執行測試，並產生可離線搜尋、比較兩款語言模型及匯出 SVG 的 `dist/Atlas.html`。
+
+```bash
 python tools/build.py --check
+python -m unittest discover -s tests -v
 python tools/build.py --html dist/Atlas.html
 ```
 
-Windows PowerShell 啟用虛擬環境可用 `.venv\Scripts\Activate.ps1`。以瀏覽器開啟最後一步產生的 HTML，可離線搜尋、放大圖、比較兩款模型及匯出 SVG。
+想比較不同時間序列的表示方式，可從 [Chronos-3 的預測分位數](timeseries/models/chronos3.md) 讀到 [BrainOmni2 的電極配置](timeseries/models/brainomni2.md)，再對照[同一模型如何連結 EEG 與 MEG](multimodal/models/brainomni2.md)。
 
-不方便安裝時，可先讀 [152 份離線執行結果](data/demo-results.jsonl) 和 [22 層共享實驗輸出](data/loop-depth.json)。[重現說明](docs/method.md#results) 列出環境與判讀方式。
+[實務篇總覽](practice/README.md) · [檢查紀錄](https://github.com/ChiShengChen/LLM-Architecture-Atlas/actions/workflows/atlas-check.yml)
 
-### 收錄原則
+</details>
 
-2026-12-27 快照共 **152 個代表版本**。以架構轉折和主要產品世代取樣，同架構的全部尺寸、量化衍生版及每日快照不逐一收錄。年份按相應版本首次公開論文、模型或發表年，年內依主題排列。每一列連到獨立圖、模型筆記和可直接執行的 Python 入口。
+<a id="videos"></a>
 
-- **91 個結構案例**含 80 個以公開設定或模型卡為主要依據、9 個另參考社群轉換設定、2 個依論文或局部披露繪製。採小尺寸隨機權重檢查機制。完整深度實驗另列。
-- **61 個 ◌ 介面案例**呈現公開行為或訓練流程。離線程式以合成正反例測試驗收規則，12 款另有選用的[真實 API 呼叫程式](docs/method.md#live)。沒有以猜測填入未公開尺寸。
-- 表內 `Q / KV` 指代表注意力分支。MLA 僅列 Q，混合架構請看分層說明。`k / N + s` 表示路由選取數、候選池及共享專家。`—` 表示未列或不適用。深度中的乘號為重複趟數，加號分隔不同堆疊。
+## 四支華語短片
+
+點封面播放或下載 MP4，點片名讀分章筆記。全系列約 9 分 51 秒，採 AI 合成華語旁白，附繁體中文字幕。
+
+| 語言模型 · 03:50 | 多模態 · 01:54 |
+|:---:|:---:|
+| [![22 層怎麼執行 44 次？](video/cover.jpg)](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/video/LLM-Evolution-zh-TW.mp4) | [![鑰匙在哪個盒子裡？](multimodal/video/cover.jpg)](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/multimodal/video/Multimodal-FM-zh-TW.mp4) |
+| [語言模型演變](video/README.md) · [字幕](video/LLM-Evolution-zh-TW.srt) | [圖文配對](multimodal/video/README.md) · [字幕](multimodal/video/Multimodal-FM-zh-TW.srt) |
+| **時序與心電 · 02:32** | **EEG 專題 · 01:35** |
+| [![相同的心跳間隔，波形也相同嗎？](timeseries/video/cover.jpg)](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/timeseries/video/Time-Series-FM-zh-TW.mp4) | [![換一頂腦波帽，還能比較嗎？](timeseries/video/eeg-cover.jpg)](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/timeseries/video/EEG-LCM-zh-TW.mp4) |
+| [時序遮罩](timeseries/video/README.md) · [字幕](timeseries/video/Time-Series-FM-zh-TW.srt) | [通道映射](timeseries/video/eeg.md) · [字幕](timeseries/video/EEG-LCM-zh-TW.srt) |
+
+<a id="catalog"></a>
+
+## 語言模型逐年索引
 
 [2018](#2018)　[2019](#2019)　[2020](#2020)　[2021](#2021)　[2022](#2022)　[2023](#2023)　[2024](#2024)　[2025](#2025)　[2026](#2026)
+
+[官方文獻、程式與權重](docs/official.md)　·　[比較表 CSV](data/comparison.csv)　·　[原始資料 JSON](data/models.json)　·　[規格與限制](docs/method.md)
+
+截至 2026-12-27，按首次公開年份收錄 **152 個代表版本**。點模型名看設計取捨，點「圖」開啟 SVG，點「示範」讀本專案的 Python 程式。官方欄會依可取得的資料列出論文、技術報告、模型卡或公告。
+
+- **91 個結構案例**用縮小的隨機權重檢查機制。80 個主要依公開設定或模型卡繪製，9 個另參考社群轉換設定，2 個依論文或局部披露繪製。
+- **61 個 ◌ 介面案例**呈現已公開行為或訓練流程，未披露的內部尺寸留空。SDK 指供應商的 API 用戶端。12 款另附[選用的真實 API 呼叫](docs/method.md#live)，啟用後可能產生費用。
+
+<details>
+<summary><b>三條閱讀路線、四張架構圖與表格符號</b></summary>
+
+| 想弄懂什麼 | 建議順序 | 對照重點 |
+|---|---|---|
+| Transformer 的基本結構 | [GPT-1](models/gpt-1.md) → [GPT-2](models/gpt-2.md) → [LLaMA](models/llama.md) → [Llama 2](models/llama-2.md) | 正規化的位置、Q 與 KV 頭數 |
+| 推論記憶體 | [Mistral](models/mistral.md) → [Mixtral](models/mixtral.md) → [DeepSeek-V3](models/deepseek-v3.md) → [V4.1](models/deepseek-v41.md) | 視窗、啟用專家、壓縮快取與跨層讀取 |
+| 深度與時間狀態 | [ALBERT](models/albert.md) → [Mamba](models/mamba.md) → [RWKV-7](models/rwkv-7.md) → [Nanbeige](models/nanbeige-42.md) → [Qwen4](models/qwen-4.md) | 沿層、沿時間，或對遮罩位置反覆預測 |
+
+<table>
+<tr>
+<td width="50%"><a href="models/gpt-1.md"><img alt="GPT-1 Post-LN" src="diagrams/gpt-1.svg"></a></td>
+<td width="50%"><a href="models/qwen-4.md"><img alt="Qwen4 混合架構" src="diagrams/qwen-4.svg"></a></td>
+</tr>
+<tr>
+<td><a href="models/deepseek-v41.md"><img alt="DeepSeek 因果編碼器與解碼器" src="diagrams/deepseek-v41.svg"></a></td>
+<td><a href="models/gpt-63-astra.md"><img alt="GPT-6.3 Astra 公開介面" src="diagrams/gpt-63-astra.svg"></a></td>
+</tr>
+</table>
+
+`Q / KV` 指代表注意力分支，MLA 僅列 Q。`k / N + s` 表示路由選取數、候選池及共享專家。深度中的乘號為重複趟數，加號分隔不同堆疊。`—` 表示未列或不適用。
+
+</details>
 
 ## 2018
 
