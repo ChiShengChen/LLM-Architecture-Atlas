@@ -81,6 +81,8 @@ def profile(r, number, track):
         nav.append(f'[同主題上一篇]({track[n-1]["id"]}.md)')
     if n+1 < len(track):
         nav.append(f'[同主題下一篇]({track[n+1]["id"]}.md)')
+    if key in {"neurolm", "merl", "leaf", "brainomni", "brainomni2"}:
+        nav.append(f'[時間序列角度](../../timeseries/models/{key}.md)')
     if key in PARENT:
         nav.append(f'[主圖鑑對照](../../models/{PARENT[key]}.md)')
     ref = [f"- {kind}　[{title}]({paper})", f"- {mode}　[{name}]({url})"]

@@ -1,0 +1,29 @@
+{
+  "forecast": {
+    "origins": 199,
+    "trailing_mae": 0.979308,
+    "leaked_centered_mae": 0.694897
+  },
+  "identity": {
+    "windows": {
+      "shared_subjects": 80,
+      "test_windows": 320,
+      "accuracy": 1
+    },
+    "subjects": {
+      "shared_subjects": 0,
+      "test_windows": 320,
+      "accuracy": 0.490625
+    }
+  },
+  "montage": {
+    "paired": 0.0,
+    "labels_only": 1.150421,
+    "missing": 2.789472
+  },
+  "morphology": {
+    "pairs": 21,
+    "rr_threshold_accuracy": 0.5,
+    "width_threshold_accuracy": 1
+  }
+}

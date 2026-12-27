@@ -6,6 +6,12 @@
 
 [官方論文與程式總表](docs/official.md)　·　[閱讀比較與推導](docs/survey.md)　·　[規格與限制](docs/method.md)　·　[比較表 CSV](data/comparison.csv)　·　[結構化資料](data/models.json)
 
+### 時間序列基礎模型｜遮住一段線，模型在學什麼？
+
+**[56 篇時間序列、EEG 與 ECG 圖鑑](timeseries/README.md)**　·　[比較綜述與論文數據](timeseries/review.md)　·　[2 分 32 秒華語動畫](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/timeseries/video/Time-Series-FM-zh-TW.mp4)　·　[逐字稿與字幕](timeseries/video/README.md)　·　[論文與程式表](timeseries/index.csv)
+
+從 [Chronos-3](timeseries/models/chronos3.md) 的預測區間，看到 [BrainOmni2](timeseries/models/brainomni2.md) 如何處理電極位置，再用 [HeartLang](timeseries/models/heartlang.md) 比較心搏間隔與波形。執行 `python timeseries/experiments.py` 可以驗證四個合成反例，包括受試者重疊如何讓分數虛高。分冊另列前導方法和專項對照，和多模態分冊分開計數。
+
 ### 多模態基礎模型｜鑰匙在哪個盒子裡？
 
 **[49 篇多模態模型圖鑑](multimodal/README.md)**　·　[跨架構比較與論文實驗](multimodal/review.md)　·　[1 分 54 秒華語動畫](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/multimodal/video/Multimodal-FM-zh-TW.mp4)　·　[文獻與程式表](multimodal/index.csv)

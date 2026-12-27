@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1020" viewBox="0 0 1400 1020" role="img">
+<title>MERL · ECG · Contrastive views</title>
+<desc>Read from the bottom. Training and representation overview. ECG + report / Waveform / text features / Paired encoders / Multimodal alignment / Prompt-based retrieval / Report embeddings</desc>
+<defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="11" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12Z" fill="#253e57"/></marker></defs>
+<rect x="0" y="0" width="1400" height="1020" rx="0" fill="#f6f8f7" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1400" height="164" rx="0" fill="#112742" stroke="none" stroke-width="2"/>
+<text x="56" y="49" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" fill="#84ddd0">TIME SERIES     /     46      +      ECG</text>
+<text x="52" y="125" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="63" font-weight="700" fill="#ffffff">MERL · ECG</text>
+<text x="1340" y="112" text-anchor="end" font-family="Arial, Liberation Sans, sans-serif" font-size="46" font-weight="700" fill="#fbb555">2024</text>
+<rect x="52" y="203" width="674" height="730" rx="25" fill="#ffffff" stroke="#cedbe1" stroke-width="2"/>
+<text x="85" y="253" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" fill="#007467">01     /     MODEL PATH</text>
+<text x="686" y="253" text-anchor="end" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="600" fill="#253e57">READ UP</text>
+<rect x="94" y="797" width="586" height="92" rx="16" fill="#e8eef6" stroke="#c8d6e5" stroke-width="2"/>
+<text x="118" y="827" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#253e57">INPUT</text>
+<text x="117" y="867" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="700" fill="#253e57">ECG + report</text>
+<path d="M388 796 L388 764" stroke="#253e57" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="94" y="670" width="586" height="92" rx="16" fill="#daf3eb" stroke="#b0d9cd" stroke-width="2"/>
+<text x="118" y="700" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#007467">UNITS</text>
+<text x="117" y="740" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="700" fill="#112742">Waveform / text features</text>
+<path d="M388 669 L388 637" stroke="#253e57" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="94" y="543" width="586" height="92" rx="16" fill="#007467" stroke="#007467" stroke-width="2"/>
+<text x="118" y="573" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#baf5e7">CORE</text>
+<text x="117" y="613" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="700" fill="#ffffff">Paired encoders</text>
+<path d="M388 542 L388 510" stroke="#253e57" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="94" y="416" width="586" height="92" rx="16" fill="#fff2dd" stroke="#f5c789" stroke-width="2"/>
+<text x="118" y="446" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#a74716">OBJECTIVE  /  READOUT</text>
+<text x="117" y="486" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="700" fill="#112742">Multimodal alignment</text>
+<path d="M388 415 L388 383" stroke="#253e57" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="94" y="289" width="586" height="92" rx="16" fill="#e8eef6" stroke="#c8d6e5" stroke-width="2"/>
+<text x="118" y="319" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#253e57">USE  /  OUTPUT</text>
+<text x="117" y="359" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="700" fill="#253e57">Prompt-based retrieval</text>
+<rect x="768" y="203" width="580" height="443" rx="25" fill="#ffffff" stroke="#cedbe1" stroke-width="2"/>
+<text x="804" y="253" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" fill="#007467">02     /     MECHANISM</text>
+<text x="803" y="312" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="34" font-weight="700" fill="#112742">Contrastive views</text>
+<rect x="805" y="342" width="505" height="143" rx="13" fill="#f6f8f7" stroke="none" stroke-width="2"/>
+<rect x="834" y="383" width="152" height="62" rx="9" fill="#daf3eb" stroke="none" stroke-width="2"/>
+<text x="910" y="422" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="700" fill="#253e57">view A</text>
+<rect x="1127" y="383" width="152" height="62" rx="9" fill="#ffe5bc" stroke="none" stroke-width="2"/>
+<text x="1203" y="422" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="700" fill="#253e57">view B</text>
+<path d="M998 413 L1046 413" stroke="#253e57" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" marker-end="url(#arr)"/>
+<path d="M1116 413 L1068 413" stroke="#253e57" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" marker-end="url(#arr)"/>
+<text x="805" y="534" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="600" fill="#253e57">Pull paired representations together</text>
+<text x="805" y="598" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="30" font-weight="700" fill="#a74716">Report embeddings</text>
+<rect x="768" y="674" width="580" height="259" rx="25" fill="#112742" stroke="none" stroke-width="2"/>
+<text x="804" y="723" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#a3dece">03     /     ILLUSTRATIVE SIGNAL</text>
+<path d="M804 765 L1311 765" stroke="#344e65" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+<path d="M804 808 L1311 808" stroke="#344e65" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+<path d="M804 851 L1311 851" stroke="#344e65" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+<path d="M804 812 L807 812 L810 812 L813 812 L816 812 L819 812 L822 812 L825 812 L828 812 L831 812 L834 812 L837 812 L840 812 L843 812 L846 812 L849 812 L852 812 L855 812 L858 812 L861 812 L864 812 L867 812 L870 811 L873 808 L876 798 L879 780 L882 771 L885 785 L888 810 L891 824 L894 824 L897 818 L900 813 L903 812 L906 811 L909 810 L912 808 L915 807 L918 805 L921 803 L924 802 L927 802 L930 802 L933 803 L936 805 L939 807 L942 808 L945 810 L948 811 L951 811 L954 812 L957 812 L960 812 L963 812 L966 812 L969 812 L972 812 L975 812 L978 812 L981 812 L984 812 L987 812 L990 812 L993 812 L996 812 L999 812 L1002 812 L1005 812 L1008 812 L1011 812 L1014 812 L1017 812 L1020 812 L1023 812 L1026 812 L1029 812 L1032 812 L1035 812 L1038 812 L1041 812 L1044 812 L1047 812 L1050 812 L1053 812 L1056 812 L1059 811 L1062 808 L1065 798 L1068 780 L1071 771 L1074 785 L1077 810 L1080 824 L1083 824 L1086 818 L1089 813 L1092 812 L1095 811 L1098 810 L1101 808 L1104 807 L1107 805 L1110 803 L1113 802 L1116 802 L1119 802 L1122 803 L1125 805 L1128 807 L1131 808 L1134 810 L1137 811 L1140 811 L1143 812 L1146 812 L1149 812 L1152 812 L1155 812 L1158 812 L1161 812 L1164 812 L1167 812 L1170 812 L1173 812 L1176 812 L1179 812 L1182 812 L1185 812 L1188 812 L1191 812 L1194 812 L1197 812 L1200 812 L1203 812 L1206 812 L1209 812 L1212 812 L1215 812 L1218 812 L1221 812 L1224 812 L1227 812 L1230 812 L1233 812 L1236 812 L1239 812 L1242 812 L1245 812 L1248 811 L1251 808 L1254 798 L1257 780 L1260 771 L1263 785 L1266 810 L1269 824 L1272 824 L1275 818 L1278 813 L1281 812 L1284 811 L1287 810 L1290 808 L1293 807 L1296 805 L1299 803 L1302 802 L1305 802 L1308 802 L1311 803" stroke="#76e3cc" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+<text x="805" y="901" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="600" fill="#ffffff">time</text>
+<path d="M862 894 L1304 894 L1294 888" stroke="#ffffff" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<text x="54" y="984" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="600" fill="#253e57">ARCHITECTURE ATLAS      /      Training and use overview</text>
+<text x="1345" y="984" text-anchor="end" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="500" fill="#253e57">Concept sketch   ·   not to scale</text>
+</svg>

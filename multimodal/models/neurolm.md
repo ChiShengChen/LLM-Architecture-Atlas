@@ -1,4 +1,4 @@
-[← 多模態綜述](../README.md)　·　[證據與實驗設計](../review.md)　·　[同主題上一篇](merl.md)　·　[同主題下一篇](brainomni.md)
+[← 多模態綜述](../README.md)　·　[證據與實驗設計](../review.md)　·　[同主題上一篇](merl.md)　·　[同主題下一篇](brainomni.md)　·　[時間序列角度](../../timeseries/models/neurolm.md)
 
 # NeuroLM
 

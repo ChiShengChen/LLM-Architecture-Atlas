@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1020" viewBox="0 0 1400 1020" role="img">
+<title>PatchTST · Time patches</title>
+<desc>Read from the bottom. Training and representation overview. C channels by T steps / Independent 1-D patches / Shared Transformer encoder / Flatten and project / Per-channel horizon / Shared weights</desc>
+<defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="11" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12Z" fill="#253e57"/></marker></defs>
+<rect x="0" y="0" width="1400" height="1020" rx="0" fill="#f6f8f7" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1400" height="164" rx="0" fill="#112742" stroke="none" stroke-width="2"/>
+<text x="56" y="49" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" fill="#84ddd0">TIME SERIES     /     02      +      REPRESENTATION</text>
+<text x="52" y="125" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="63" font-weight="700" fill="#ffffff">PatchTST</text>
+<text x="1340" y="112" text-anchor="end" font-family="Arial, Liberation Sans, sans-serif" font-size="46" font-weight="700" fill="#fbb555">2022</text>
+<rect x="52" y="203" width="674" height="730" rx="25" fill="#ffffff" stroke="#cedbe1" stroke-width="2"/>
+<text x="85" y="253" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" fill="#007467">01     /     MODEL PATH</text>
+<text x="686" y="253" text-anchor="end" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="600" fill="#253e57">READ UP</text>
+<rect x="94" y="797" width="586" height="92" rx="16" fill="#e8eef6" stroke="#c8d6e5" stroke-width="2"/>
+<text x="118" y="827" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#253e57">INPUT</text>
+<text x="117" y="867" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="700" fill="#253e57">C channels by T steps</text>
+<path d="M388 796 L388 764" stroke="#253e57" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="94" y="670" width="586" height="92" rx="16" fill="#daf3eb" stroke="#b0d9cd" stroke-width="2"/>
+<text x="118" y="700" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#007467">UNITS</text>
+<text x="117" y="740" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="700" fill="#112742">Independent 1-D patches</text>
+<path d="M388 669 L388 637" stroke="#253e57" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="94" y="543" width="586" height="92" rx="16" fill="#007467" stroke="#007467" stroke-width="2"/>
+<text x="118" y="573" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#baf5e7">CORE</text>
+<text x="117" y="613" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="30" font-weight="700" fill="#ffffff">Shared Transformer encoder</text>
+<path d="M388 542 L388 510" stroke="#253e57" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="94" y="416" width="586" height="92" rx="16" fill="#fff2dd" stroke="#f5c789" stroke-width="2"/>
+<text x="118" y="446" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#a74716">OBJECTIVE  /  READOUT</text>
+<text x="117" y="486" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="700" fill="#112742">Flatten and project</text>
+<path d="M388 415 L388 383" stroke="#253e57" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="94" y="289" width="586" height="92" rx="16" fill="#e8eef6" stroke="#c8d6e5" stroke-width="2"/>
+<text x="118" y="319" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#253e57">USE  /  OUTPUT</text>
+<text x="117" y="359" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="700" fill="#253e57">Per-channel horizon</text>
+<rect x="768" y="203" width="580" height="443" rx="25" fill="#ffffff" stroke="#cedbe1" stroke-width="2"/>
+<text x="804" y="253" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" fill="#007467">02     /     MECHANISM</text>
+<text x="803" y="312" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="34" font-weight="700" fill="#112742">Time patches</text>
+<rect x="805" y="342" width="505" height="143" rx="13" fill="#f6f8f7" stroke="none" stroke-width="2"/>
+<rect x="835" y="379" width="26" height="36" rx="4" fill="#007467" stroke="none" stroke-width="2"/>
+<rect x="873" y="362" width="26" height="53" rx="4" fill="#007467" stroke="none" stroke-width="2"/>
+<rect x="911" y="368" width="26" height="47" rx="4" fill="#007467" stroke="none" stroke-width="2"/>
+<rect x="949" y="389" width="26" height="26" rx="4" fill="#007467" stroke="none" stroke-width="2"/>
+<rect x="987" y="397" width="26" height="18" rx="4" fill="#007467" stroke="none" stroke-width="2"/>
+<rect x="1025" y="380" width="26" height="35" rx="4" fill="#007467" stroke="none" stroke-width="2"/>
+<rect x="1063" y="362" width="26" height="53" rx="4" fill="#007467" stroke="none" stroke-width="2"/>
+<rect x="1101" y="367" width="26" height="48" rx="4" fill="#007467" stroke="none" stroke-width="2"/>
+<rect x="1139" y="388" width="26" height="27" rx="4" fill="#007467" stroke="none" stroke-width="2"/>
+<rect x="1177" y="397" width="26" height="18" rx="4" fill="#007467" stroke="none" stroke-width="2"/>
+<rect x="1215" y="382" width="26" height="33" rx="4" fill="#007467" stroke="none" stroke-width="2"/>
+<rect x="1253" y="363" width="26" height="52" rx="4" fill="#007467" stroke="none" stroke-width="2"/>
+<rect x="835" y="428" width="140" height="40" rx="7" fill="#daf3eb" stroke="none" stroke-width="2"/>
+<text x="905" y="455" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="600" fill="#253e57">token 1</text>
+<rect x="987" y="428" width="140" height="40" rx="7" fill="#daf3eb" stroke="none" stroke-width="2"/>
+<text x="1057" y="455" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="600" fill="#253e57">token 2</text>
+<rect x="1139" y="428" width="140" height="40" rx="7" fill="#daf3eb" stroke="none" stroke-width="2"/>
+<text x="1209" y="455" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="600" fill="#253e57">token 3</text>
+<text x="805" y="534" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="600" fill="#253e57">Map a local window to one token</text>
+<text x="805" y="598" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="30" font-weight="700" fill="#a74716">Shared weights</text>
+<rect x="768" y="674" width="580" height="259" rx="25" fill="#112742" stroke="none" stroke-width="2"/>
+<text x="804" y="723" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#a3dece">03     /     ILLUSTRATIVE SIGNAL</text>
+<path d="M804 765 L1311 765" stroke="#344e65" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+<path d="M804 808 L1311 808" stroke="#344e65" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+<path d="M804 851 L1311 851" stroke="#344e65" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+<path d="M804 805 L807 801 L810 797 L813 793 L816 791 L819 789 L822 788 L825 788 L828 788 L831 789 L834 790 L837 791 L840 792 L843 792 L846 791 L849 789 L852 787 L855 785 L858 782 L861 780 L864 778 L867 777 L870 777 L873 777 L876 779 L879 782 L882 785 L885 789 L888 792 L891 796 L894 799 L897 801 L900 803 L903 804 L906 804 L909 804 L912 803 L915 803 L918 803 L921 803 L924 804 L927 806 L930 809 L933 812 L936 816 L939 820 L942 823 L945 827 L948 829 L951 831 L954 832 L957 832 L960 831 L963 829 L966 827 L969 824 L972 822 L975 821 L978 820 L981 820 L984 820 L987 821 L990 822 L993 824 L996 825 L999 826 L1002 826 L1005 826 L1008 824 L1011 822 L1014 819 L1017 815 L1020 811 L1023 808 L1026 804 L1029 801 L1032 799 L1035 798 L1038 798 L1041 799 L1044 800 L1047 801 L1050 803 L1053 804 L1056 805 L1059 806 L1062 805 L1065 804 L1068 802 L1071 800 L1074 798 L1077 796 L1080 795 L1083 794 L1086 794 L1089 796 L1092 798 L1095 801 L1098 805 L1101 808 L1104 812 L1107 816 L1110 819 L1113 822 L1116 823 L1119 824 L1122 824 L1125 824 L1128 823 L1131 823 L1134 823 L1137 823 L1140 824 L1143 826 L1146 829 L1149 832 L1152 836 L1155 839 L1158 843 L1161 846 L1164 848 L1167 849 L1170 849 L1173 848 L1176 847 L1179 845 L1182 842 L1185 839 L1188 837 L1191 835 L1194 834 L1197 833 L1200 833 L1203 833 L1206 834 L1209 835 L1212 836 L1215 836 L1218 836 L1221 835 L1224 832 L1227 829 L1230 825 L1233 821 L1236 817 L1239 812 L1242 808 L1245 805 L1248 803 L1251 801 L1254 801 L1257 801 L1260 801 L1263 802 L1266 803 L1269 804 L1272 804 L1275 803 L1278 802 L1281 800 L1284 798 L1287 795 L1290 793 L1293 790 L1296 788 L1299 787 L1302 787 L1305 788 L1308 790 L1311 792" stroke="#76e3cc" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+<text x="805" y="901" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="600" fill="#ffffff">time</text>
+<path d="M862 894 L1304 894 L1294 888" stroke="#ffffff" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<text x="54" y="984" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="600" fill="#253e57">ARCHITECTURE ATLAS      /      Training and use overview</text>
+<text x="1345" y="984" text-anchor="end" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="500" fill="#253e57">Concept sketch   ·   not to scale</text>
+</svg>

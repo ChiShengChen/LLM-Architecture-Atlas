@@ -1,0 +1,56 @@
+{"id": "ts2vec", "synthetic": true, "probe": "從兩個視窗取出共同時間戳，對照直接對齊陣列的錯配數。", "result": {"shared": [2, 3, 4, 5], "index_errors": 6}}
+{"id": "patchtst", "synthetic": true, "probe": "每通道 512 點，長 16、步距 8、不補邊。計算單頭完整注意力矩陣的格數。", "result": {"tokens": 63, "pairs": 3969, "raw_pairs": 262144}}
+{"id": "moment", "synthetic": true, "probe": "遮住等差序列中間的 3，用雙向插值和只能看左邊的持平預測比較。", "result": {"interpolation_error": 0.0, "last_value_error": 1}}
+{"id": "mantis", "synthetic": true, "probe": "若增強把振幅視為可忽略，兩個不同振幅的樣本會多接近？比較餘弦與距離。", "result": {"distance": 4.242641, "cosine": 1.0}}
+{"id": "lagllama", "synthetic": true, "probe": "週期 24 小時的正弦波，對照兩種採樣下相同的延遲索引。", "result": {"hourly_24": 1.0, "half_hourly_24": -1.0, "half_hourly_48": 1.0}}
+{"id": "timesfm", "synthetic": true, "probe": "原版 32 點輸入片段。對照 128 或 32 點輸出時，預測 300 點要回圈幾次。", "result": {"input_patches": 16, "calls_128": 3, "calls_32": 10}}
+{"id": "chronos", "synthetic": true, "probe": "依歷史絕對值均值縮放，用五個等距中心示範量化、還原與飽和。", "result": {"raw": [0.4, 2.2, 8, 13], "ids": [2, 3, 4, 4], "restored": [0, 2, 4, 4]}}
+{"id": "timer", "synthetic": true, "probe": "兩種同樣可能的下一段，平方誤差最小的條件均值會落在哪裡？", "result": {"mse_optimum": [0, 0], "in_support": false}}
+{"id": "ttm", "synthetic": true, "probe": "同樣的 24 點視窗，檢查解析度提示能區分的實際時間跨度，按 24 個採樣區間計。", "result": {"step_1min_hours": 0.4, "step_15min_hours": 6.0, "step_60min_hours": 24.0}}
+{"id": "bolt", "synthetic": true, "probe": "兩組兩步路徑逐步分布一致。比較各步最大值與整段和的最大值。", "result": {"together": {"marginals": [[0, 2], [0, 2]], "max_total": 4}, "opposite": {"marginals": [[0, 2], [0, 2]], "max_total": 2}}}
+{"id": "timemoe", "synthetic": true, "probe": "四位專家每次選兩位，檢查五個輸入的實際負載。", "result": {"load": [5, 4, 1, 0], "active_per_input": 2}}
+{"id": "timesfm25", "synthetic": true, "probe": "同一組十個預測誤差，把對稱區間拉寬，同時計算涵蓋率和全寬。", "result": [{"width": 2, "coverage": 0.5}, {"width": 4, "coverage": 0.8}, {"width": 10, "coverage": 1}]}
+{"id": "sundial", "synthetic": true, "probe": "固定兩個起點，用歐拉法積分玩具速度場 v(x)=2−x，觀察步數影響。", "result": {"1": [2.0, 2.0], "4": [1.050781, 1.683594], "32": [0.913834, 1.637945]}}
+{"id": "tirex", "synthetic": true, "probe": "只保留一個遞迴記憶值。比較不同固定遺忘閘下，第一個脈衝在 50 步後的殘留。", "result": {"0.8": 1.4e-05, "0.95": 0.076945, "0.99": 0.605006}}
+{"id": "timers1", "synthetic": true, "probe": "由原版上下文與片段長度計算詞元數，另看公布的啟動參數占比，不能直接換算延遲。", "result": {"patches": 720, "active_fraction": 0.090361}}
+{"id": "moirai", "synthetic": true, "probe": "對兩組變量標籤做一對一改名，檢查同源／異源關係矩陣是否改變。", "result": {"same_source": [[1, 1, 0, 0], [1, 1, 0, 0], [0, 0, 1, 1], [0, 0, 1, 1]], "renamed_equal": true}}
+{"id": "moiraimoe", "synthetic": true, "probe": "用兩個片段的斜率與振幅做玩具路由。測同序列的不同片段有沒有走向不同專家。", "result": {"expert_ids": [0, 1, 0]}}
+{"id": "timerxl", "synthetic": true, "probe": "按變量優先展平。比較普通下三角遮罩與依實際時間產生的可見索引。", "result": {"query": [1, 0], "triangular": [[0, 0], [0, 1], [0, 2], [1, 0]], "time_mask": [[0, 0], [1, 0]]}}
+{"id": "tabpfn", "synthetic": true, "probe": "把週日、週一與週四編碼成週期特徵。週日和週一在圓上相鄰。", "result": {"sun_mon": 0.867767, "sun_thu": 1.949856}}
+{"id": "moirai2", "synthetic": true, "probe": "把零值和缺測都填為零，再加入可觀測旗標。", "result": {"filled": [3, 0, 0, 2], "observed": [1, 0, 1, 1]}}
+{"id": "toto", "synthetic": true, "probe": "兩個零均值 Student-t 成分，固定尺度 1。少量厚尾成分如何改變總變異？", "result": {"light": 1.071429, "mixture": 1.264286}}
+{"id": "chronos2", "synthetic": true, "probe": "只改變另一群的數值。讓第一條序列讀取同群平均，並對照取消分群。", "result": {"grouped": [2, 2], "pooled": [2.666667, 134.666667]}}
+{"id": "toto2", "synthetic": true, "probe": "預測 768 步，調整解碼區塊長度。每多一次回填就多一個預測接縫。", "result": {"96": {"calls": 8, "joins": 7}, "256": {"calls": 3, "joins": 2}, "768": {"calls": 1, "joins": 0}}}
+{"id": "timesfm3", "synthetic": true, "probe": "三變量、每條 512 步。以 32 點輸入和 64 點輸出分塊，列出兩種注意力矩陣大小。", "result": {"temporal": 768, "variate": 144, "output_blocks": 3}}
+{"id": "t0", "synthetic": true, "probe": "在第 10 天預測第 11 天。以每個欄位實際發布時間建立可用清單。", "result": {"available": ["holiday", "forecast_weather"], "hidden": ["realized_weather", "realized_demand"]}}
+{"id": "chronos3", "synthetic": true, "probe": "中位數向外累加非負增量。檢查有序性，並展示排序仍可能漏掉真值。", "result": {"quantiles": [1, 3, 4, 4, 6], "ordered": true, "covers_8": false}}
+{"id": "timeh2o", "synthetic": true, "probe": "在三個相鄰起點各監督四步。比較訓練標籤數與真正不同的時間戳數。", "result": {"labels": 12, "unique": 6, "multiplicity": [1, 2, 3, 3, 2, 1]}}
+{"id": "bendr", "synthetic": true, "probe": "查詢與一個正例的相似度固定，逐步加入遠或近的干擾片段。", "result": {"far": 0.982014, "near": 0.524979, "both": 0.519979}}
+{"id": "labram", "synthetic": true, "probe": "兩個相位不同的波。只把基頻振幅量化成碼時，會失去什麼？", "result": {"codes": [2, 2], "waveform_distance": 2.0}}
+{"id": "eegpt", "synthetic": true, "probe": "以均值當簡化教師，對照表示對齊與逐點重建兩種誤差。", "result": {"alignment": 0, "reconstruction": 4}}
+{"id": "cbramod", "synthetic": true, "probe": "19 電極乘 30 個片段。逐軸各算一張注意力圖，對照一張完全展平的圖。", "result": {"full": 324900, "by_axis": 27930, "tokens": 570}}
+{"id": "neurolm", "synthetic": true, "probe": "三通道同一時刻相鄰排列。計算展平位置與實際時刻兩種距離。", "result": [{"indices": [0, 2], "order_gap": 2, "time_gap": 0}, {"indices": [2, 3], "order_gap": 1, "time_gap": 1}]}
+{"id": "brainomni", "synthetic": true, "probe": "固定位置，將方向向量反轉。用點積顯示方向性讀數的符號差異。", "result": [1, -1]}
+{"id": "reve", "synthetic": true, "probe": "把三維位置與時間拼接後，若未處理單位，公尺改成公分會怎樣？", "result": {"meters": 0.509902, "cm": 10.012492}}
+{"id": "luna", "synthetic": true, "probe": "同一個查詢讀一條高分訊號。新加的低分通道會分走多少權重？", "result": {"2": 0.952574, "8": 0.741559, "64": 0.241745}}
+{"id": "leaf", "synthetic": true, "probe": "固定兩個時間區域的特徵，只切換任務查詢讓注意力偏向不同區域。", "result": {"early": 2.523188, "late": -0.523188}}
+{"id": "eegjepa", "synthetic": true, "probe": "在 4×4 格點遮住四格，計算仍能從四鄰取得幾條可見邊。", "result": {"block": 8, "scattered": 12}}
+{"id": "mindeeg", "synthetic": true, "probe": "依官方 Base 範例計算形狀，對照逐秒詞元與整段池化輸出的元素數。", "result": {"input": [3, 800], "token_shape": [12, 512], "elements": 6144, "pooled_elements": 512}}
+{"id": "brainomni2", "synthetic": true, "probe": "以通道位置作為注意力分數，比較同步換序、只換位置與移除通道。", "result": {"original": 2.596296, "paired": 2.596296, "labels_only": 1.445876, "missing": -0.193176}}
+{"id": "clocs", "synthetic": true, "probe": "計算跨訓練與測試邊界重複出現的人數。", "result": {"by_window": 4, "by_person": 0}}
+{"id": "heartbeit", "synthetic": true, "probe": "同一條曲線在兩種製圖速度下占幾個像素？固定每毫米四個像素。", "result": {"25_mm_s": 10, "50_mm_s": 20}}
+{"id": "stmem", "synthetic": true, "probe": "遮掉相同數量的格子，檢查每條導程仍可見多少時間片段。", "result": {"one_lead": [0, 4, 4, 4], "one_time": [3, 3, 3, 3]}}
+{"id": "ecgfm", "synthetic": true, "probe": "以同一波形做增益與移位增強，比較逐點餘弦。", "result": {"gain": 1.0, "shift": 0.0}}
+{"id": "ecgfounder", "synthetic": true, "probe": "兩個標記可同時成立。比較獨立 sigmoid 與互斥 softmax 的輸出。", "result": {"independent": [0.952574, 0.952574, 0.119203], "exclusive": [0.498321, 0.498321, 0.003358]}}
+{"id": "ecgjepa", "synthetic": true, "probe": "以區塊平均當潛在目標，檢查尖峰和平台的差異會不會保留。", "result": {"raw_error": 3.464102, "latent_error": 0}}
+{"id": "merl", "synthetic": true, "probe": "兩條波形和兩份文字的玩具嵌入，打亂報告配對後重新計算檢索正確數。", "result": {"paired": 2, "shuffled": 0}}
+{"id": "heartlang", "synthetic": true, "probe": "每毫秒一點。三個等間隔合成脈衝，分別擷取峰距與中間一拍的半高寬。", "result": {"narrow": {"rr_ms": [800, 800], "fwhm_ms": 41}, "wide": {"rr_ms": [800, 800], "fwhm_ms": 87}}}
+{"id": "xecg", "synthetic": true, "probe": "在固定二維表示上做異或分類。窮舉小整數線性頭，再加入一項交互作用。", "result": {"linear_grid": 0.75, "interaction": 1}}
+{"id": "clef", "synthetic": true, "probe": "固定一個正例與兩個負例的分數，改變其中一個負例的權重，觀察正例機率。", "result": {"0.25": 0.783701, "1": 0.511607, "2": 0.349716}}
+{"id": "hubertecg", "synthetic": true, "probe": "固定區域特徵，小幅移動離線分群中心，數出重新指派的樣本。", "result": {"before": [0, 0, 1, 1, 1], "after": [0, 0, 0, 0, 1], "changed": 2}}
+{"id": "ecgnat", "synthetic": true, "probe": "固定步距一、鄰域寬五、無降採樣。計算內部位置隨層數增加的感受野。", "result": {"1": 5, "2": 9, "6": 25}}
+{"id": "biot", "synthetic": true, "probe": "以頻率格距 fs/N 比較固定點數與固定秒數切窗。", "result": [{"hz": 200, "fixed_200_points": 1.0, "fixed_one_second": 1.0}, {"hz": 500, "fixed_200_points": 2.5, "fixed_one_second": 1.0}]}
+{"id": "papagei", "synthetic": true, "probe": "把每個合成脈波延後 180 毫秒。間隔相同能否代表時間已對齊？", "result": {"common_intervals": true, "time_error_ms": 180}}
+{"id": "sleepfm", "synthetic": true, "probe": "留出一種訊號，和其餘兩種的平均向量比對，再將其中一條換成其他時間。", "result": {"aligned": 1.0, "shifted": 0.0}}
+{"id": "clinical", "synthetic": true, "probe": "以 8 小時整夜、128 Hz 及無重疊的 5 秒切窗，估算單一通道的資料量。", "result": {"samples": 3686400, "samples_per_block": 640, "blocks": 5760, "embedding_width": 128}}
+{"id": "panluna", "synthetic": true, "probe": "用感測器類型決定注意力分數。比較去掉一種訊號與保留空白占位的差異。", "result": {"all_sensors": 2.57521, "removed": 1.731059, "zero_filled": 0.579488}}
