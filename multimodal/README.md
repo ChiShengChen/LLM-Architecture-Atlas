@@ -2,7 +2,7 @@
 
 **49 個案例，2019–2026**　·　[回到語言模型圖鑑](../README.md)　·　[讀完整綜述](review.md)　·　[文獻與程式 CSV](index.csv)　·　[Python 實驗](demo.py)
 
-[TinyCLIP 實測](../bench/README.md#圖文分數不動個案會動)　·　[逐類錯誤表](../bench/tables.md#圖文)
+[TinyCLIP 實測](../bench/README.md)　·　[逐類錯誤表](../bench/tables.md#圖文)
 
 **看得見藍盒，也找得到鑰匙，模型就知道鑰匙在藍盒裡嗎？** 對圖庫搜尋、文件問答、語音助手和機器人，這句話其實是四種不同的測試。這裡選出八組代表案例，追蹤訊號怎麼變成可以比較、推理或生成的表示。
 

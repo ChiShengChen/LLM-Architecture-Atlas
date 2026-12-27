@@ -57,7 +57,7 @@ def tables(directory):
         plain = v["metrics"]["names_only"]["confusion"][i]
         top = max((j for j in range(len(row)) if j != i), key=row.__getitem__)
         lines.append(f'| {name} | {row[i]} | {plain[i]} | {v["classes"][top]}（{row[top]}） |')
-    lines.extend(["", "## 時間序列", "",
+    lines.extend(["", '<a id="forecast-table"></a>', "", "## 時間序列", "",
                   "目標為 OT，單位沿用原始檔。每行按 MAE 比較。粗體為同列最低值，未以多重比較校正，不能據此認定勝出。", "",
                   "| 資料 | 步數 | 起點 | 最後值 | 前一日 | TTM | Bolt Tiny | Bolt Mini |",
                   "|---|---:|---:|---:|---:|---:|---:|---:|"])

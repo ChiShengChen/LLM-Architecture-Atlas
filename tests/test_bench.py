@@ -20,8 +20,8 @@ class Bench(unittest.TestCase):
 
     def test_download_lock(self):
         manifest = json.loads((ROOT/"manifest.json").read_text())
-        self.assertEqual(len(manifest), 54)
-        self.assertEqual(len({v["url"] for v in manifest.values()}), 54)
+        self.assertEqual(len(manifest), 55)
+        self.assertEqual(len({v["url"] for v in manifest.values()}), 55)
         self.assertEqual(sum(x.endswith(".safetensors") for x in manifest), 9)
         for path, row in manifest.items():
             self.assertFalse(Path(path).is_absolute())
@@ -106,6 +106,95 @@ class Bench(unittest.TestCase):
             self.assertEqual(len({r["patient_id"] for r in sample}), 440)
             self.assertEqual(sample, cohort(p))
             self.assertTrue(all(int(r["ecg_id"]) % 2 == 0 for r in sample))
+
+    def test_eeg_subject_aggregation(self):
+        from bench.eeg_tables import render, figure
+        import xml.etree.ElementTree as ET
+        d = self.get("eeg")
+        net = self.get("eegnet")
+        self.assertEqual(d["seeds"], [2026, 2027, 2028])
+        for db, n in [("bnci", 9), ("physio", 32)]:
+            self.assertEqual(len(d[db]), 8)
+            within = net[db]["within"]
+            self.assertEqual(len(within["by_subject"]), n)
+            self.assertAlmostEqual(mean(within["by_subject"]), within["ba_ci"][0])
+            for k, row in d[db].items():
+                self.assertTrue({"zero", "within", "from_other"}.issubset(row))
+                for name, scores in row.items():
+                    v = scores["by_subject"]
+                    self.assertEqual(len(v), n)
+                    self.assertTrue(all(0 <= a <= 1 for a in v))
+                    self.assertAlmostEqual(mean(v), scores["ba_ci"][0])
+                    self.assertAlmostEqual(mean(v) - mean(d[db]["spd"][name]["by_subject"]),
+                                           scores["vs_spd"][0])
+                    if name in ["zero", "within"]:
+                        m = scores["mean_metrics"]
+                        self.assertTrue(-1 <= m["kappa"] <= 1 and 0 <= m["macro_f1"] <= 1)
+                        if db == "bnci":
+                            self.assertAlmostEqual(m["accuracy"], mean(v))
+                if k in ("power", "spd", "ttm", "eegpt", "cbramod"):
+                    self.assertEqual({v for v in row if v.startswith("k")},
+                                     {"k1", "k4", "k8", "k16", "k32" if db == "bnci" else "k30"})
+        self.assertEqual(render(d, net), (ROOT/"eeg_tables.md").read_text(encoding="utf8"))
+        svg = (ROOT/"calibration.svg").read_text(encoding="utf8")
+        self.assertEqual(figure(d), svg)
+        self.assertEqual(len(ET.fromstring(svg).findall(".//{*}circle")), 60)
+
+    def test_stress_and_identity(self):
+        stress = self.get("stress")
+        a = stress["cases"]
+        baseline = self.get("ecg")["descriptor"]["macro"]["auroc"]
+        self.assertEqual(stress["test_patients"], 120)
+        for k, scores in a.items():
+            self.assertAlmostEqual(scores["auroc"]-baseline, scores["delta_auc"][0])
+        self.assertAlmostEqual(a["gain_twice"]["auroc"], baseline)
+        self.assertGreater(a["gain_twice"]["mean_probability_shift"], .1)
+        self.assertLess(a["reverse_time"]["max_probability_shift"], 1e-5)
+        d = self.get("identity")
+        self.assertIn("pseudo", d["labels"])
+        self.assertEqual(d["folds"]*d["test_per_fold"], 480)
+        for arm, row in d["cases"].items():
+            self.assertEqual(row["shared_people_per_fold"], 16 if arm=="shared" else 0)
+            self.assertAlmostEqual(.5+.5*row["identity_match"], row["expected"])
+            self.assertLess(abs(row["mean"] - row["expected"]), .02)
+
+    def test_choice(self):
+        choice = self.get("choice")
+        self.assertEqual(choice["n"], 280)
+        self.assertEqual(sum(choice["choices"].values()), 280)
+        self.assertAlmostEqual(sum(n/int(k) for k,n in choice["choices"].items())/280, choice["uniform"])
+        for v in choice["models"].values():
+            self.assertEqual(sum(v["letter_counts"]), 280)
+            self.assertEqual(len(v["hits_by_subject"]), 14)
+            self.assertAlmostEqual(sum(v["hits_by_subject"].values()), 280*v["accuracy"])
+            self.assertAlmostEqual(v["original_minus_rotated"][0], v["accuracy"] - v["rotated_accuracy"])
+            self.assertLessEqual(v["same_content"] + v["same_letter"], 1)
+
+    def test_interactive_measurements(self):
+        from practice import build
+        html = (build.HERE/"Atlas-Lab.html").read_text()
+        ids = re.findall(r'\bid="([\w-]+)"', html.split("<script>")[0])
+        self.assertEqual(len(set(ids)), len(ids))
+        self.assertNotIn("@@TASKS@@", html)
+        tasks = build.comparisons()
+        self.assertEqual(len(tasks), 6)
+        for task in tasks:
+            self.assertTrue((build.ROOT/task["url"].removeprefix(build.ORIGIN)).exists())
+            for scores in task["values"].values():
+                self.assertEqual(len(scores), len(task["labels"]))
+                self.assertTrue(all(v is None or math.isfinite(v) for v in scores))
+        self.assertAlmostEqual(tasks[0]["values"]["EEGPT"][0], self.get("eeg")["bnci"]["eegpt"]["zero"]["ba_ci"][0])
+        self.assertIsNone(tasks[0]["values"]["EEGNet 小型版"][0])
+
+    def test_cache_matches_tensor_bytes(self):
+        d = self.get("serving")
+        self.assertEqual(len(d["rows"]), 4)
+        for r in d["rows"]:
+            dim = 128 if r["model"] == "14m" else 256
+            self.assertEqual(r["cache_bytes"], 2*6*dim*4*(r["input_tokens"]+r["outputs"]-1))
+            self.assertEqual(r["cache_bytes"], r["cache_formula_bytes"])
+            self.assertEqual(r["weights_bytes"], self.get("language")["models"][r["model"]]["params"]*4)
+            self.assertTrue(0 < r["ttft_ms"]["p50"] <= r["ttft_ms"]["p95"])
 
     def test_regenerate_tables(self):
         self.assertEqual(tables.tables(ROOT/"results"), (ROOT/"tables.md").read_text(encoding="utf8"))

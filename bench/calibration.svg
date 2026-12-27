@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="838" viewBox="0 0 1060 838" role="img">
+<title>EEG calibration on held-out subjects</title>
+<desc>Mean balanced accuracy against the number of labelled motor imagery trials. Each panel has its own vertical range. EEGPT has pretraining overlap on PhysioMI.</desc>
+<rect width="1060" height="838" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#142d37">
+<text x="48" y="45" font-size="32" font-weight="700" text-anchor="start" fill="#142d37">Label budget and motor imagery decoding</text>
+<text x="48" y="78" font-size="19" font-weight="400" text-anchor="start" fill="#142d37">Subject-mean balanced accuracy (%)    /    3 calibration draws    /    Equal spacing by budget</text>
+<path d="M53,116 h29" stroke="#9a5101" stroke-width="4"/>
+<text x="91" y="122" font-size="19" font-weight="700" text-anchor="start" fill="#9a5101">Power</text>
+<path d="M188,116 h29" stroke="#005844" stroke-width="4"/>
+<text x="226" y="122" font-size="19" font-weight="700" text-anchor="start" fill="#005844">Log covariance</text>
+<path d="M439,116 h29" stroke="#3452bf" stroke-width="4"/>
+<text x="477" y="122" font-size="19" font-weight="700" text-anchor="start" fill="#3452bf">CBraMod</text>
+<path d="M621,116 h29" stroke="#9e3981" stroke-width="4"/>
+<text x="659" y="122" font-size="19" font-weight="700" text-anchor="start" fill="#9e3981">TTM R2</text>
+<path d="M788,116 h29" stroke="#2e7191" stroke-width="4"/>
+<text x="826" y="122" font-size="19" font-weight="700" text-anchor="start" fill="#2e7191">EEGPT</text>
+<text x="48" y="165" font-size="21" font-weight="700" text-anchor="start" fill="#142d37">BCI IV-2a    /    Four classes    /    9 people    /    Next session</text>
+<path d="M105,403.0 H925" stroke="#d2dfdf" stroke-width="1.5"/>
+<text x="85" y="409.0" font-size="18" font-weight="400" text-anchor="end" fill="#142d37">25</text>
+<path d="M105,367.3333333333333 H925" stroke="#d2dfdf" stroke-width="1.5"/>
+<text x="85" y="373.3333333333333" font-size="18" font-weight="400" text-anchor="end" fill="#142d37">30</text>
+<path d="M105,331.6666666666667 H925" stroke="#d2dfdf" stroke-width="1.5"/>
+<text x="85" y="337.6666666666667" font-size="18" font-weight="400" text-anchor="end" fill="#142d37">35</text>
+<path d="M105,296.0 H925" stroke="#d2dfdf" stroke-width="1.5"/>
+<text x="85" y="302.0" font-size="18" font-weight="400" text-anchor="end" fill="#142d37">40</text>
+<path d="M105,260.33333333333337 H925" stroke="#d2dfdf" stroke-width="1.5"/>
+<text x="85" y="266.33333333333337" font-size="18" font-weight="400" text-anchor="end" fill="#142d37">45</text>
+<path d="M105,224.66666666666666 H925" stroke="#d2dfdf" stroke-width="1.5"/>
+<text x="85" y="230.66666666666666" font-size="18" font-weight="400" text-anchor="end" fill="#142d37">50</text>
+<path d="M105,189.0 H925" stroke="#d2dfdf" stroke-width="1.5"/>
+<text x="85" y="195.0" font-size="18" font-weight="400" text-anchor="end" fill="#142d37">55</text>
+<text x="105" y="432" font-size="18" font-weight="600" text-anchor="middle" fill="#142d37">0</text>
+<text x="269" y="432" font-size="18" font-weight="600" text-anchor="middle" fill="#142d37">1</text>
+<text x="433" y="432" font-size="18" font-weight="600" text-anchor="middle" fill="#142d37">4</text>
+<text x="597" y="432" font-size="18" font-weight="600" text-anchor="middle" fill="#142d37">8</text>
+<text x="761" y="432" font-size="18" font-weight="600" text-anchor="middle" fill="#142d37">16</text>
+<text x="925" y="432" font-size="18" font-weight="600" text-anchor="middle" fill="#142d37">32</text>
+<polyline points="105.0,277.8 269.0,324.4 433.0,299.6 597.0,283.3 761.0,265.4 925.0,245.4" stroke="#9a5101" stroke-width="3.6" stroke-dasharray="none" fill="none"/>
+<circle cx="105" cy="277.8" r="5" fill="#9a5101" stroke="#fff" stroke-width="1.2"/>
+<circle cx="269" cy="324.4" r="5" fill="#9a5101" stroke="#fff" stroke-width="1.2"/>
+<circle cx="433" cy="299.6" r="5" fill="#9a5101" stroke="#fff" stroke-width="1.2"/>
+<circle cx="597" cy="283.3" r="5" fill="#9a5101" stroke="#fff" stroke-width="1.2"/>
+<circle cx="761" cy="265.4" r="5" fill="#9a5101" stroke="#fff" stroke-width="1.2"/>
+<circle cx="925" cy="245.4" r="5" fill="#9a5101" stroke="#fff" stroke-width="1.2"/>
+<polyline points="105.0,319.3 269.0,307.9 433.0,287.5 597.0,283.0 761.0,254.0 925.0,236.0" stroke="#005844" stroke-width="3.6" stroke-dasharray="none" fill="none"/>
+<circle cx="105" cy="319.3" r="5" fill="#005844" stroke="#fff" stroke-width="1.2"/>
+<circle cx="269" cy="307.9" r="5" fill="#005844" stroke="#fff" stroke-width="1.2"/>
+<circle cx="433" cy="287.5" r="5" fill="#005844" stroke="#fff" stroke-width="1.2"/>
+<circle cx="597" cy="283.0" r="5" fill="#005844" stroke="#fff" stroke-width="1.2"/>
+<circle cx="761" cy="254.0" r="5" fill="#005844" stroke="#fff" stroke-width="1.2"/>
+<circle cx="925" cy="236.0" r="5" fill="#005844" stroke="#fff" stroke-width="1.2"/>
+<polyline points="105.0,300.9 269.0,303.7 433.0,298.6 597.0,294.4 761.0,293.0 925.0,285.6" stroke="#3452bf" stroke-width="3.6" stroke-dasharray="8 4" fill="none"/>
+<circle cx="105" cy="300.9" r="5" fill="#3452bf" stroke="#fff" stroke-width="1.2"/>
+<circle cx="269" cy="303.7" r="5" fill="#3452bf" stroke="#fff" stroke-width="1.2"/>
+<circle cx="433" cy="298.6" r="5" fill="#3452bf" stroke="#fff" stroke-width="1.2"/>
+<circle cx="597" cy="294.4" r="5" fill="#3452bf" stroke="#fff" stroke-width="1.2"/>
+<circle cx="761" cy="293.0" r="5" fill="#3452bf" stroke="#fff" stroke-width="1.2"/>
+<circle cx="925" cy="285.6" r="5" fill="#3452bf" stroke="#fff" stroke-width="1.2"/>
+<polyline points="105.0,327.0 269.0,330.4 433.0,333.6 597.0,334.7 761.0,337.0 925.0,327.9" stroke="#9e3981" stroke-width="3.6" stroke-dasharray="4 4" fill="none"/>
+<circle cx="105" cy="327.0" r="5" fill="#9e3981" stroke="#fff" stroke-width="1.2"/>
+<circle cx="269" cy="330.4" r="5" fill="#9e3981" stroke="#fff" stroke-width="1.2"/>
+<circle cx="433" cy="333.6" r="5" fill="#9e3981" stroke="#fff" stroke-width="1.2"/>
+<circle cx="597" cy="334.7" r="5" fill="#9e3981" stroke="#fff" stroke-width="1.2"/>
+<circle cx="761" cy="337.0" r="5" fill="#9e3981" stroke="#fff" stroke-width="1.2"/>
+<circle cx="925" cy="327.9" r="5" fill="#9e3981" stroke="#fff" stroke-width="1.2"/>
+<polyline points="105.0,269.5 269.0,269.4 433.0,269.7 597.0,262.5 761.0,255.4 925.0,236.2" stroke="#2e7191" stroke-width="3.6" stroke-dasharray="12 4 2 4" fill="none"/>
+<circle cx="105" cy="269.5" r="5" fill="#2e7191" stroke="#fff" stroke-width="1.2"/>
+<circle cx="269" cy="269.4" r="5" fill="#2e7191" stroke="#fff" stroke-width="1.2"/>
+<circle cx="433" cy="269.7" r="5" fill="#2e7191" stroke="#fff" stroke-width="1.2"/>
+<circle cx="597" cy="262.5" r="5" fill="#2e7191" stroke="#fff" stroke-width="1.2"/>
+<circle cx="761" cy="255.4" r="5" fill="#2e7191" stroke="#fff" stroke-width="1.2"/>
+<circle cx="925" cy="236.2" r="5" fill="#2e7191" stroke="#fff" stroke-width="1.2"/>
+<path d="M931,236.0 L956,236.0" stroke="#005844" stroke-width="1.4"/>
+<text x="966" y="242" font-size="18" font-weight="600" text-anchor="start" fill="#005844">48.4</text>
+<path d="M931,236.2 L956,257.0" stroke="#2e7191" stroke-width="1.4"/>
+<text x="966" y="263" font-size="18" font-weight="600" text-anchor="start" fill="#2e7191">48.4</text>
+<path d="M931,245.4 L956,278.0" stroke="#9a5101" stroke-width="1.4"/>
+<text x="966" y="284" font-size="18" font-weight="600" text-anchor="start" fill="#9a5101">47.1</text>
+<path d="M931,285.6 L956,299.0" stroke="#3452bf" stroke-width="1.4"/>
+<text x="966" y="305" font-size="18" font-weight="600" text-anchor="start" fill="#3452bf">41.5</text>
+<path d="M931,327.9 L956,327.9" stroke="#9e3981" stroke-width="1.4"/>
+<text x="966" y="334" font-size="18" font-weight="600" text-anchor="start" fill="#9e3981">35.5</text>
+<text x="48" y="483" font-size="21" font-weight="700" text-anchor="start" fill="#142d37">PhysioMI    /    Two classes    /    32 people    /    Next run</text>
+<path d="M105,721.0 H925" stroke="#d2dfdf" stroke-width="1.5"/>
+<text x="85" y="727.0" font-size="18" font-weight="400" text-anchor="end" fill="#142d37">45</text>
+<path d="M105,685.3333333333334 H925" stroke="#d2dfdf" stroke-width="1.5"/>
+<text x="85" y="691.3333333333334" font-size="18" font-weight="400" text-anchor="end" fill="#142d37">50</text>
+<path d="M105,649.6666666666666 H925" stroke="#d2dfdf" stroke-width="1.5"/>
+<text x="85" y="655.6666666666666" font-size="18" font-weight="400" text-anchor="end" fill="#142d37">55</text>
+<path d="M105,614.0 H925" stroke="#d2dfdf" stroke-width="1.5"/>
+<text x="85" y="620.0" font-size="18" font-weight="400" text-anchor="end" fill="#142d37">60</text>
+<path d="M105,578.3333333333334 H925" stroke="#d2dfdf" stroke-width="1.5"/>
+<text x="85" y="584.3333333333334" font-size="18" font-weight="400" text-anchor="end" fill="#142d37">65</text>
+<path d="M105,542.6666666666666 H925" stroke="#d2dfdf" stroke-width="1.5"/>
+<text x="85" y="548.6666666666666" font-size="18" font-weight="400" text-anchor="end" fill="#142d37">70</text>
+<path d="M105,507.0 H925" stroke="#d2dfdf" stroke-width="1.5"/>
+<text x="85" y="513.0" font-size="18" font-weight="400" text-anchor="end" fill="#142d37">75</text>
+<text x="105" y="750" font-size="18" font-weight="600" text-anchor="middle" fill="#142d37">0</text>
+<text x="269" y="750" font-size="18" font-weight="600" text-anchor="middle" fill="#142d37">1</text>
+<text x="433" y="750" font-size="18" font-weight="600" text-anchor="middle" fill="#142d37">4</text>
+<text x="597" y="750" font-size="18" font-weight="600" text-anchor="middle" fill="#142d37">8</text>
+<text x="761" y="750" font-size="18" font-weight="600" text-anchor="middle" fill="#142d37">16</text>
+<text x="925" y="750" font-size="18" font-weight="600" text-anchor="middle" fill="#142d37">30</text>
+<polyline points="105.0,599.6 269.0,658.8 433.0,621.1 597.0,614.1 761.0,594.2 925.0,575.9" stroke="#9a5101" stroke-width="3.6" stroke-dasharray="none" fill="none"/>
+<circle cx="105" cy="599.6" r="5" fill="#9a5101" stroke="#fff" stroke-width="1.2"/>
+<circle cx="269" cy="658.8" r="5" fill="#9a5101" stroke="#fff" stroke-width="1.2"/>
+<circle cx="433" cy="621.1" r="5" fill="#9a5101" stroke="#fff" stroke-width="1.2"/>
+<circle cx="597" cy="614.1" r="5" fill="#9a5101" stroke="#fff" stroke-width="1.2"/>
+<circle cx="761" cy="594.2" r="5" fill="#9a5101" stroke="#fff" stroke-width="1.2"/>
+<circle cx="925" cy="575.9" r="5" fill="#9a5101" stroke="#fff" stroke-width="1.2"/>
+<polyline points="105.0,602.1 269.0,589.4 433.0,579.0 597.0,568.9 761.0,569.4 925.0,562.3" stroke="#005844" stroke-width="3.6" stroke-dasharray="none" fill="none"/>
+<circle cx="105" cy="602.1" r="5" fill="#005844" stroke="#fff" stroke-width="1.2"/>
+<circle cx="269" cy="589.4" r="5" fill="#005844" stroke="#fff" stroke-width="1.2"/>
+<circle cx="433" cy="579.0" r="5" fill="#005844" stroke="#fff" stroke-width="1.2"/>
+<circle cx="597" cy="568.9" r="5" fill="#005844" stroke="#fff" stroke-width="1.2"/>
+<circle cx="761" cy="569.4" r="5" fill="#005844" stroke="#fff" stroke-width="1.2"/>
+<circle cx="925" cy="562.3" r="5" fill="#005844" stroke="#fff" stroke-width="1.2"/>
+<polyline points="105.0,609.7 269.0,615.3 433.0,617.0 597.0,601.3 761.0,599.5 925.0,588.6" stroke="#3452bf" stroke-width="3.6" stroke-dasharray="8 4" fill="none"/>
+<circle cx="105" cy="609.7" r="5" fill="#3452bf" stroke="#fff" stroke-width="1.2"/>
+<circle cx="269" cy="615.3" r="5" fill="#3452bf" stroke="#fff" stroke-width="1.2"/>
+<circle cx="433" cy="617.0" r="5" fill="#3452bf" stroke="#fff" stroke-width="1.2"/>
+<circle cx="597" cy="601.3" r="5" fill="#3452bf" stroke="#fff" stroke-width="1.2"/>
+<circle cx="761" cy="599.5" r="5" fill="#3452bf" stroke="#fff" stroke-width="1.2"/>
+<circle cx="925" cy="588.6" r="5" fill="#3452bf" stroke="#fff" stroke-width="1.2"/>
+<polyline points="105.0,637.6 269.0,640.8 433.0,642.9 597.0,650.1 761.0,647.3 925.0,660.9" stroke="#9e3981" stroke-width="3.6" stroke-dasharray="4 4" fill="none"/>
+<circle cx="105" cy="637.6" r="5" fill="#9e3981" stroke="#fff" stroke-width="1.2"/>
+<circle cx="269" cy="640.8" r="5" fill="#9e3981" stroke="#fff" stroke-width="1.2"/>
+<circle cx="433" cy="642.9" r="5" fill="#9e3981" stroke="#fff" stroke-width="1.2"/>
+<circle cx="597" cy="650.1" r="5" fill="#9e3981" stroke="#fff" stroke-width="1.2"/>
+<circle cx="761" cy="647.3" r="5" fill="#9e3981" stroke="#fff" stroke-width="1.2"/>
+<circle cx="925" cy="660.9" r="5" fill="#9e3981" stroke="#fff" stroke-width="1.2"/>
+<polyline points="105.0,594.6 269.0,602.8 433.0,605.2 597.0,600.2 761.0,585.9 925.0,587.2" stroke="#2e7191" stroke-width="3.6" stroke-dasharray="12 4 2 4" fill="none"/>
+<circle cx="105" cy="594.6" r="5" fill="#2e7191" stroke="#fff" stroke-width="1.2"/>
+<circle cx="269" cy="602.8" r="5" fill="#2e7191" stroke="#fff" stroke-width="1.2"/>
+<circle cx="433" cy="605.2" r="5" fill="#2e7191" stroke="#fff" stroke-width="1.2"/>
+<circle cx="597" cy="600.2" r="5" fill="#2e7191" stroke="#fff" stroke-width="1.2"/>
+<circle cx="761" cy="585.9" r="5" fill="#2e7191" stroke="#fff" stroke-width="1.2"/>
+<circle cx="925" cy="587.2" r="5" fill="#2e7191" stroke="#fff" stroke-width="1.2"/>
+<path d="M931,562.3 L956,562.3" stroke="#005844" stroke-width="1.4"/>
+<text x="966" y="568" font-size="18" font-weight="600" text-anchor="start" fill="#005844">67.2</text>
+<path d="M931,575.9 L956,583.3" stroke="#9a5101" stroke-width="1.4"/>
+<text x="966" y="589" font-size="18" font-weight="600" text-anchor="start" fill="#9a5101">65.3</text>
+<path d="M931,587.2 L956,604.3" stroke="#2e7191" stroke-width="1.4"/>
+<text x="966" y="610" font-size="18" font-weight="600" text-anchor="start" fill="#2e7191">63.8</text>
+<path d="M931,588.6 L956,625.3" stroke="#3452bf" stroke-width="1.4"/>
+<text x="966" y="631" font-size="18" font-weight="600" text-anchor="start" fill="#3452bf">63.6</text>
+<path d="M931,660.9 L956,660.9" stroke="#9e3981" stroke-width="1.4"/>
+<text x="966" y="667" font-size="18" font-weight="600" text-anchor="start" fill="#9e3981">53.4</text>
+<text x="48" y="795" font-size="18" font-weight="600" text-anchor="start" fill="#142d37">Each step uses a different number of labelled trials per person. Test trials stay fixed.</text>
+<text x="48" y="823" font-size="17" font-weight="400" text-anchor="start" fill="#142d37">EEGPT pretraining includes PhysioMI. See paired intervals and subject counts in the tables.</text>
+</g>
+</svg>

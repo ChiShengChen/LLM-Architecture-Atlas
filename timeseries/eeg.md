@@ -10,6 +10,8 @@
 
 [觀看 1 分 35 秒專題動畫](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/timeseries/video/EEG-LCM-zh-TW.mp4)　·　[繁中字幕](video/EEG-LCM-zh-TW.srt)　·　[CPU 驗證結果](lcm_run.json)
 
+**[跨人、跨場次與校正曲線](../bench/eeg.md)**　·　[三種子 LCM 重作](models/lcm.md#lcm-reproduction)　·　[真實腦波與隨機標籤對照](../bench/failures.md)
+
 ## 十三篇圖解怎麼讀
 
 按研究問題串起公開論文、合著研究與軟體。每列連到一篇圖解、優缺點、原始依據與可執行範例。LCM 已計入 EEG 主表，其餘 12 篇是專題延伸。QEEGNet 的兩篇研究各有不同的比較設計。NECOMIMI 兩個版本合讀。ACTSNet v2 依程式文件收錄。
@@ -49,7 +51,7 @@
 ### 三種證據分開記
 
 - **原論文**　[表 2](https://arxiv.org/html/2502.17464v1) 中，LCM 在 BCIC-2A、2B 有預訓練與無預訓練的平衡準確率分別相差 +9.03、+6.98 個百分點。這兩個差值無法拆出通道映射、對齊和重建各自的貢獻。
-- **公開重作版**　[專案說明](https://github.com/ChiShengChen/LCMv1/blob/ed9f15b952ebb9b6812db4c0a508387488a760c3/README.md) 註明原始成績尚待重現。原文表 1 和重作版對兩個資料集的人數也有差別。建議先核對實際使用的受試者清單和切分。
+- **公開重作版**　[專案說明](https://github.com/ChiShengChen/LCMv1/blob/ed9f15b952ebb9b6812db4c0a508387488a760c3/README.md) 註明原始成績尚待重現。[三種子紀錄](models/lcm.md#lcm-reproduction)顯示，BCIC-2A 未預訓練 32.12%、v2 為 36.40%、v3 為 34.61%。v2 與原文相差 25.26 個百分點。兩版的預訓練來源、訓練輪數與受試者紀錄都要對帳。
 - **本圖鑑驗證**　以合成資料執行一次完整大小的預訓練模型前向與反向傳播，重算兩項損失，並檢查教師更新與分類頭。352 個詞元中遮住 264 個。這是程式行為測試，沒有重訓模型或使用受試者紀錄。[步驟與環境](models/lcm.md) · [輸出 JSON](lcm_run.json)
 
 ## 2　保留空間關係，會失去哪些時間線索？
@@ -102,4 +104,4 @@ python timeseries/demo.py museeeg
 python timeseries/demo.py qeegnet
 ```
 
-十三個教學實驗使用標準函式庫。[LCMv1 的另一個測試](lcm_check.py) 需要 PyTorch 和上游程式，版本及操作見 [LCM 篇](models/lcm.md)。每篇開頭分列論文和程式。找不到該版公開實作時，保留查核狀態，CSV 的程式網址留空。作者參與和軟體歸屬依公開論文署名、專案及[作者頁](https://github.com/ChiShengChen/ChiShengChen)判讀。文獻數據取自上述來源，所有自行執行的示範都只使用合成資料。
+十三個教學實驗使用標準函式庫。[LCMv1 的另一個測試](lcm_check.py) 需要 PyTorch 和上游程式，版本及操作見 [LCM 篇](models/lcm.md)。每篇開頭分列論文和程式。找不到該版公開實作時，保留查核狀態，CSV 的程式網址留空。作者參與和軟體歸屬依公開論文署名、專案及[作者頁](https://github.com/ChiShengChen/ChiShengChen)判讀。文獻數據取自上述來源，這十三篇附帶示範使用合成資料。獨立的[公開訊號評估](../bench/eeg.md)另列資料與結果。

@@ -20,13 +20,13 @@
 
 | 組別 | 版本、引用與範圍 | 檔數，含模型 | 已驗證位元組 |
 |---|---|---:|---:|
-| language | [WikiText-2 raw v1](https://huggingface.co/datasets/Salesforce/wikitext) 測試集 | 11 | 94,114,521 |
+| language | [WikiText-2 raw v1](https://huggingface.co/datasets/Salesforce/wikitext) 測試集及 [MMLU-Pro 測試集](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro) | 12 | 98,258,706 |
 | vision | [CIFAR-10](https://www.cs.toronto.edu/~kriz/cifar.html) 的 [Parquet 版](https://huggingface.co/datasets/uoft-cs/cifar10) 測試集 | 5 | 119,982,277 |
 | forecast | [ETDataset](https://github.com/zhouhaoyi/ETDataset/tree/1d16c8f4f943005d613b5bc962e9eeb06058cf07/ETT-small) 四個小型檔 | 10 | 147,868,415 |
 | eeg | [BNCI 001-2014](https://bnci-horizon-2020.eu/database/data-sets) · [BCI IV-2a 協定](https://www.bbci.de/competition/iv/desc_2a.pdf) · [PhysioNet EEGMMIDB 1.0.0](https://physionet.org/content/eegmmidb/1.0.0/) | 119 | 1,147,228,033 |
 | ecg | [PTB-XL 1.0.3](https://physionet.org/content/ptb-xl/1.0.3/) · [資料論文](https://doi.org/10.1038/s41597-020-0495-6) | 885 | 147,608,308 |
 
-共 1,030 個檔案。清單直接指定 54 個檔案，含兩個 PhysioNet 官方摘要表。下載器先核對這兩份表，再依表中 SHA-256 核對 96 份腦波紀錄、440 組心電標頭與波形。PTB-XL 的抽樣由固定版 CSV 及 [Python 程式](cohort.py) 重建，專案不另列病人 ID。其餘固定檔案的摘要由本專案依實際使用的位元組產生，用於偵測版本差異。
+共 1,031 個檔案。清單直接指定 55 個檔案，含兩個 PhysioNet 官方摘要表。下載器先核對這兩份表，再依表中 SHA-256 核對 96 份腦波紀錄、440 組心電標頭與波形。PTB-XL 的抽樣由固定版 CSV 及 [Python 程式](cohort.py) 重建，專案不另列病人 ID。其餘固定檔案的摘要由本專案依實際使用的位元組產生，用於偵測版本差異。
 
 ## 在讀分數之前判斷資料是否重疊
 

@@ -4,7 +4,7 @@
 
 [← 主圖鑑](../README.md)　·　[比較綜述與論文數據](review.md)　·　[論文與程式總表 CSV](index.csv)　·　[合成實驗](experiments.py)　·　[多模態分冊](../multimodal/README.md)
 
-[ETT 與 PTB-XL 實測](../bench/README.md)　·　[逐起點與逐標籤結果](../bench/tables.md)　·　[權重及資料版本](../bench/sources.md)
+[腦波 9 種方法與校正曲線](../bench/eeg.md)　·　[洩漏與導程壓力測試](../bench/failures.md)　·　[ETT 與 PTB-XL 實測](../bench/README.md)　·　[逐起點與逐標籤結果](../bench/tables.md)　·　[權重及資料版本](../bench/sources.md)
 
 [![遮住一段線，模型在學什麼？八章華語導讀](video/cover.jpg)](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/timeseries/video/Time-Series-FM-zh-TW.mp4)
 

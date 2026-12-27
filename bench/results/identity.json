@@ -1,0 +1,42 @@
+{
+  "experiment": "identity",
+  "environment": {
+    "python": "3.12.16",
+    "torch": "2.7.1+cpu",
+    "device": "cpu",
+    "threads": 1,
+    "precision": "float32",
+    "cpu": "x86_64",
+    "numpy": "2.3.5"
+  },
+  "results": {
+    "labels": "iid binary pseudo-label per person",
+    "seed": 2026,
+    "draws": 1000,
+    "folds": 2,
+    "train_per_fold": 480,
+    "test_per_fold": 240,
+    "cases": {
+      "shared": {
+        "shared_people_per_fold": 16,
+        "identity_match": 0.9770833333333333,
+        "expected": 0.9885416666666667,
+        "mean": 0.9886583333333334,
+        "randomization_quantiles": [
+          0.9791666666666667,
+          0.9979166666666667
+        ]
+      },
+      "disjoint": {
+        "shared_people_per_fold": 0,
+        "identity_match": 0.0,
+        "expected": 0.5,
+        "mean": 0.50673125,
+        "randomization_quantiles": [
+          0.3416666666666667,
+          0.6729687499999999
+        ]
+      }
+    }
+  }
+}

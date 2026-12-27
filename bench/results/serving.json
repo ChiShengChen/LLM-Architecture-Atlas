@@ -1,0 +1,108 @@
+{
+  "experiment": "serving",
+  "environment": {
+    "python": "3.12.16",
+    "torch": "2.7.1+cpu",
+    "device": "cpu",
+    "threads": 1,
+    "precision": "float32",
+    "cpu": "x86_64",
+    "numpy": "2.3.5"
+  },
+  "results": {
+    "warmup": 3,
+    "trials": 20,
+    "batch": 1,
+    "inputs": "integer ids from 1 to length",
+    "rows": [
+      {
+        "model": "14m",
+        "params": 14067712,
+        "input_tokens": 32,
+        "outputs": 16,
+        "cache_bytes": 288768,
+        "cache_formula_bytes": 288768,
+        "weights_bytes": 56270848,
+        "ttft_ms": {
+          "p50": 12.8343995,
+          "p95": 16.311859450000004
+        },
+        "decode_ms_per_token": {
+          "p50": 11.352397466666666,
+          "p95": 13.344055510000002
+        },
+        "total_ms": {
+          "p50": 182.7289315,
+          "p95": 211.64192645000003
+        },
+        "tokens_per_second": 87.34135451131544
+      },
+      {
+        "model": "14m",
+        "params": 14067712,
+        "input_tokens": 256,
+        "outputs": 16,
+        "cache_bytes": 1665024,
+        "cache_formula_bytes": 1665024,
+        "weights_bytes": 56270848,
+        "ttft_ms": {
+          "p50": 41.83762,
+          "p95": 71.42200470000002
+        },
+        "decode_ms_per_token": {
+          "p50": 14.031930233333334,
+          "p95": 19.639007636666673
+        },
+        "total_ms": {
+          "p50": 252.81214899999998,
+          "p95": 341.6157467000001
+        },
+        "tokens_per_second": 60.285560507368785
+      },
+      {
+        "model": "31m",
+        "params": 30494720,
+        "input_tokens": 32,
+        "outputs": 16,
+        "cache_bytes": 577536,
+        "cache_formula_bytes": 577536,
+        "weights_bytes": 121978880,
+        "ttft_ms": {
+          "p50": 28.3111825,
+          "p95": 36.7826195
+        },
+        "decode_ms_per_token": {
+          "p50": 23.4041978,
+          "p95": 27.37318477
+        },
+        "total_ms": {
+          "p50": 385.7119545,
+          "p95": 444.91983685
+        },
+        "tokens_per_second": 42.05639059953097
+      },
+      {
+        "model": "31m",
+        "params": 30494720,
+        "input_tokens": 256,
+        "outputs": 16,
+        "cache_bytes": 3330048,
+        "cache_formula_bytes": 3330048,
+        "weights_bytes": 121978880,
+        "ttft_ms": {
+          "p50": 85.65512,
+          "p95": 143.23374895
+        },
+        "decode_ms_per_token": {
+          "p50": 21.112276433333335,
+          "p95": 30.063462840000014
+        },
+        "total_ms": {
+          "p50": 411.9303365,
+          "p95": 524.4712290500001
+        },
+        "tokens_per_second": 37.09181900060555
+      }
+    ]
+  }
+}

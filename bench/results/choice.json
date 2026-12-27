@@ -1,0 +1,108 @@
+{
+  "experiment": "choice",
+  "environment": {
+    "python": "3.12.16",
+    "torch": "2.7.1+cpu",
+    "device": "cpu",
+    "threads": 1,
+    "precision": "float32",
+    "cpu": "x86_64",
+    "numpy": "2.3.5"
+  },
+  "results": {
+    "seed": 2026,
+    "n": 280,
+    "choices": {
+      "10": 228,
+      "8": 9,
+      "4": 15,
+      "9": 19,
+      "6": 5,
+      "7": 3,
+      "5": 1
+    },
+    "uniform": 0.11160005668934239,
+    "models": {
+      "14m": {
+        "accuracy": 0.07857142857142857,
+        "rotated_accuracy": 0.11785714285714285,
+        "original_minus_rotated": [
+          -0.039285714285714285,
+          -0.08928571428571429,
+          0.010803571428570129
+        ],
+        "same_content": 0.010714285714285714,
+        "same_letter": 0.95,
+        "first_choice_share": 0.6,
+        "letter_counts": [
+          168,
+          0,
+          2,
+          1,
+          2,
+          0,
+          0,
+          2,
+          105,
+          0
+        ],
+        "hits_by_subject": {
+          "biology": 2,
+          "business": 2,
+          "chemistry": 1,
+          "computer science": 1,
+          "economics": 1,
+          "engineering": 1,
+          "health": 1,
+          "history": 3,
+          "law": 0,
+          "math": 4,
+          "other": 2,
+          "philosophy": 2,
+          "physics": 0,
+          "psychology": 2
+        }
+      },
+      "31m": {
+        "accuracy": 0.07142857142857142,
+        "rotated_accuracy": 0.13214285714285715,
+        "original_minus_rotated": [
+          -0.060714285714285714,
+          -0.11428571428571428,
+          -0.007142857142857143
+        ],
+        "same_content": 0.0,
+        "same_letter": 0.9571428571428572,
+        "first_choice_share": 0.75,
+        "letter_counts": [
+          210,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          2,
+          65,
+          0
+        ],
+        "hits_by_subject": {
+          "biology": 3,
+          "business": 2,
+          "chemistry": 1,
+          "computer science": 2,
+          "economics": 1,
+          "engineering": 1,
+          "health": 0,
+          "history": 2,
+          "law": 0,
+          "math": 0,
+          "other": 2,
+          "philosophy": 3,
+          "physics": 0,
+          "psychology": 3
+        }
+      }
+    }
+  }
+}
