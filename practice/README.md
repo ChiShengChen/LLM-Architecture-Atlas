@@ -17,6 +17,7 @@
 | 分數很好仍然可能出了什麼問題？ | [V7　壓力測試、洩漏與重作差距](../bench/failures.md) |
 | 增加一組輸入會有幫助嗎？ | [V8　跨模態與多視角實驗](../alignment/README.md) |
 | 多訓練幾步，還是加大模型？ | [V9　規模、資料量與計算預算](../scaling/README.md) |
+| 同條件下各種方法表現如何？ | [V10　公開排行榜](../leaderboard/README.md) · [收錄與更新](../leaderboard/CONTRIBUTING.md) |
 
 **在工作台重現排序反轉。** 開啟 HTML 的「實驗比較」，選 BCI IV-2a。將「跨人 0」依序切到「校正 32」和「本人訓練」，比較 EEGPT 與對數共變異數。工作台內嵌六組實測彙總，切換時不需網路。未測欄位保留空值。原始結果更新後執行 `python -m practice.build` 即可同步。
 

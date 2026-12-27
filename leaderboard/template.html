@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atlas · 公開實驗排行榜</title>
+<style>
+:root{--ink:#132f37;--muted:#4e666b;--line:#cfded9;--paper:#f6f7f3;--green:#056556;--rust:#923f1a}*{box-sizing:border-box}
+body{font:16px/1.65 system-ui,"Noto Sans CJK TC",sans-serif;margin:0;background:var(--paper);color:var(--ink)}
+main,header{max-width:1152px;margin:auto;padding:0 28px}
+header{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:12px;border-bottom:1px solid var(--line)}
+strong,th,h1,h2,h3{font-weight:700}a{color:var(--green);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}
+header strong,.cap{font-size:12px;letter-spacing:.14em;font-weight:750}header a{font-size:14px}
+.hero{display:flex;align-items:end;justify-content:space-between;margin:30px 0 22px;gap:20px}
+h1{font-size:clamp(28px,4vw,40px);line-height:1.25;margin:6px 0 7px;letter-spacing:-.02em}
+p{margin:0}.cap{color:var(--green)}.hint,small,footer{font-size:14px;color:var(--muted)}
+.date{font-variant-numeric:tabular-nums;text-align:right;flex-shrink:0}
+button,input,select{font:inherit;min-height:44px;border-radius:8px;background:white;color:var(--ink);border:1px solid #adc6be;padding:7px 13px}
+input,select{width:100%;min-width:0;font-size:16px}button,select{cursor:pointer}button:hover,button[aria-pressed=true]{color:white;background:var(--green);border-color:var(--green)}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #e69e42;outline-offset:3px}
+#tabs{display:flex;gap:7px;flex-wrap:wrap}#tabs button{font-size:15px}
+form{display:grid;grid-template-columns:1fr 1.2fr auto;gap:12px;align-items:end;margin:15px 0 24px}
+label{font-size:14px;color:var(--muted);min-width:0}#hide{width:17px;min-height:auto;height:17px;accent-color:var(--green)}
+.filters{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:12px 0}.filters label{display:flex;gap:6px;align-items:center}
+article{border:1px solid var(--line);background:white;border-radius:15px;overflow:hidden;padding:23px 27px}
+#top{display:flex;justify-content:space-between;align-items:center;gap:12px}h2{font-size:25px;line-height:1.35;margin:6px 0 9px}#meta{font-size:14px;font-weight:650;color:var(--green)}
+#protocol{max-width:810px;margin-bottom:10px}.tags{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}
+#source{font-size:14px;white-space:nowrap}#interval{font-size:14px;color:var(--muted)}
+#ranking{padding-top:8px}.row{display:grid;grid-template-columns:32px 210px minmax(130px,1fr) 132px 160px;gap:15px;align-items:center;padding:13px 0;border-top:1px solid #e2eae6}
+.pos,.val,.range{font-variant-numeric:tabular-nums}.pos{font-size:17px;text-align:center;color:var(--muted)}
+.bar{background:#e8eeec;border-radius:4px;height:12px;position:relative}
+.fill{position:absolute;top:0;left:0;bottom:0;border-radius:4px;background:#809e9a}.leader .fill{background:var(--green)}.leader .val,.leader .pos{color:var(--green)}
+.range{font-size:12px;color:var(--muted);white-space:nowrap}.val{font-size:20px;font-weight:720}
+.name{font-size:16px;overflow-wrap:anywhere}.evidence{font-size:13px}.warn{color:var(--rust);font-weight:700;background:#fff1e4;border-radius:4px;padding:1px 5px}
+#notes{border-top:1px solid var(--line);font-size:14px;padding:13px 0 0;color:var(--muted)}#notes p{margin:3px 0}
+footer{margin:18px 0 34px}#blank{padding:24px 12px}#rawlinks{margin:8px 0}#clear{font-size:15px}#export{font-size:14px;min-height:36px;padding:4px 10px}
+@media(max-width:890px){.row{grid-template-columns:29px 1fr auto;gap:5px 12px}.name{grid-column:2}.pos{grid-row:1/3}.nums{grid-column:3;grid-row:1/3;text-align:right}.bar{grid-row:2;grid-column:2}.evidence{grid-column:2/4}.hero{align-items:start;flex-direction:column;gap:7px}.date{text-align:left}#top{align-items:flex-start}#tabs button{padding:5px 11px}}
+@media(max-width:570px){main,header{padding:0 16px}header{min-height:54px}header strong{font-size:10px}header a{font-size:13px}.hero{margin:20px 0 16px}#tabs{gap:6px}#tabs button{font-size:14px;min-height:40px;padding:6px 10px}form{grid-template-columns:1fr auto;gap:10px;margin:12px 0 15px}form label:nth-child(2){grid-column:1/3;grid-row:2}article{padding:16px}h2{font-size:22px}#top{display:block}.row{grid-template-columns:18px minmax(0,1fr) auto;gap:6px 9px}.val{font-size:18px}.name{font-size:15px}.range{font-size:11px}.bar{height:9px}#protocol{font-size:15px}.filters{gap:8px}#meta{font-size:13px}}
+</style></head>
+<body><header><strong>ATLAS / EXPERIMENTS</strong><a href="@@URL@@leaderboard/CONTRIBUTING.md">收錄與更新規則 ↗</a></header>
+<main>
+<div class="hero"><div><div class="cap">10　/　BENCHMARKS</div><h1>在同一條件下比較模型</h1><p class="hint">先選任務和資料切分。跨任務沒有總排名。</p></div><div class="date"><strong id="totals"></strong><p class="hint" id="stamp"></p></div></div>
+<nav id="tabs" aria-label="任務分類"></nav>
+<form id="options"><label>搜尋模型、資料集或指標<input type="search" id="q" placeholder="例如 EEGPT、PTB、MAE"></label>
+<label>評估條件<select id="pick"></select></label><button type="button" id="clear">重設</button></form>
+<div class="filters"><label><input type="checkbox" id="hide">隱藏已知預訓練來源重疊的列</label><small id="found"></small></div>
+<section id="blank" hidden>找不到符合的評估條件，可按「重設」或換一個關鍵字。</section>
+<article id="card" aria-live="polite">
+<div id="top"><div><p id="meta"></p><h2 id="title"></h2></div><a id="source">實驗設計與限制 ↗</a></div>
+<p id="protocol"></p>
+<div class="tags"><span id="interval"></span><button type="button" id="export">匯出此表 CSV</button></div>
+<div id="ranking"></div><div id="notes"></div>
+</article>
+<footer>條長由零起算，表示數值大小。名次依指標方向，未校正多重比較。篩選重疊來源時保留原名次。來源未排除表示缺少逐筆核對。生理訊號結果限研究用途。
+<p id="rawlinks"><a href="@@URL@@leaderboard/README.md">GitHub 表格</a> · <a href="@@URL@@bench/sources.md">資料交集</a> · <a href="@@URL@@alignment/README.md">融合實驗</a> · <a href="@@URL@@scaling/README.md">規模實驗</a></p></footer>
+</main>
+<script>
+"use strict";
+const data=@@DATA@@, base="@@URL@@", el=id=>document.getElementById(id);
+const origin=new Map([["na","不適用"],["unknown","未排除"],["overlap","來源重疊"]]);
+const labels=["全部","語言","圖文","時序","EEG","ECG","多視角","規模","官方紀錄"];
+let cat="全部",current=location.hash.slice(1)||"bnci-zero",visible=[];
+function make(type,text,cls){const e=document.createElement(type);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e}
+for(const v of labels){const b=make("button",v);b.type="button";b.onclick=()=>{cat=v;el("q").value="";current="";list()};el("tabs").append(b)}
+el("totals").textContent=data.boards.length+" 組條件　/　"+data.count+" 筆成績";
+el("stamp").textContent="資料版本　"+data.date;
+function list(){
+ for(const b of el("tabs").children)b.setAttribute("aria-pressed",b.textContent===cat?"true":"false");
+ const q=el("q").value.toLowerCase().trim();
+ const match=data.boards.filter(b=>(cat==="全部"||b.category===cat)&&[b.title,b.category,b.metric,...b.rows.map(r=>r.model)].join(" ").toLowerCase().includes(q));
+ el("found").textContent=match.length+" 組條件符合";
+ const pick=el("pick");pick.replaceChildren(...match.map(b=>new Option(b.title+" · "+b.metric,b.id)));
+ pick.disabled=!match.length;
+ current=match.some(b=>b.id===current)?current:match[0]?.id;
+ if(current)pick.value=current;
+ show()
+}
+function show(){
+ const b=data.boards.find(o=>o.id===current);
+ el("card").hidden=!b;el("blank").hidden=!!b;
+ if(!b)return;
+ const fmt=x=>(x*(b.percent?100:1)).toFixed(b.digits)+(b.percent?"%":"");
+ visible=b.rows.filter(r=>!el("hide").checked||r.exposure!=="overlap");
+ el("title").textContent=b.title;
+ el("meta").textContent=[b.category,b.metric+(b.direction==="min"?" ↓ 越低越好":" ↑ 越高越好"),b.unit,"v"+b.revision].join("　/　");
+ el("source").href=base+b.doc;el("protocol").textContent=b.protocol;
+ el("interval").textContent=b.interval_label||"此表未列個別分數的區間";
+ const list=el("ranking"),notes=el("notes");list.replaceChildren();notes.replaceChildren();
+ const max=Math.max(...b.rows.map(r=>r.value),1e-12);
+ for(const r of visible){
+ const row=make("div",undefined,r.rank===1?"row leader":"row");
+ const bar=make("div",undefined,"bar"),fill=make("div",undefined,"fill");fill.style.width=(100*r.value/max)+"%";bar.append(fill);
+ const nums=make("div",undefined,"nums");nums.append(make("div",fmt(r.value),"val"));
+ if(r.interval)nums.append(make("div",r.interval.map(fmt).join(" – "),"range"));
+ const ev=make("div",undefined,"evidence"),link=make("a",r.evidence+" ↗");
+ link.href=base+r.source;ev.append(link," · ",make("span",origin.get(r.exposure),r.exposure==="overlap"?"warn":""));
+ row.append(make("div",r.rank,"pos"),make("strong",r.model,"name"),bar,nums,ev);list.append(row);
+ if(r.note)notes.append(make("p",r.model+"　"+r.note));
+ }
+ if(!visible.length)list.append(make("p","所有結果都已過濾，請取消隱藏。"));
+ notes.hidden=!notes.children.length;el("export").disabled=!visible.length;
+}
+el("q").oninput=list;el("hide").onchange=show;
+el("options").onsubmit=e=>e.preventDefault();
+el("pick").onchange=e=>{current=e.target.value;show()};
+el("clear").onclick=()=>{cat="全部";current="bnci-zero";el("q").value="";el("hide").checked=false;list()};
+el("export").onclick=()=>{
+ const b=data.boards.find(o=>o.id===current);
+ const rows=[["snapshot","protocol","revision","setting","metric","direction","rank","model","value","low","high","evidence","overlap","note","source","sha256"],
+ ...visible.map(r=>[data.date,b.id,b.revision,b.title,b.metric,b.direction,r.rank,r.model,r.value,...(r.interval||["",""]),r.evidence,r.exposure,r.note,base+r.source,data.sources[r.source]])];
+ const csv=rows.map(xs=>xs.map(x=>'"'+String(x).replaceAll('"','""')+'"').join(",")).join("\r\n");
+ const url=URL.createObjectURL(new Blob(["\ufeff"+csv],{type:"text/csv;charset=utf-8"}));
+ const a=make("a");a.href=url;a.download=b.id+"-v"+b.revision+".csv";a.click();setTimeout(()=>URL.revokeObjectURL(url),1500)
+};
+list();
+</script></body></html>

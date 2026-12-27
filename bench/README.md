@@ -1,6 +1,6 @@
 # V5–V7　公開權重實測與重跑指南
 
-[回主圖鑑](../README.md) · [架構與成本](../practice/README.md) · [完整數字與區間](tables.md) · [輸入版本與 SHA-256](manifest.json) · [機器可讀輸出](results/)
+[回主圖鑑](../README.md) · [依評估條件查排行](../leaderboard/README.md) · [架構與成本](../practice/README.md) · [完整數字與區間](tables.md) · [輸入版本與 SHA-256](manifest.json) · [機器可讀輸出](results/)
 
 **[V6　腦波與跨資料集比較](eeg.md)** · [9 種方法的表格](eeg_tables.md) · **[V7　失敗案例與洩漏](failures.md)** · [權重及資料交集](sources.md)
 

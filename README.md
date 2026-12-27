@@ -14,6 +14,10 @@
 
 ### 研究篇｜額外資料、計算量和模型選擇
 
+**[公開排行榜](leaderboard/README.md)**　·　[下載互動版 HTML](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/leaderboard/Atlas-Rank.html)　·　[成績 CSV](leaderboard/scores.csv)　·　[收錄與更新](leaderboard/CONTRIBUTING.md)
+
+同一批 IV-2a 測試試次，[跨人零校正](leaderboard/README.md#bnci-zero)和[本人前一場訓練](leaderboard/README.md#bnci-within)的第一名不同。再看 [WikiText-2 固定資料量](leaderboard/README.md#byte-end)和[近似等算力](scaling/tables.md)，哪種條件下加大模型才划算？
+
 [跨模態原理與實驗](alignment/README.md)　·　[融合與錯配的配對差異](alignment/tables.md)　·　[Scaling Law 實驗](scaling/README.md)　·　[留出測試與等算力比較](scaling/tables.md)
 
 ### 時間序列基礎模型｜遮住一段線，模型在學什麼？
