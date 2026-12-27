@@ -1,6 +1,6 @@
 # 遮住一段線，模型在學什麼？
 
-[← 56 篇圖解與來源](README.md)　·　[八章影片筆記](video/README.md)　·　[論文與程式表](index.csv)　·　[四個可重跑的對照](experiments.py)
+[← 69 篇圖解與來源](README.md)　·　[八章影片筆記](video/README.md)　·　[論文與程式表](index.csv)　·　[四個可重跑的對照](experiments.py)
 
 假設手上有兩小時的多通道訊號。遮住最後五分鐘，模型得根據過去猜未來。遮住中間五分鐘，可以從兩端往回推。若題目改成「這段腦波來自哪個動作想像任務」，模型還可以利用受試者、電極排列和錄製場次的線索。三種實驗即使用同一個 Transformer，分數的意義也不一樣。
 
@@ -54,6 +54,12 @@ $$N = 1 + \left\lfloor \frac{L-P}{S} \right\rfloor.$$
 [![BrainOmni2 的查詢與感測器](diagrams/brainomni2.svg)](models/brainomni2.md)
 
 [LaBraM](models/labram.md) 先學離散詞彙，[EEGPT](models/eegpt.md) 同時對齊表示與重建，[EEG-JEPA](models/eegjepa.md) 直接預測教師的潛在表示。三種方法各自可能壓掉資訊。最簡單的反例是正負交錯的兩條波，逐點相反但區塊均值相同。若教師只留下均值，表示預測誤差可為零，逐點重建仍然很差。
+
+### 換成學習式通道映射會怎樣？
+
+[LCM](models/lcm.md) 先把不同配置映射到共用的通道空間，再以教師表示和遮罩重建提供預訓練訊號。對照 [BrainOmni2](models/brainomni2.md) 時，可以固定同一批訊號，交換兩條輸入。對線性通道映射，同步重排映射矩陣的欄位可以抵銷輸入排列。對帶位置的查詢，則要同步重排訊號和感測器資訊。兩種方法都還要另外評估真實缺導程。
+
+[Chi-Sheng Chen 的 EEG 研究專題](eeg.md) 比較 13 篇公開作品，包含 [LCMv1 的 CPU 測試](lcm_run.json)、[SPD 詞元的時間重排實驗](models/spdeeg.md) 與 [CTNet + GRN 的跨場次研究](models/ctgrn.md)。論文報告與公開重作版分列。
 
 ### 換帽、換序、缺電極要分開測
 

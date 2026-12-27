@@ -1,0 +1,48 @@
+{
+  "source": "https://github.com/ChiShengChen/LCMv1/tree/ed9f15b952ebb9b6812db4c0a508387488a760c3",
+  "torch": "2.7.1+cpu",
+  "seed": 17,
+  "device": "cpu",
+  "synthetic": true,
+  "pretrained": false,
+  "input_shape": [
+    1,
+    128,
+    1024
+  ],
+  "non_padding_channels": 22,
+  "mapped": [
+    1,
+    22,
+    1024
+  ],
+  "tokens": [
+    1,
+    352,
+    512
+  ],
+  "masked": 264,
+  "visible": 88,
+  "reconstruction": [
+    1,
+    352,
+    64
+  ],
+  "logits": [
+    1,
+    4
+  ],
+  "trainable_parameters": 33976406,
+  "frozen_parameters": 33624832,
+  "alignment": 1.218417,
+  "masked_mse": 0.128618,
+  "loss": 1.3470351,
+  "checks": [
+    "layer_norm_alignment",
+    "masked_patch_loss",
+    "frozen_teacher_gradients",
+    "first_conv_student_gradients",
+    "first_conv_ema_step",
+    "finite_logits"
+  ]
+}

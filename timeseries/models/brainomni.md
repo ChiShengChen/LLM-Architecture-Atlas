@@ -1,6 +1,6 @@
 # BrainOmni　·　電極和磁感測器有何不同
 
-[← EEG 腦波與跨感測器學習](../README.md#eeg)　·　[綜述與證據](../review.md)　·　[上一篇](neurolm.md)　·　[下一篇](reve.md)　·　[多模態角度](../../multimodal/models/brainomni.md)
+[← EEG 腦波與跨感測器學習](../README.md#eeg)　·　[綜述與證據](../review.md)　·　[上一篇](lcm.md)　·　[下一篇](reve.md)　·　[多模態角度](../../multimodal/models/brainomni.md)
 
 **TS 33　/　2025**　·　[影片筆記 01:16](../video/README.md)　·　[下載 SVG](../diagrams/brainomni.svg)
 

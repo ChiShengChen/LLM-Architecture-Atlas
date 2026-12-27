@@ -20,11 +20,12 @@ class TimeSeriesAtlas(unittest.TestCase):
     def test_inventory(self):
         rows = demo.cases()
         self.assertEqual(Counter(r["group"] for r in rows),
-                         dict(features=4, forecast=11, multi=12, eeg=12, ecg=12, bio=5))
+                         dict(features=4, forecast=11, multi=12, eeg=13, ecg=12, bio=5, eegwork=12))
         ids = list(demo.PROBES)
         self.assertEqual([r["id"] for r in rows], ids)
         for folder, ext in (("models", "md"), ("diagrams", "svg")):
-            self.assertEqual({p.stem for p in (ROOT/folder).glob("*."+ext)}, set(ids))
+            self.assertEqual({p.stem for p in (ROOT/folder).glob("*."+ext)},
+                             set(ids) | ({"lcm-pretraining"} if folder == "diagrams" else set()))
         with (ROOT/"index.csv").open(encoding="utf-8") as f:
             table = list(csv.DictReader(f))
         self.assertEqual([r["id"] for r in table], ids)
@@ -32,6 +33,9 @@ class TimeSeriesAtlas(unittest.TestCase):
             k = r["id"]
             card = (ROOT/r["article"]).read_text(encoding="utf-8")
             for key in ("reference", "code_or_project"):
+                if key == "code_or_project" and not r[key]:
+                    self.assertIn("未", r["code_type"])
+                    continue
                 self.assertTrue(r[key].startswith("https://"))
                 self.assertIn(r[key], card)
             self.assertNotEqual(r["reference"], r["code_or_project"])
@@ -41,6 +45,85 @@ class TimeSeriesAtlas(unittest.TestCase):
                 other = (ROOT.parent/f"multimodal/models/{k}.md").read_text(encoding="utf-8")
                 self.assertIn(f"../../timeseries/models/{k}.md", other)
                 self.assertIn(f"../../multimodal/models/{k}.md", card)
+
+    def test_chen_topic(self):
+        refs = json.loads((ROOT/"sources.json").read_text(encoding="utf-8"))
+        cases = {r["id"]: r for r in demo.cases()}
+        selected = {k for k, r in refs.items() if "author" in r}
+        self.assertEqual(len(selected), 13)
+        self.assertEqual([k for k in selected if cases[k]["group"] == "eeg"], ["lcm"])
+        self.assertTrue(all(cases[k]["group"] == "eegwork" for k in selected-{"lcm"}))
+        topic = (ROOT/"eeg.md").read_text(encoding="utf-8")
+        for k in selected:
+            self.assertIn(f"](models/{k}.md)", topic)
+            article = (ROOT/f"models/{k}.md").read_text(encoding="utf-8")
+            self.assertIn(refs[k]["author"], article)
+            self.assertIn("](../eeg.md)", article)
+        self.assertIn("重作版", refs["lcm"]["role"])
+        self.assertIn("第三作者", refs["eegtextcn"]["author"])
+        self.assertEqual({k for k in selected if not refs[k]["code"]},
+                         {"spdeeg", "eegtextcn", "frontal", "ctgrn"})
+
+    def test_lcm_public_implementation_record(self):
+        from timeseries import lcm_check
+        report = json.loads((ROOT/"lcm_run.json").read_text(encoding="utf-8"))
+        manifest = json.loads((ROOT/"lcm_sources.json").read_text(encoding="utf-8"))
+        self.assertIn(lcm_check.REVISION, report["source"])
+        self.assertEqual(lcm_check.REVISION, manifest["commit"])
+        self.assertEqual(len(manifest["sources"]), 9)
+        self.assertTrue(report["synthetic"] and not report["pretrained"])
+        self.assertEqual(report["tokens"], [1, 22*16, 512])
+        self.assertAlmostEqual(report["loss"], report["alignment"]+report["masked_mse"], places=5)
+        probe = demo.lcm()
+        self.assertEqual(probe["masked"], report["masked"])
+        self.assertEqual(probe["visible"], report["visible"])
+        self.assertEqual(probe["signal"], probe["remapped"])
+        self.assertNotEqual(probe["signal"], probe["wrong_order"])
+        chart = ET.parse(ROOT/"diagrams/lcm-pretraining.svg").getroot()
+        content = " ".join(t.text for t in chart.findall("{*}text"))
+        for key in ("264 masked", "352 tokens", "353 × 512", "10 pre-norm blocks"):
+            self.assertIn(key, content)
+
+    def test_representations(self):
+        self.assertGreater(demo.spdeeg()["waveform_l2"], 0)
+        self.assertAlmostEqual(demo.spdeeg()["max_row_l2"], 0)
+        self.assertEqual(demo.museeeg(), dict(same_gram=True, correct_pairs=0, n=4))
+        self.assertEqual(demo.qmcl()["scale_1"]["top_index"], demo.qmcl()["scale_20"]["top_index"])
+        self.assertGreater(demo.necomimi()["category_hits"], demo.necomimi()["exact_hits"])
+        self.assertTrue(all(abs(q) <= 1 for qs in demo.qeegnet().values() for q in qs))
+        self.assertNotEqual(demo.qeegnet()["independent"], demo.qeegnet()["ring"])
+        self.assertNotEqual(demo.ctgrn()["affine"], demo.ctgrn()["grn"])
+        self.assertEqual(demo.ctgrn()["identity"], [[3, 0], [4, 1]])
+        self.assertEqual(demo.grn([[0, 0]], [2, 3], [0, 0]), [[0, 0]])
+
+    def test_eeg_script(self):
+        video = VIDEO.parent/"EEG-LCM-zh-TW.mp4"
+        script = (video.parent/"eeg.md").read_text(encoding="utf-8")
+        caps = video.with_suffix(".srt").read_text(encoding="utf-8").strip().split("\n\n")
+        self.assertEqual(len(caps), 20)
+        last = 0
+        for i, block in enumerate(caps):
+            no, span, sentence = block.splitlines()
+            self.assertEqual(int(no), i+1)
+            start, end = [sum(int(v)*scale for v, scale in zip(re.split("[:,]", t),
+                          (3600000, 60000, 1000, 1))) for t in span.split(" --> ")]
+            self.assertTrue(last <= start < end <= 95000)
+            self.assertEqual(start//19000, i//4)
+            self.assertIn(sentence, script)
+            last = end
+        if shutil.which("ffprobe"):
+            meta = json.loads(subprocess.check_output(
+                ["ffprobe", "-v", "error", "-show_chapters", "-show_streams", "-of", "json", str(video)]))
+            self.assertEqual([float(c["start_time"]) for c in meta["chapters"]], [0, 19, 38, 57, 76])
+            for chapter in meta["chapters"]:
+                self.assertIn(chapter["tags"]["title"], script)
+            streams = {s["codec_type"]: s for s in meta["streams"]}
+            self.assertEqual(streams["audio"]["codec_name"], "aac")
+            self.assertAlmostEqual(float(streams["audio"]["duration"]), 95, delta=.05)
+            v = streams["video"]
+            self.assertEqual((v["codec_name"], v["width"], v["height"], int(v["nb_frames"])),
+                             ("h264", 1920, 1080, 2280))
+
 
     def test_generated(self):
         build.build(check=True)

@@ -1,6 +1,6 @@
 # NeuroLM　·　同一時間的多個腦波詞元
 
-[← EEG 腦波與跨感測器學習](../README.md#eeg)　·　[綜述與證據](../review.md)　·　[上一篇](cbramod.md)　·　[下一篇](brainomni.md)　·　[多模態角度](../../multimodal/models/neurolm.md)
+[← EEG 腦波與跨感測器學習](../README.md#eeg)　·　[綜述與證據](../review.md)　·　[上一篇](cbramod.md)　·　[下一篇](lcm.md)　·　[多模態角度](../../multimodal/models/neurolm.md)
 
 **TS 32　/　2024**　·　[影片筆記 01:16](../video/README.md)　·　[下載 SVG](../diagrams/neurolm.svg)
 

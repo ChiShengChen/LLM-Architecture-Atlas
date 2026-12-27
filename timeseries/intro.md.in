@@ -10,6 +10,12 @@
 
 影片使用 AI 合成台灣華語旁白。01:16 看 EEG 通道換序，01:35 看 ECG 峰距與波形，01:54 看受試者切分。部分合成字音較弱，可對照畫面字幕。
 
+## EEG 研究專題　·　Chi-Sheng Chen
+
+**[從 LCM 到 SPD Token Transformer 的 13 篇作品](eeg.md)**　·　[雙分支架構圖](diagrams/lcm-pretraining.svg)　·　[1 分 35 秒華語動畫](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/timeseries/video/EEG-LCM-zh-TW.mp4)　·　[字幕與逐字稿](video/eeg.md)
+
+用 [LCMv1 公開重作版](models/lcm.md) 追蹤四秒腦波如何產生 352 個詞元，再用 [SPD Token Transformer](models/spdeeg.md) 檢查打亂時間後仍然不變的共變異數。另收錄 [QEEGNet](models/qeegnet.md)、[Mind’s Eye](models/museeeg.md)、[NECOMIMI](models/necomimi.md) 與 [CTNet + GRN](models/ctgrn.md) 等公開工作。
+
 ## 從哪一篇讀起
 
 | 你手上的資料 | 第一篇 | 接著看 | 實驗重點 |
@@ -27,6 +33,8 @@
 ```bash
 python timeseries/demo.py --list
 python timeseries/demo.py chronos3
+python timeseries/demo.py lcm
+python timeseries/demo.py spdeeg
 python timeseries/demo.py brainomni2
 python timeseries/demo.py heartlang
 python timeseries/demo.py all
@@ -35,17 +43,17 @@ python timeseries/build.py --check
 python -m unittest discover -s tests -p 'test_timeseries.py'
 ```
 
-每篇收錄一個獨立 Python 函式、輸出範例和一個提議的後續實驗。[56 個範例輸出](synthetic.jsonl) 只驗證機制、形狀或反例。[四組對照數據](controls.json) 來自合成資料。若要跑預訓練模型，請從各篇開頭進入作者庫，依該版本的權重條款、通道順序及預處理說明執行。
+每篇收錄一個獨立 Python 函式、輸出範例和一個提議的後續實驗。[69 個範例輸出](synthetic.jsonl) 只驗證機制、形狀或反例。[四組對照數據](controls.json) 來自合成資料。[LCMv1 上游測試](lcm_run.json) 另外執行作者的 PyTorch 程式，使用隨機初始化。若要跑預訓練模型，請從各篇開頭查閱作者提供的資源，依該版本的權重條款、通道順序及預處理說明執行。
 
 ## 收錄與判讀
 
-截至 2026-12-27，共 56 篇。通用時間序列 27 篇、EEG 12 篇、ECG 12 篇、光學脈波與跨訊號等 5 篇。收錄單位是有獨立設計問題的版本或方法。部分方法也在多模態分冊出現，這裡聚焦時間與感測器。兩冊篇數不宜相加當作獨立底座數量。
+截至 2026-12-27，共 69 篇。通用時間序列 27 篇、EEG 主表 13 篇、EEG 延伸 12 篇、ECG 12 篇、光學脈波與跨訊號等 5 篇。作者專題中的 LCM 已計入主表。收錄單位是有獨立設計問題的版本或方法。部分方法也在多模態分冊出現，這裡聚焦時間與感測器。兩冊篇數不宜相加當作獨立底座數量。
 
-- 優先收錄跨任務或跨資料集遷移的預訓練模型，以及有明確介面的通用預測器。另列 TS2Vec、PatchTST、BENDR、CLOCS 等前導工作與 ECG-NAT 等專項對照。年份採本篇所討論的公開版本或發表年，部分預印本另有更早版本。
-- 圖從下往上讀。左側按輸入、表示、主幹、訓練目標或讀出、用途整理，訓練用的教師或損失不一定在推論時執行。右側是機制簡圖與合成波形。圖中的格數、路由數、波幅與顏色只供說明。各版明確規格以原始來源為準。
+- 優先收錄跨任務或跨資料集遷移的預訓練模型，以及有明確介面的通用預測器。作者專題也收錄專項、應用與方法對照，不計作額外基礎模型。另列 TS2Vec、PatchTST、BENDR、CLOCS 等前導工作與 ECG-NAT 等專項對照。年份採本篇所討論的公開版本或發表年，部分預印本另有更早版本。
+- 圖從下往上讀。一般圖的左側按輸入、表示、主幹、訓練目標或讀出、用途整理，訓練用的教師或損失不一定在推論時執行。右側是機制簡圖與合成波形。圖中的格數、路由數、波幅與顏色只供說明。各版明確規格以原始來源為準。
 - 優先連到原始論文和原作者實作。僅有模型卡、專案頁或使用範例時，按實際資源標示。例如 BrainOmni2 的連結目前只查到專案頁，MIND-EEG 與 TimeH2O 連到模型卡和用法。下載條件依各來源而異。
 - 同一研究可同時屬於多個領域，表格採主要比較問題分組。這是選讀綜述，沒有用不同資料切分下的成績排總榜。生理訊號示例只用於方法研究。
 
 ## 篇目
 
-[表示與切段](#features)　·　[單序列與機率預測](#forecast)　·　[多變量與條件預測](#multi)　·　[腦波](#eeg)　·　[心電](#ecg)　·　[跨訊號與睡眠](#bio)
+[表示與切段](#features)　·　[單序列與機率預測](#forecast)　·　[多變量與條件預測](#multi)　·　[腦波](#eeg)　·　[EEG 延伸](#eegwork)　·　[心電](#ecg)　·　[跨訊號與睡眠](#bio)

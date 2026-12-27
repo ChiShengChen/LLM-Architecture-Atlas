@@ -10,6 +10,12 @@
 
 影片使用 AI 合成台灣華語旁白。01:16 看 EEG 通道換序，01:35 看 ECG 峰距與波形，01:54 看受試者切分。部分合成字音較弱，可對照畫面字幕。
 
+## EEG 研究專題　·　Chi-Sheng Chen
+
+**[從 LCM 到 SPD Token Transformer 的 13 篇作品](eeg.md)**　·　[雙分支架構圖](diagrams/lcm-pretraining.svg)　·　[1 分 35 秒華語動畫](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/timeseries/video/EEG-LCM-zh-TW.mp4)　·　[字幕與逐字稿](video/eeg.md)
+
+用 [LCMv1 公開重作版](models/lcm.md) 追蹤四秒腦波如何產生 352 個詞元，再用 [SPD Token Transformer](models/spdeeg.md) 檢查打亂時間後仍然不變的共變異數。另收錄 [QEEGNet](models/qeegnet.md)、[Mind’s Eye](models/museeeg.md)、[NECOMIMI](models/necomimi.md) 與 [CTNet + GRN](models/ctgrn.md) 等公開工作。
+
 ## 從哪一篇讀起
 
 | 你手上的資料 | 第一篇 | 接著看 | 實驗重點 |
@@ -27,6 +33,8 @@
 ```bash
 python timeseries/demo.py --list
 python timeseries/demo.py chronos3
+python timeseries/demo.py lcm
+python timeseries/demo.py spdeeg
 python timeseries/demo.py brainomni2
 python timeseries/demo.py heartlang
 python timeseries/demo.py all
@@ -35,20 +43,20 @@ python timeseries/build.py --check
 python -m unittest discover -s tests -p 'test_timeseries.py'
 ```
 
-每篇收錄一個獨立 Python 函式、輸出範例和一個提議的後續實驗。[56 個範例輸出](synthetic.jsonl) 只驗證機制、形狀或反例。[四組對照數據](controls.json) 來自合成資料。若要跑預訓練模型，請從各篇開頭進入作者庫，依該版本的權重條款、通道順序及預處理說明執行。
+每篇收錄一個獨立 Python 函式、輸出範例和一個提議的後續實驗。[69 個範例輸出](synthetic.jsonl) 只驗證機制、形狀或反例。[四組對照數據](controls.json) 來自合成資料。[LCMv1 上游測試](lcm_run.json) 另外執行作者的 PyTorch 程式，使用隨機初始化。若要跑預訓練模型，請從各篇開頭查閱作者提供的資源，依該版本的權重條款、通道順序及預處理說明執行。
 
 ## 收錄與判讀
 
-截至 2026-12-27，共 56 篇。通用時間序列 27 篇、EEG 12 篇、ECG 12 篇、光學脈波與跨訊號等 5 篇。收錄單位是有獨立設計問題的版本或方法。部分方法也在多模態分冊出現，這裡聚焦時間與感測器。兩冊篇數不宜相加當作獨立底座數量。
+截至 2026-12-27，共 69 篇。通用時間序列 27 篇、EEG 主表 13 篇、EEG 延伸 12 篇、ECG 12 篇、光學脈波與跨訊號等 5 篇。作者專題中的 LCM 已計入主表。收錄單位是有獨立設計問題的版本或方法。部分方法也在多模態分冊出現，這裡聚焦時間與感測器。兩冊篇數不宜相加當作獨立底座數量。
 
-- 優先收錄跨任務或跨資料集遷移的預訓練模型，以及有明確介面的通用預測器。另列 TS2Vec、PatchTST、BENDR、CLOCS 等前導工作與 ECG-NAT 等專項對照。年份採本篇所討論的公開版本或發表年，部分預印本另有更早版本。
-- 圖從下往上讀。左側按輸入、表示、主幹、訓練目標或讀出、用途整理，訓練用的教師或損失不一定在推論時執行。右側是機制簡圖與合成波形。圖中的格數、路由數、波幅與顏色只供說明。各版明確規格以原始來源為準。
+- 優先收錄跨任務或跨資料集遷移的預訓練模型，以及有明確介面的通用預測器。作者專題也收錄專項、應用與方法對照，不計作額外基礎模型。另列 TS2Vec、PatchTST、BENDR、CLOCS 等前導工作與 ECG-NAT 等專項對照。年份採本篇所討論的公開版本或發表年，部分預印本另有更早版本。
+- 圖從下往上讀。一般圖的左側按輸入、表示、主幹、訓練目標或讀出、用途整理，訓練用的教師或損失不一定在推論時執行。右側是機制簡圖與合成波形。圖中的格數、路由數、波幅與顏色只供說明。各版明確規格以原始來源為準。
 - 優先連到原始論文和原作者實作。僅有模型卡、專案頁或使用範例時，按實際資源標示。例如 BrainOmni2 的連結目前只查到專案頁，MIND-EEG 與 TimeH2O 連到模型卡和用法。下載條件依各來源而異。
 - 同一研究可同時屬於多個領域，表格採主要比較問題分組。這是選讀綜述，沒有用不同資料切分下的成績排總榜。生理訊號示例只用於方法研究。
 
 ## 篇目
 
-[表示與切段](#features)　·　[單序列與機率預測](#forecast)　·　[多變量與條件預測](#multi)　·　[腦波](#eeg)　·　[心電](#ecg)　·　[跨訊號與睡眠](#bio)
+[表示與切段](#features)　·　[單序列與機率預測](#forecast)　·　[多變量與條件預測](#multi)　·　[腦波](#eeg)　·　[EEG 延伸](#eegwork)　·　[心電](#ecg)　·　[跨訊號與睡眠](#bio)
 
 <a id="features"></a>
 
@@ -100,7 +108,9 @@ python -m unittest discover -s tests -p 'test_timeseries.py'
 
 <a id="eeg"></a>
 
-### EEG 腦波與跨感測器學習　·　12 篇
+### EEG 腦波與跨感測器學習　·　13 篇
+
+[LCM 雙分支細圖](diagrams/lcm-pretraining.svg)　·　[作者研究專題](eeg.md)　·　[12 篇 EEG 延伸研究](#eegwork)
 
 | 年 | 模型與圖解 | 研究問題 | 原始資料 | Python ID |
 |---|---|---|---|---|
@@ -109,6 +119,7 @@ python -m unittest discover -s tests -p 'test_timeseries.py'
 | 2024 | [EEGPT](models/eegpt.md) | 重建原始波形還是預測表示 | [原始論文](https://proceedings.neurips.cc/paper_files/paper/2024/hash/4540d267eeec4e5dbd9dae9448f0b739-Abstract-Conference.html) · [作者程式](https://github.com/BINE022/EEGPT) | `eegpt` |
 | 2024 | [CBraMod](models/cbramod.md) | 為什麼拆開時間和空間 | [原始論文](https://arxiv.org/abs/2412.07236) · [作者程式](https://github.com/wjq-learning/CBraMod) | `cbramod` |
 | 2024 | [NeuroLM](models/neurolm.md) | 同一時間的多個腦波詞元 | [原始論文](https://arxiv.org/abs/2409.00101) · [作者程式](https://github.com/935963004/NeuroLM) | `neurolm` |
+| 2025 | [LCM](models/lcm.md) | 不同電極配置怎麼共用編碼器 | [預印本](https://arxiv.org/abs/2502.17464v1) · [作者重作版，尚未重現原始成績](https://github.com/ChiShengChen/LCMv1) | `lcm` |
 | 2025 | [BrainOmni](models/brainomni.md) | 電極和磁感測器有何不同 | [原始論文](https://arxiv.org/abs/2505.18185) · [作者程式](https://github.com/OpenTSLab/BrainOmni) | `brainomni` |
 | 2025 | [REVE](models/reve.md) | 三個位置座標加一個時間座標 | [原始論文](https://arxiv.org/abs/2510.21585) · [作者程式](https://github.com/elouayas/reve_eeg) | `reve` |
 | 2025 | [LUNA](models/luna.md) | 先把可變導程讀成固定寬度 | [原始論文](https://arxiv.org/abs/2510.22257) · [作者共用專案](https://github.com/pulp-bio/BioFoundation) | `luna` |
@@ -147,6 +158,27 @@ python -m unittest discover -s tests -p 'test_timeseries.py'
 | 2024 | [SleepFM · ICML](models/sleepfm.md) | 同時記錄怎麼當作監督 | [原始論文](https://arxiv.org/abs/2405.17766) · [作者程式](https://github.com/rthapa84/sleepfm-codebase) | `sleepfm` |
 | 2026 | [SleepFM · Clinical](models/clinical.md) | 從五秒訊號走到整夜表示 | [原始論文](https://www.nature.com/articles/s41591-025-04133-4) · [臨床版程式](https://github.com/zou-group/sleepfm-clinical) | `clinical` |
 | 2026 | [PanLUNA](models/panluna.md) | 跨感測器時，同名通道夠嗎 | [原始論文](https://arxiv.org/abs/2604.04297) · [作者共用專案](https://github.com/pulp-bio/BioFoundation) | `panluna` |
+
+<a id="eegwork"></a>
+
+### EEG 專題延伸研究與系統　·　12 篇
+
+以下選自 Chi-Sheng Chen 的公開研究，涵蓋專項解碼、量子電路、生成與跨場次評估。基礎模型 LCM 已在 [EEG 主表](#eeg) 收錄。
+
+| 年 | 模型與圖解 | 研究問題 | 原始資料 | Python ID |
+|---|---|---|---|---|
+| 2021 | [ACTSNet](models/actsnet.md) | 類別中心可以看哪些人 | [臺大碩士論文](https://tdr.lib.ntu.edu.tw/handle/123456789/82206) · [作者架構重作版](https://github.com/ChiShengChen/ACTSNetv1) | `actsnet` |
+| 2023 | [Frontal EEG transfer](models/frontal.md) | 換一個收案來源，模型還準嗎 | [Journal of Affective Disorders](https://doi.org/10.1016/j.jad.2023.08.059) · 未查到該篇公開程式 | `frontal` |
+| 2024 | [QEEGNet](models/qeegnet.md) | 如何讀出量子層的特徵 | [IEEE SiPS](https://doi.org/10.1109/SiPS62058.2024.00035) · [作者程式](https://github.com/ChiShengChen/QuantumEEGNet) | `qeegnet` |
+| 2024 | [Mind’s Eye · MUSE](models/museeeg.md) | 配對之外，樣本之間也要相似嗎 | [預印本](https://arxiv.org/abs/2406.16910) · [作者程式](https://github.com/ChiShengChen/MUSE_EEG) | `museeeg` |
+| 2024 | [Psycho Gundam](models/psychogundam.md) | 離線分類離連續控制有多遠 | [預印本](https://arxiv.org/abs/2411.06414) · [作者專案](https://github.com/ChiShengChen/PSYCHO_GUNDAM) | `psychogundam` |
+| 2025 | [QEEGNet · transfer](models/qeegcross.md) | 換任務後還有一致的增益嗎 | [Journal of Signal Processing Systems](https://doi.org/10.1007/s11265-025-01979-2) · [原版架構庫，未確認包含四套評估](https://github.com/ChiShengChen/QuantumEEGNet) | `qeegcross` |
+| 2025 | [QMCL](models/qmcl.md) | 量子特徵放在哪條分支 | [IEEE ICASSP](https://doi.org/10.1109/ICASSP49660.2025.10889504) · [作者程式](https://github.com/ChiShengChen/QCL) | `qmcl` |
+| 2025 | [NECOMIMI](models/necomimi.md) | 為什麼生成前先預測影像表示 | [JMIR Medical Informatics](https://medinform.jmir.org/2025/1/e72027/) · [作者程式](https://github.com/ChiShengChen/EEG_gen_img_NECOMIMI) | `necomimi` |
+| 2025 | [EEG2TEXT-CN](models/eegtextcn.md) | 讀中文時，模型靠腦波還是前文 | [預印本 v3](https://arxiv.org/abs/2506.00854v3) · 未查到該篇公開程式 | `eegtextcn` |
+| 2026 | [SPD Token Transformer](models/spdeeg.md) | 一個共變異數詞元留下什麼 | [預印本](https://arxiv.org/abs/2601.21521v1) · 未查到該篇公開程式 | `spdeeg` |
+| 2026 | [ACTSNet v2](models/actsnet2.md) | 頻帶融合與分類幾何怎麼分開看 | [專案技術文件](https://github.com/ChiShengChen/ACTSNetv2/blob/0f469249aef6877583823954a32420858642945e/README.md) · [作者專案，未確認獨立 v2 論文](https://github.com/ChiShengChen/ACTSNetv2) | `actsnet2` |
+| 2026 | [CTNet + GRN](models/ctgrn.md) | 動態增益真的有幫助嗎 | [預印本](https://arxiv.org/abs/2611.39636) · 未確認論文所列封存碼的公開網址 | `ctgrn` |
 
 ## 更新方式
 

@@ -1,0 +1,14 @@
+{
+  "commit": "ed9f15b952ebb9b6812db4c0a508387488a760c3",
+  "sources": {
+    "lcm/__init__.py": "26a119c2de4e1065568f9f7c42b2efd0ea3af9de985a506ee61562b65bc70102",
+    "lcm/config.py": "977ef29b5e401d446876f9da6c52fc3f6ef7a09036dad4f331cd3b4576745c76",
+    "lcm/model/__init__.py": "e22f81dc9da8380716b80e580ed4a1a72ac980637b35784e289281506a30543a",
+    "lcm/model/channel_mapping.py": "6e960521764de1701cebcd8016c2b1f79ee6cced2967bb1d1143bbf865fd14a3",
+    "lcm/model/classifier.py": "3355650cca2874c5c3e9bcfef0ab382b18fa3d454793fe850cfcd91f720e95dc",
+    "lcm/model/encoder.py": "8e1056f5e23cc1b9562dbd595a2fd9cd90426811204aee07220b269df2e1ae5a",
+    "lcm/model/lcm.py": "a1c369c0a18f5965812efac177389fa5d807ff01370c5865567cd4a30536a0f6",
+    "lcm/model/patch_embed.py": "b56705f7edfc44af7e01dd7ed67ba2d71da2b0e006ac16506b13c297692d1b1d",
+    "lcm/model/reconstructor.py": "43e178766387465df1529d16db53872b2862a55580675859704086961cc7140e"
+  }
+}

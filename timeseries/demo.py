@@ -415,13 +415,156 @@ def panluna():
                 zero_filled=readout([0, 1, 2], [1, 2, 0]))
 
 
+def lcm():
+    """依 LCMv1 預設值切段。用單列映射檢查換序時，輸入欄位與權重需一起換。"""
+    n = 22*(4*256//64)
+    weights, sample = (1, -1, .5), (3, 1, 4)
+    def mix(w, x):
+        return sum(a*b for a, b in zip(w, x))
+    return dict(tokens=n, masked=int(n*.75), visible=n-int(n*.75),
+                signal=mix(weights, sample), wrong_order=mix(weights, sample[::-1]),
+                remapped=mix(weights[::-1], sample[::-1]))
+
+
+def actsnet():
+    """一維等權類別原型。固定訓練支援集，對照把測試答案錯誤納入原型的影響。"""
+    train = [[-1, 1], [2, 4]]
+    query = 1.6
+    def d2(groups):
+        return [(query-mean(g))**2 for g in groups]
+    return dict(train_only=d2(train), leaked_if_label_0=d2([train[0]+[query], train[1]]),
+                leaked_if_label_1=d2([train[0], train[1]+[query]]))
+
+
+def frontal():
+    """兩群的類別間距相同。將第二群特徵整體加二，觀察來源閾值在目標群的表現。"""
+    def accuracy(shift):
+        return mean((x+shift > 0) == label for x, label in [(-2, 0), (-1, 0), (1, 1), (2, 1)])
+    return dict(source=accuracy(0), shifted=accuracy(2))
+
+
+def qeegnet():
+    """用四維實振幅模擬兩量子位元。比較加入環形 CNOT 前後的 Z 期望值。"""
+    def simulate(entangle):
+        v = [1., 0., 0., 0.]
+        def ry(bit, a):
+            c, s = cos(a/2), sin(a/2)
+            for i in range(4):
+                if i & bit:
+                    continue
+                u, w = v[i], v[i | bit]
+                v[i], v[i | bit] = c*u-s*w, s*u+c*w
+        ry(2, pi/3)
+        ry(1, pi/4)
+        if entangle:
+            v[2], v[3] = v[3], v[2]
+            v[1], v[3] = v[3], v[1]
+        ry(2, .4)
+        ry(1, -.3)
+        assert abs(sum(a*a for a in v)-1) < 1e-12
+        return [sum((-1 if i & bit else 1)*a*a for i, a in enumerate(v)) for bit in (2, 1)]
+    return dict(independent=simulate(False), ring=simulate(True))
+
+
+def museeeg():
+    """將整組向量旋轉 90 度。內部兩兩相似度相同，跨模態逐筆配對會怎樣？"""
+    stim = [(1, 0), (0, 1), (-1, 0), (0, -1)]
+    eeg = [(-y, x) for x, y in stim]
+    def gram(vectors):
+        return [[cosine(a, b) for b in vectors] for a in vectors]
+    hits = sum(max(stim, key=lambda y: cosine(x, y)) == match for x, match in zip(eeg, stim))
+    return dict(same_gram=gram(eeg) == gram(stim), correct_pairs=hits, n=len(stim))
+
+
+def psychogundam():
+    """只處理離線標籤。連續三窗一致才接受，計算拒絕短暫雜訊所增加的延遲。"""
+    outputs = ["A", "B", "A", "B", "B", "B", "C"]
+    accepted = [(i, label) for i, label in enumerate(outputs)
+                if i >= 2 and len(set(outputs[i-2:i+1])) == 1]
+    return dict(outputs=outputs, accepted_at_zero_based_index=accepted, extra_windows=2)
+
+
+def qeegcross():
+    """合成三任務的兩模型準確率。平均提升是否代表每個任務都進步？"""
+    base = [.6, .7, .8]
+    new = [.68, .66, .81]
+    diff = [(b-a)*100 for a, b in zip(base, new)]
+    return dict(delta_pp=diff, average_pp=mean(diff), all_improved=min(diff) > 0)
+
+
+def qmcl():
+    """比較溫度縮放對檢索第一名和正確目標機率的影響，正確的是第二項。"""
+    scores = [.80, .77, .15]
+    def probe(scale):
+        p = softmax([s*scale for s in scores])
+        return dict(top_index=p.index(max(p)), target_probability=p[1])
+    return dict(scale_1=probe(1), scale_20=probe(20))
+
+
+def necomimi():
+    """將兩張同類刺激投影至同一個類別中心。比較粗分類和同類內檢索。"""
+    stim = [[1, .4], [1, -.4], [-1, .4], [-1, -.4]]
+    prior = [[x, 0] for x, _ in stim]
+    pred = [max(stim, key=lambda v: cosine(p, v)) for p in prior]
+    return dict(category_hits=sum(a[0] == b[0] for a, b in zip(pred, stim)),
+                exact_hits=sum(a == b for a, b in zip(pred, stim)), n=len(stim))
+
+
+def eegtextcn():
+    """讓前文強烈偏向同一個候選字。換掉訊號後，答案和正解機率是否同時改變？"""
+    def decode(signal):
+        p = softmax([3+signal, -signal])
+        return dict(top_index=p.index(max(p)), target_probability=p[0])
+    return dict(matched=decode(1), blank=decode(0), mismatched=decode(-1))
+
+
+def covariance(rows):
+    """Sample covariance, one row per channel, one column per timestamp."""
+    centered = [[x-mean(r) for x in r] for r in rows]
+    return [[sum(x*y for x, y in zip(a, b))/(len(a)-1) for b in centered] for a in centered]
+
+
+def spdeeg():
+    """在同一窗內同步打亂三個通道的時間點。量測波形距離和共變異數的變化。"""
+    x = [[1, 2, 1, 0, -1, -2, -1, 0], [2, 1, 0, -1, 0, 0, -2, 0], [0, 0, -1, 1, 0, 2, -1, 0]]
+    order = [2, 6, 0, 5, 7, 4, 1, 3]
+    y = [[r[i] for i in order] for r in x]
+    delta = max(dist(p, q) for p, q in zip(covariance(x), covariance(y)))
+    return dict(waveform_l2=dist(sum(x, []), sum(y, [])), max_row_l2=delta, cov=covariance(x))
+
+
+def actsnet2():
+    """在一維單位龐加萊球內，兩組同樣相距 0.05 的點，雙曲距離如何改變？"""
+    from math import atanh
+    def gap(a, b):
+        return 2*abs(atanh(a)-atanh(b))
+    return dict(near_center=gap(0, .05), near_boundary=gap(.9, .95))
+
+
+def grn(tokens, gamma, beta, adaptive=True):
+    """Test the GRN bridge before positional encoding. Array order is time by feature."""
+    norms = [sqrt(sum(v*v for v in col)) for col in zip(*tokens)]
+    relative = [v/(mean(norms)+1e-6) if adaptive else 1 for v in norms]
+    return [[x*(1+g*r)+b for x, g, r, b in zip(row, gamma, relative, beta)] for row in tokens]
+
+
+def ctgrn():
+    """固定兩個通道及增益，比較恆等初始化、逐試次正規化和等參數仿射層。"""
+    x = [[3, 0], [4, 1]]
+    return dict(identity=grn(x, [0, 0], [0, 0]), grn=grn(x, [.1, .1], [0, 0]),
+                affine=grn(x, [.1, .1], [0, 0], False))
+
+
+
 PROBES = {f.__name__: f for f in (
     ts2vec, patchtst, moment, mantis, lagllama, timesfm, chronos, timer, ttm, bolt, timemoe,
     timesfm25, sundial, tirex, timers1, moirai, moiraimoe, timerxl, tabpfn, moirai2, toto,
     chronos2, toto2, timesfm3, t0, chronos3, timeh2o, bendr, labram, eegpt, cbramod, neurolm,
-    brainomni, reve, luna, leaf, eegjepa, mindeeg, brainomni2, clocs, heartbeit, stmem, ecgfm,
+    lcm, brainomni, reve, luna, leaf, eegjepa, mindeeg, brainomni2, clocs, heartbeit, stmem, ecgfm,
     ecgfounder, ecgjepa, merl, heartlang, xecg, clef, hubertecg, ecgnat, biot, papagei,
-    sleepfm, clinical, panluna
+    sleepfm, clinical, panluna,
+    actsnet, frontal, qeegnet, museeeg, psychogundam, qeegcross, qmcl, necomimi, eegtextcn,
+    spdeeg, actsnet2, ctgrn,
 )}
 
 

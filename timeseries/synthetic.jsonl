@@ -30,6 +30,7 @@
 {"id": "eegpt", "synthetic": true, "probe": "以均值當簡化教師，對照表示對齊與逐點重建兩種誤差。", "result": {"alignment": 0, "reconstruction": 4}}
 {"id": "cbramod", "synthetic": true, "probe": "19 電極乘 30 個片段。逐軸各算一張注意力圖，對照一張完全展平的圖。", "result": {"full": 324900, "by_axis": 27930, "tokens": 570}}
 {"id": "neurolm", "synthetic": true, "probe": "三通道同一時刻相鄰排列。計算展平位置與實際時刻兩種距離。", "result": [{"indices": [0, 2], "order_gap": 2, "time_gap": 0}, {"indices": [2, 3], "order_gap": 1, "time_gap": 1}]}
+{"id": "lcm", "synthetic": true, "probe": "依 LCMv1 預設值切段。用單列映射檢查換序時，輸入欄位與權重需一起換。", "result": {"tokens": 352, "masked": 264, "visible": 88, "signal": 4.0, "wrong_order": 4.5, "remapped": 4.0}}
 {"id": "brainomni", "synthetic": true, "probe": "固定位置，將方向向量反轉。用點積顯示方向性讀數的符號差異。", "result": [1, -1]}
 {"id": "reve", "synthetic": true, "probe": "把三維位置與時間拼接後，若未處理單位，公尺改成公分會怎樣？", "result": {"meters": 0.509902, "cm": 10.012492}}
 {"id": "luna", "synthetic": true, "probe": "同一個查詢讀一條高分訊號。新加的低分通道會分走多少權重？", "result": {"2": 0.952574, "8": 0.741559, "64": 0.241745}}
@@ -54,3 +55,15 @@
 {"id": "sleepfm", "synthetic": true, "probe": "留出一種訊號，和其餘兩種的平均向量比對，再將其中一條換成其他時間。", "result": {"aligned": 1.0, "shifted": 0.0}}
 {"id": "clinical", "synthetic": true, "probe": "以 8 小時整夜、128 Hz 及無重疊的 5 秒切窗，估算單一通道的資料量。", "result": {"samples": 3686400, "samples_per_block": 640, "blocks": 5760, "embedding_width": 128}}
 {"id": "panluna", "synthetic": true, "probe": "用感測器類型決定注意力分數。比較去掉一種訊號與保留空白占位的差異。", "result": {"all_sensors": 2.57521, "removed": 1.731059, "zero_filled": 0.579488}}
+{"id": "actsnet", "synthetic": true, "probe": "一維等權類別原型。固定訓練支援集，對照把測試答案錯誤納入原型的影響。", "result": {"train_only": [2.56, 1.96], "leaked_if_label_0": [1.137778, 1.96], "leaked_if_label_1": [2.56, 0.871111]}}
+{"id": "frontal", "synthetic": true, "probe": "兩群的類別間距相同。將第二群特徵整體加二，觀察來源閾值在目標群的表現。", "result": {"source": 1, "shifted": 0.75}}
+{"id": "qeegnet", "synthetic": true, "probe": "用四維實振幅模擬兩量子位元。比較加入環形 CNOT 前後的 Z 期望值。", "result": {"independent": [0.123284, 0.884489], "ring": [0.412819, 0.59369]}}
+{"id": "museeeg", "synthetic": true, "probe": "將整組向量旋轉 90 度。內部兩兩相似度相同，跨模態逐筆配對會怎樣？", "result": {"same_gram": true, "correct_pairs": 0, "n": 4}}
+{"id": "psychogundam", "synthetic": true, "probe": "只處理離線標籤。連續三窗一致才接受，計算拒絕短暫雜訊所增加的延遲。", "result": {"outputs": ["A", "B", "A", "B", "B", "B", "C"], "accepted_at_zero_based_index": [[5, "B"]], "extra_windows": 2}}
+{"id": "qeegcross", "synthetic": true, "probe": "合成三任務的兩模型準確率。平均提升是否代表每個任務都進步？", "result": {"delta_pp": [8.0, -4.0, 1.0], "average_pp": 1.666667, "all_improved": false}}
+{"id": "qmcl", "synthetic": true, "probe": "比較溫度縮放對檢索第一名和正確目標機率的影響，正確的是第二項。", "result": {"scale_1": {"top_index": 0, "target_probability": 0.389348}, "scale_20": {"top_index": 0, "target_probability": 0.354343}}}
+{"id": "necomimi", "synthetic": true, "probe": "將兩張同類刺激投影至同一個類別中心。比較粗分類和同類內檢索。", "result": {"category_hits": 4, "exact_hits": 2, "n": 4}}
+{"id": "eegtextcn", "synthetic": true, "probe": "讓前文強烈偏向同一個候選字。換掉訊號後，答案和正解機率是否同時改變？", "result": {"matched": {"top_index": 0, "target_probability": 0.993307}, "blank": {"top_index": 0, "target_probability": 0.952574}, "mismatched": {"top_index": 0, "target_probability": 0.731059}}}
+{"id": "spdeeg", "synthetic": true, "probe": "在同一窗內同步打亂三個通道的時間點。量測波形距離和共變異數的變化。", "result": {"waveform_l2": 7.874008, "max_row_l2": 0.0, "cov": [[1.714286, 0.857143, -0.571429], [0.857143, 1.428571, 0.142857], [-0.571429, 0.142857, 0.982143]]}}
+{"id": "actsnet2", "synthetic": true, "probe": "在一維單位龐加萊球內，兩組同樣相距 0.05 的點，雙曲距離如何改變？", "result": {"near_center": 0.100083, "near_boundary": 0.719123}}
+{"id": "ctgrn", "synthetic": true, "probe": "固定兩個通道及增益，比較恆等初始化、逐試次正規化和等參數仿射層。", "result": {"identity": [[3.0, 0.0], [4.0, 1.0]], "grn": [[3.5, 0.0], [4.666666, 1.033333]], "affine": [[3.3, 0.0], [4.4, 1.1]]}}

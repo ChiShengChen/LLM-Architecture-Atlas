@@ -8,9 +8,11 @@
 
 ### 時間序列基礎模型｜遮住一段線，模型在學什麼？
 
-**[56 篇時間序列、EEG 與 ECG 圖鑑](timeseries/README.md)**　·　[比較綜述與論文數據](timeseries/review.md)　·　[2 分 32 秒華語動畫](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/timeseries/video/Time-Series-FM-zh-TW.mp4)　·　[逐字稿與字幕](timeseries/video/README.md)　·　[論文與程式表](timeseries/index.csv)
+**[69 篇時間序列、EEG 與 ECG 圖鑑](timeseries/README.md)**　·　[比較綜述與論文數據](timeseries/review.md)　·　[2 分 32 秒華語動畫](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/timeseries/video/Time-Series-FM-zh-TW.mp4)　·　[逐字稿與字幕](timeseries/video/README.md)　·　[論文與程式表](timeseries/index.csv)
 
 從 [Chronos-3](timeseries/models/chronos3.md) 的預測區間，看到 [BrainOmni2](timeseries/models/brainomni2.md) 如何處理電極位置，再用 [HeartLang](timeseries/models/heartlang.md) 比較心搏間隔與波形。執行 `python timeseries/experiments.py` 可以驗證四個合成反例，包括受試者重疊如何讓分數虛高。分冊另列前導方法和專項對照，和多模態分冊分開計數。
+
+**[EEG 研究專題　·　Chi-Sheng Chen 的 13 篇作品](timeseries/eeg.md)**　·　[LCM 預訓練架構圖](timeseries/diagrams/lcm-pretraining.svg)　·　[1 分 35 秒華語動畫](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/timeseries/video/EEG-LCM-zh-TW.mp4)　·　[字幕與逐字稿](timeseries/video/eeg.md)
 
 ### 多模態基礎模型｜鑰匙在哪個盒子裡？
 

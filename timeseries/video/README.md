@@ -4,6 +4,8 @@
 
 [![時間序列基礎模型，通用預測、EEG 與 ECG](cover.jpg)](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/timeseries/video/Time-Series-FM-zh-TW.mp4)
 
+[另看 EEG 專題短片與逐字稿](eeg.md)　·　[LCM 架構與實作](../models/lcm.md)
+
 全長 02:32，1920 × 1080，24 fps。八個章節各 19 秒。影片採用 AI 合成台灣華語旁白與原創配樂。這版旁白為合成初版，第二章部分音節與片尾「位置」的咬字較弱，可搭配畫面上的繁中字幕或以下逐字稿閱讀。
 
 片中波形、心搏、通道名稱與資料切分皆為教學示意。片中每 100 點切一段的數字供心算練習，各模型採用的片段長度請參考對應圖解。

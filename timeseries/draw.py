@@ -13,8 +13,16 @@ BG = "#f6f8f7"
 WHITE = "#ffffff"
 
 TRACK = dict(features="REPRESENTATION", forecast="FORECASTING", multi="MULTIVARIATE",
-             eeg="EEG", ecg="ECG", bio="BIOSIGNALS")
+             eeg="EEG", ecg="ECG", bio="BIOSIGNALS", eegwork="EEG STUDIES")
 NOTES = {
+    "proto": ("Prototype readout", "Compare a sample to class centers"),
+    "domain": ("Distribution shift", "Test a fixed rule on another cohort"),
+    "circuit": ("Quantum encoding", "Rotations and a controlled gate"),
+    "label5": ("Five command scores", "Read one decision per window"),
+    "prior": ("Two-stage synthesis", "Predict an image embedding first"),
+    "textcond": ("Sequence decoding", "Read the prefix and the EEG features"),
+    "cov": ("Spatial covariance", "Encode a symmetric matrix once"),
+    "gain": ("Trial-dependent gain", "Scale each feature across all tokens"),
     "ar": ("Block rollout", "Append a prediction and read again"),
     "patch": ("Time patches", "Map a local window to one token"),
     "mask": ("Hidden regions", "Visible neighbors inform a missing span"),
@@ -136,6 +144,57 @@ def diagram(r, number):
             box(849, 360+i*39, 386, 24, TINT, rx=5)
             box(849, 360+i*39, int(386*p), 24, GREEN if p > .5 else GOLD, rx=5)
             label(1282, 380+i*39, f"{p:.2f}", 20, INK, 700, "end")
+    elif route == "proto":
+        line([(853, 450), (1211, 376)], INK, 2, dashed=True)
+        for x, y, color in ((882, 438, GREEN), (1222, 378, RUST)):
+            for u, dy in ((-27, -12), (4, 26), (35, -8)):
+                dot(x+u, y+dy, color, 6)
+            dot(x, y, color, 13)
+        dot(1033, 411, NAVY, 10)
+    elif route == "domain":
+        for y, offset, col in [(376, 860, GREEN), (450, 998, RUST)]:
+            for j in range(9):
+                dot(offset+j*31, y+round(11*sin(j*2)), col, 8)
+        line([(1066, 351), (1066, 476)], INK, 3, dashed=True)
+    elif route == "circuit":
+        for y in (381, 449):
+            line([(826, y), (1288, y)], INK)
+            for x, label_text in ((862, "RY"), (1084, "RY"), (1200, "Z")):
+                box(x, y-22, 70, 44, MINT if x != 1200 else "#ffe2b5", rx=8)
+                label(x+35, y+9, label_text, 24, INK, 700, "middle")
+        line([(1003, 381), (1003, 449)], INK)
+        dot(1003, 381, INK, 8)
+        dot(1003, 449, INK, 17)
+        label(1003, 457, "+", 26, WHITE, 600, "middle")
+    elif route == "label5":
+        for j, h in enumerate([21, 40, 91, 33, 47]):
+            box(863+83*j, 461-h, 60, h, GREEN if j == 2 else GOLD, rx=5)
+    elif route == "prior":
+        for x, text in zip((839, 1010, 1184), ("EEG", "prior", "image")):
+            box(x, 381, 104, 62, MINT if x != 1010 else "#ffe2b5", rx=9)
+            label(x+52, 421, text, 23, INK, 700, "middle")
+            if x < 1184:
+                link(x+114, 411, x+161, 411)
+    elif route == "textcond":
+        for j, tag in enumerate(["t - 2", "t - 1", "t", "?"]):
+            x = 858+j*110
+            box(x, 403, 80, 49, GOLD if j == 3 else MINT, rx=9)
+            label(x+40, 436, tag, 22, INK, 700, "middle")
+        line([(883, 393), (883, 370), (1228, 370), (1228, 397)], GREEN, 3, True)
+    elif route == "cov":
+        for i in range(3):
+            for j in range(3):
+                color = ((GREEN, "#a9dcd3", "#ffe2b5"), ("#a9dcd3", GREEN, TINT),
+                         ("#ffe2b5", TINT, GREEN))[i][j]
+                box(875+42*j, 355+40*i, 36, 34, color, rx=5)
+                if j >= i:
+                    box(1124+42*j, 355+40*i, 36, 34, color, rx=5)
+        link(1015, 413, 1101, 413)
+    elif route == "gain":
+        for j, h in enumerate((62, 81, 27, 54, 48, 36)):
+            x = 842+74*j
+            box(x, 469-h, 24, h, GREEN, rx=4)
+            box(x+28, 469-int(h*(.65+h/100)), 24, int(h*(.65+h/100)), GOLD, rx=4)
     elif route == "flow":
         for i in range(4):
             line([(840, 367+i*31), (960, 395+i*13), (1110, 421-i*11), (1260, 459-i*30)],
@@ -159,13 +218,13 @@ def diagram(r, number):
         if group == "ecg":
             t = i % 63 - 26
             return 43*exp(-(t/1.9)**2)-16*exp(-((t-3)/2)**2)+10*exp(-((t-15)/5)**2)
-        if group == "eeg":
+        if group in ("eeg", "eegwork"):
             return 7*sin(.39*i+j)+4*sin(1.3*i+2*j)+6*sin(.08*i+j)*cosine_phase(i, j)
         return 20*sin(i*.088)+7*sin(.35*i)+13*sin(.03*i+1)+.05*(i-85)
     def cosine_phase(i, j):
         return sin(i*.42+j*1.82)
-    for j in range(3 if group == "eeg" else 1):
-        base = (769+j*42) if group == "eeg" else 812
+    for j in range(3 if group in ("eeg", "eegwork") else 1):
+        base = (769+j*42) if group in ("eeg", "eegwork") else 812
         line([(804+i*3, base-round(sample(i, j))) for i in range(170)], ["#76e3cc", GOLD, WHITE][j], 3)
     label(805, 901, "time", 20, WHITE)
     line([(862, 894), (1304, 894), (1294, 888)], WHITE, 2)

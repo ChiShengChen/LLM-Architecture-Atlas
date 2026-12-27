@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1450" viewBox="0 0 1480 1450" role="img">
+<title>Large Cognition Model · LCMv1 training and transfer</title>
+<desc>Bottom up. A shared channel map and patch embedding feed a masked student and a full teacher. All normalized representations are aligned, but only hidden patches contribute to reconstruction.</desc>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="14" refX="11" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12Z" fill="#006e60"/></marker></defs>
+<defs><marker id="o" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="14" refX="11" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12Z" fill="#a94818"/></marker></defs>
+<defs><marker id="b" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="14" refX="11" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12Z" fill="#112742"/></marker></defs>
+<rect x="0" y="0" width="1480" height="1450" rx="0" fill="#f6f8f7" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1480" height="157" rx="0" fill="#112742" stroke="none" stroke-width="2"/>
+<text x="56" y="50" text-anchor="start" font-size="23" font-weight="600" font-family="Arial, Liberation Sans, sans-serif" fill="#9ee9d8">EEG    /    ARCHITECTURE ATLAS     +     CHEN ET AL.</text>
+<text x="53" y="117" text-anchor="start" font-size="60" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#ffffff">Large Cognition Model</text>
+<text x="1422" y="66" text-anchor="end" font-size="27" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#ffc078">LCMv1  /  REIMPLEMENTATION</text>
+<text x="1422" y="114" text-anchor="end" font-size="24" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#ffffff">Public code  ·  ed9f15b</text>
+<rect x="36" y="192" width="948" height="1168" rx="30" fill="#ffffff" stroke="#cbd8df" stroke-width="2"/>
+<rect x="1013" y="192" width="430" height="1168" rx="30" fill="#edf2f7" stroke="#cbd8df" stroke-width="2"/>
+<text x="75" y="248" text-anchor="start" font-size="25" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#006e60">01    /    SELF-SUPERVISED TRAINING</text>
+<text x="948" y="248" text-anchor="end" font-size="20" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#415d73">READ UP</text>
+<rect x="253" y="284" width="516" height="94" rx="19" fill="#ffedcf" stroke="#a94818" stroke-width="2"/>
+<text x="511" y="322" text-anchor="middle" font-size="28" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#a94818">Total loss    LA  +  λ LR</text>
+<text x="511" y="356" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#112742">λ = 1.0 by default</text>
+<rect x="79" y="442" width="404" height="94" rx="19" fill="#ffedcf" stroke="#a94818" stroke-width="2"/>
+<text x="281" y="480" text-anchor="middle" font-size="28" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#a94818">Reconstruct  ·  LR</text>
+<text x="281" y="514" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#112742">MSE on 264 masked patches</text>
+<rect x="543" y="442" width="404" height="94" rx="19" fill="#ffedcf" stroke="#a94818" stroke-width="2"/>
+<text x="745" y="480" text-anchor="middle" font-size="28" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#a94818">Align  ·  LA</text>
+<text x="745" y="514" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#112742">MSE after LN on all 352 tokens</text>
+<path d="M281 441 V381" fill="none" stroke="#a94818" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#o)"/>
+<path d="M745 441 V381" fill="none" stroke="#a94818" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#o)"/>
+<rect x="79" y="600" width="404" height="94" rx="19" fill="#daf3eb" stroke="#006e60" stroke-width="2"/>
+<text x="281" y="638" text-anchor="middle" font-size="28" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#006e60">Reconstruction head</text>
+<text x="281" y="672" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#112742">512 → 512 → 64   /   GELU</text>
+<path d="M281 599 V539" fill="none" stroke="#112742" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#b)"/>
+<text x="745" y="629" text-anchor="middle" font-size="24" font-weight="600" font-family="Arial, Liberation Sans, sans-serif" fill="#415d73">Stop gradient</text>
+<text x="745" y="666" text-anchor="middle" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#415d73">Target features</text>
+<rect x="79" y="762" width="404" height="94" rx="19" fill="#daf3eb" stroke="#006e60" stroke-width="2"/>
+<text x="281" y="800" text-anchor="middle" font-size="28" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#006e60">Student encoder</text>
+<text x="281" y="834" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#112742">Updated by gradient descent</text>
+<rect x="543" y="762" width="404" height="94" rx="19" fill="#e5edf8" stroke="#112742" stroke-width="2"/>
+<text x="745" y="800" text-anchor="middle" font-size="28" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#112742">Teacher encoder</text>
+<text x="745" y="834" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#112742">Updated by moving average</text>
+<path d="M281 761 V697" fill="none" stroke="#112742" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#b)"/>
+<path d="M387 760 V725 H512 V571 H615 V539" fill="none" stroke="#006e60" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M874 761 V539" fill="none" stroke="#112742" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#b)"/>
+<path d="M483 806 H540" fill="none" stroke="#a94818" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#o)" stroke-dasharray="9 7"/>
+<text x="512" y="884" text-anchor="middle" font-size="20" font-weight="600" font-family="Arial, Liberation Sans, sans-serif" fill="#a94818">EMA  ·  0.996 → 1.0</text>
+<rect x="79" y="919" width="404" height="94" rx="19" fill="#daf3eb" stroke="#006e60" stroke-width="2"/>
+<text x="281" y="957" text-anchor="middle" font-size="28" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#006e60">75% masked</text>
+<text x="281" y="991" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#112742">264 replaced   /   88 visible</text>
+<rect x="543" y="919" width="404" height="94" rx="19" fill="#e5edf8" stroke="#112742" stroke-width="2"/>
+<text x="745" y="957" text-anchor="middle" font-size="28" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#112742">Full input</text>
+<text x="745" y="991" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#112742">352 visible   /   same trial</text>
+<path d="M281 918 V859" fill="none" stroke="#112742" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#b)"/>
+<path d="M745 918 V859" fill="none" stroke="#112742" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#b)"/>
+<rect x="172" y="1075" width="678" height="94" rx="19" fill="#daf3eb" stroke="#006e60" stroke-width="2"/>
+<text x="511" y="1113" text-anchor="middle" font-size="28" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#006e60">22 channels × 16 patches = 352 tokens</text>
+<text x="511" y="1147" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#112742">64 samples → 512 features   +   channel and time embeddings</text>
+<path d="M281 1074 V1016" fill="none" stroke="#112742" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#b)"/>
+<path d="M745 1074 V1016" fill="none" stroke="#112742" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#b)"/>
+<rect x="172" y="1224" width="678" height="94" rx="19" fill="#e5edf8" stroke="#112742" stroke-width="2"/>
+<text x="511" y="1262" text-anchor="middle" font-size="28" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#112742">Linear map   ·   128 slots → 22 channels</text>
+<text x="511" y="1296" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#112742">4 s × 256 Hz = 1,024 samples per input channel</text>
+<path d="M511 1223 V1172" fill="none" stroke="#112742" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#b)"/>
+<path d="M171 1271 H58 V485 H77" fill="none" stroke="#a94818" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#o)" stroke-dasharray="9 7"/>
+<text x="111" y="1178" text-anchor="middle" font-size="19" font-weight="600" font-family="Arial, Liberation Sans, sans-serif" fill="#a94818">target</text>
+<text x="1228" y="248" text-anchor="middle" font-size="24" font-weight="600" font-family="Arial, Liberation Sans, sans-serif" fill="#006e60">02    /    EACH ENCODER</text>
+<rect x="1041" y="286" width="374" height="94" rx="19" fill="#e5edf8" stroke="#112742" stroke-width="2"/>
+<text x="1228" y="324" text-anchor="middle" font-size="28" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#112742">Final LayerNorm</text>
+<text x="1228" y="358" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#112742">352 × 512 during pretraining</text>
+<rect x="1041" y="435" width="374" height="94" rx="19" fill="#daf3eb" stroke="#006e60" stroke-width="2"/>
+<text x="1228" y="473" text-anchor="middle" font-size="28" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#006e60">10 pre-norm blocks</text>
+<text x="1228" y="507" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#112742">8 heads   /   FFN width 2,048</text>
+<path d="M1228 434 V383" fill="none" stroke="#112742" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#b)"/>
+<rect x="1041" y="585" width="374" height="94" rx="19" fill="#daf3eb" stroke="#006e60" stroke-width="2"/>
+<text x="1228" y="623" text-anchor="middle" font-size="28" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#006e60">Residual Conv1d</text>
+<text x="1228" y="657" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#112742">k = 7, 7, 1   /   256, 512, 512</text>
+<path d="M1228 584 V532" fill="none" stroke="#112742" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#b)"/>
+<text x="1228" y="720" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#415d73">Input width 512</text>
+<path d="M1228 696 V682" fill="none" stroke="#112742" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#b)"/>
+<rect x="1045" y="759" width="362" height="2" rx="0" fill="#c6d3de" stroke="none" stroke-width="2"/>
+<text x="1228" y="820" text-anchor="middle" font-size="24" font-weight="600" font-family="Arial, Liberation Sans, sans-serif" fill="#006e60">03    /    CLASSIFICATION</text>
+<rect x="1041" y="859" width="374" height="94" rx="19" fill="#ffedcf" stroke="#a94818" stroke-width="2"/>
+<text x="1228" y="897" text-anchor="middle" font-size="28" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#a94818">Task logits</text>
+<text x="1228" y="931" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#112742">LayerNorm + linear on CLS</text>
+<rect x="1041" y="1012" width="374" height="94" rx="19" fill="#daf3eb" stroke="#006e60" stroke-width="2"/>
+<text x="1228" y="1050" text-anchor="middle" font-size="28" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#006e60">Student encoder</text>
+<text x="1228" y="1084" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#112742">353 × 512 in this example</text>
+<path d="M1228 1011 V956" fill="none" stroke="#112742" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#b)"/>
+<rect x="1041" y="1165" width="374" height="94" rx="19" fill="#e5edf8" stroke="#112742" stroke-width="2"/>
+<text x="1228" y="1203" text-anchor="middle" font-size="28" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#112742">Prepend CLS</text>
+<text x="1228" y="1237" text-anchor="middle" font-size="22" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#112742">Unmasked patch embeddings</text>
+<path d="M1228 1164 V1109" fill="none" stroke="#112742" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#b)"/>
+<text x="1228" y="1313" text-anchor="middle" font-size="23" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#415d73">No teacher in the classifier</text>
+<text x="55" y="1414" text-anchor="start" font-size="22" font-weight="500" font-family="Arial, Liberation Sans, sans-serif" fill="#415d73">Tensors shown per example   ·   Shapes checked with synthetic inputs</text>
+<text x="1424" y="1414" text-anchor="end" font-size="22" font-weight="600" font-family="Arial, Liberation Sans, sans-serif" fill="#415d73">2025 paper   /   public rebuild</text>
+</svg>

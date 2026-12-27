@@ -416,5 +416,149 @@
     "code": "https://github.com/Mahsagazeran/ECG-NAT",
     "kind": "原始論文",
     "role": "作者程式"
+  },
+  "lcm": {
+    "title": "Large Cognition Model: Towards Pretrained EEG Foundation Model",
+    "ref": "https://arxiv.org/abs/2502.17464v1",
+    "kind": "預印本",
+    "author": "第一作者",
+    "code": "https://github.com/ChiShengChen/LCMv1",
+    "role": "作者重作版，尚未重現原始成績",
+    "extra": [
+      "本圖與 CPU 檢查採用的程式版本",
+      "https://github.com/ChiShengChen/LCMv1/tree/ed9f15b952ebb9b6812db4c0a508387488a760c3/lcm"
+    ]
+  },
+  "actsnet": {
+    "title": "基於注意力機制之時間序列原型卷積神經網路與傳統及量子機器學習模型應用於重度憂鬱症腦波之經顱磁刺激抗憂鬱療效預測與分析",
+    "ref": "https://tdr.lib.ntu.edu.tw/handle/123456789/82206",
+    "kind": "臺大碩士論文",
+    "author": "獨立作者",
+    "code": "https://github.com/ChiShengChen/ACTSNetv1",
+    "role": "作者架構重作版",
+    "extra": [
+      "後續小樣本研究的分組與統計程式，獨立於碩論",
+      "https://github.com/ChiShengChen/ACTSNet-EEG-sample-efficiency"
+    ]
+  },
+  "frontal": {
+    "title": "Prediction of antidepressant responses to non-invasive brain stimulation using frontal electroencephalogram signals: Cross-dataset comparisons and validation",
+    "ref": "https://doi.org/10.1016/j.jad.2023.08.059",
+    "kind": "Journal of Affective Disorders",
+    "author": "第二作者",
+    "code": "",
+    "role": "未查到該篇公開程式",
+    "extra": [
+      "PubMed 摘要與作者序",
+      "https://pubmed.ncbi.nlm.nih.gov/37579885/"
+    ]
+  },
+  "qeegnet": {
+    "title": "QEEGNet: Quantum Machine Learning for Enhanced Electroencephalography Encoding",
+    "ref": "https://doi.org/10.1109/SiPS62058.2024.00035",
+    "kind": "IEEE SiPS",
+    "author": "第一作者",
+    "code": "https://github.com/ChiShengChen/QuantumEEGNet",
+    "role": "作者程式",
+    "extra": [
+      "公開預印本",
+      "https://arxiv.org/abs/2407.19214"
+    ]
+  },
+  "museeeg": {
+    "title": "Mind’s Eye: Image Recognition by EEG via Multimodal Similarity-Keeping Contrastive Learning",
+    "ref": "https://arxiv.org/abs/2406.16910",
+    "kind": "預印本",
+    "author": "第一作者",
+    "code": "https://github.com/ChiShengChen/MUSE_EEG",
+    "role": "作者程式"
+  },
+  "psychogundam": {
+    "title": "Psycho Gundam: Electroencephalography based real-time robotic control system with deep learning",
+    "ref": "https://arxiv.org/abs/2411.06414",
+    "kind": "預印本",
+    "author": "共同貢獻，列名第一",
+    "code": "https://github.com/ChiShengChen/PSYCHO_GUNDAM",
+    "role": "作者專案"
+  },
+  "qeegcross": {
+    "title": "Exploring the Potential of QEEGNet for Cross-Task and Cross-Dataset Electroencephalography Encoding with Quantum Machine Learning",
+    "ref": "https://doi.org/10.1007/s11265-025-01979-2",
+    "kind": "Journal of Signal Processing Systems",
+    "author": "第一作者",
+    "code": "https://github.com/ChiShengChen/QuantumEEGNet",
+    "role": "原版架構庫，未確認包含四套評估",
+    "extra": [
+      "預印本表 2 與表 3",
+      "https://arxiv.org/abs/2503.00080v1"
+    ]
+  },
+  "qmcl": {
+    "title": "Quantum Multimodal Contrastive Learning Framework",
+    "ref": "https://doi.org/10.1109/ICASSP49660.2025.10889504",
+    "kind": "IEEE ICASSP",
+    "author": "第一作者",
+    "code": "https://github.com/ChiShengChen/QCL",
+    "role": "作者程式",
+    "extra": [
+      "公開預印本",
+      "https://arxiv.org/abs/2408.13919"
+    ]
+  },
+  "necomimi": {
+    "title": "Exploring the Potential of Electroencephalography Signal–Based Image Generation Using Diffusion Models: Integrative Framework Combining Mixed Methods and Multimodal Analysis",
+    "ref": "https://medinform.jmir.org/2025/1/e72027/",
+    "kind": "JMIR Medical Informatics",
+    "author": "共同第一作者，列名第一",
+    "code": "https://github.com/ChiShengChen/EEG_gen_img_NECOMIMI",
+    "role": "作者程式",
+    "extra": [
+      "2024 年 NECOMIMI 預印本，作者與期刊版有別",
+      "https://arxiv.org/abs/2410.00712"
+    ]
+  },
+  "eegtextcn": {
+    "title": "EEG2TEXT-CN: An Exploratory Study of Open-Vocabulary Chinese Text-EEG Alignment via Large Language Model and Contrastive Learning on ChineseEEG",
+    "ref": "https://arxiv.org/abs/2506.00854v3",
+    "kind": "預印本 v3",
+    "author": "第三作者",
+    "code": "",
+    "role": "未查到該篇公開程式",
+    "extra": [
+      "ChineseEEG 資料集論文",
+      "https://doi.org/10.1038/s41597-024-03398-7"
+    ]
+  },
+  "spdeeg": {
+    "title": "A Unified SPD Token Transformer Framework for EEG Classification: Systematic Comparison of Geometric Embeddings",
+    "ref": "https://arxiv.org/abs/2601.21521v1",
+    "kind": "預印本",
+    "author": "第一作者",
+    "code": "",
+    "role": "未查到該篇公開程式"
+  },
+  "actsnet2": {
+    "title": "ACTSNet v2 — Frequency-Aware Interpretable EEG / Time Series Classification",
+    "ref": "https://github.com/ChiShengChen/ACTSNetv2/blob/0f469249aef6877583823954a32420858642945e/README.md",
+    "kind": "專案技術文件",
+    "author": "專案維護者",
+    "code": "https://github.com/ChiShengChen/ACTSNetv2",
+    "role": "作者專案，未確認獨立 v2 論文",
+    "extra": [
+      "前身的學位論文",
+      "https://tdr.lib.ntu.edu.tw/handle/123456789/82206"
+    ]
+  },
+  "ctgrn": {
+    "title": "Global Response Normalization in CTNet for Cross-Session Motor Imagery EEG",
+    "ref": "https://arxiv.org/abs/2611.39636",
+    "kind": "預印本",
+    "author": "第一作者",
+    "code": "",
+    "role": "未確認論文所列封存碼的公開網址",
+    "extra": [
+      "CTNet 原作者基線。GRN 改版另見本篇示範",
+      "https://github.com/snailpt/CTNet"
+    ]
   }
 }
