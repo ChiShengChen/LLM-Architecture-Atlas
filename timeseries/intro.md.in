@@ -4,6 +4,8 @@
 
 [← 主圖鑑](../README.md)　·　[比較綜述與論文數據](review.md)　·　[論文與程式總表 CSV](index.csv)　·　[合成實驗](experiments.py)　·　[多模態分冊](../multimodal/README.md)
 
+[ETT 與 PTB-XL 實測](../bench/README.md)　·　[逐起點與逐標籤結果](../bench/tables.md)　·　[權重及資料版本](../bench/sources.md)
+
 [![遮住一段線，模型在學什麼？八章華語導讀](video/cover.jpg)](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/timeseries/video/Time-Series-FM-zh-TW.mp4)
 
 **[觀看或下載 2 分 32 秒動畫](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/timeseries/video/Time-Series-FM-zh-TW.mp4)**　·　[八章逐字稿與延伸閱讀](video/README.md)　·　[繁中字幕](video/Time-Series-FM-zh-TW.srt)

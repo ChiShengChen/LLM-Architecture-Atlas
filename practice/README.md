@@ -12,6 +12,7 @@
 | 看似相同的設計能否被反例區分？ | [可執行的 GQA、RoPE、SSM、SPD 等實驗](mechanisms.py) |
 | 訓練應該留哪些對照？ | [V4　資料、對齊、微調與壓縮](training.md) |
 | 24 GiB 的機器能放多長？ | [容量與計算量公式](training.md) · [CLI](cost.py) |
+| 換用預訓練權重值得嗎？ | [V5　權重實測](../bench/README.md) · [配對差異和時間](../bench/tables.md) |
 
 ## 試算一個容易高估容量的例子
 

@@ -1,0 +1,272 @@
+{
+  "Edoardo-Coppola_hubert-ecg-small/config.json": {
+    "group": "ecg",
+    "url": "https://huggingface.co/Edoardo-Coppola/hubert-ecg-small/resolve/eca1c5af82da493a86a2bf0a89733234c9c3617d/config.json",
+    "sha256": "4772bf6606c516468a0b5a7f4e7c630eb1c7c213aeac5968497e3aebfecae33e"
+  },
+  "Edoardo-Coppola_hubert-ecg-small/model.safetensors": {
+    "group": "ecg",
+    "url": "https://huggingface.co/Edoardo-Coppola/hubert-ecg-small/resolve/eca1c5af82da493a86a2bf0a89733234c9c3617d/model.safetensors",
+    "sha256": "c78fa955268212f8ed20bc69fb1b882d76a4351df2466061335950949394a4d2"
+  },
+  "EleutherAI_pythia-14m/config.json": {
+    "group": "language",
+    "url": "https://huggingface.co/EleutherAI/pythia-14m/resolve/cf967c0a9a04383db6f7b1108d86b2962634b4ac/config.json",
+    "sha256": "f97f966a66c444890ed461fff2a51eefb15d74303df05b948124719f199b0b17"
+  },
+  "EleutherAI_pythia-14m/model.safetensors": {
+    "group": "language",
+    "url": "https://huggingface.co/EleutherAI/pythia-14m/resolve/cf967c0a9a04383db6f7b1108d86b2962634b4ac/model.safetensors",
+    "sha256": "116a02532db461f91386a5b20f942ff2c8d4de7341e21b55caafc3d7b25f49a1"
+  },
+  "EleutherAI_pythia-14m/special_tokens_map.json": {
+    "group": "language",
+    "url": "https://huggingface.co/EleutherAI/pythia-14m/resolve/cf967c0a9a04383db6f7b1108d86b2962634b4ac/special_tokens_map.json",
+    "sha256": "10b8c8852c1e1f70b54d9aff61728408c28971c0e97a6c5a7b2debbd1d3e9c0c"
+  },
+  "EleutherAI_pythia-14m/tokenizer.json": {
+    "group": "language",
+    "url": "https://huggingface.co/EleutherAI/pythia-14m/resolve/cf967c0a9a04383db6f7b1108d86b2962634b4ac/tokenizer.json",
+    "sha256": "870f4e2baa6b683221fa52004d5d6f40ab8c9d31961617304b78c910c2c3caf2"
+  },
+  "EleutherAI_pythia-14m/tokenizer_config.json": {
+    "group": "language",
+    "url": "https://huggingface.co/EleutherAI/pythia-14m/resolve/cf967c0a9a04383db6f7b1108d86b2962634b4ac/tokenizer_config.json",
+    "sha256": "eee017c5bd133137f45907bd0a6e781e2ccd1a533734b7ed2a2f2f4446659809"
+  },
+  "EleutherAI_pythia-31m/config.json": {
+    "group": "language",
+    "url": "https://huggingface.co/EleutherAI/pythia-31m/resolve/e556ace21b489575e94e9d50b6dad2fcc7419679/config.json",
+    "sha256": "ce09b4fa1e222251cda8f5cf0c279b6e45ceb28979ffa1465bd081d045ca3b4b"
+  },
+  "EleutherAI_pythia-31m/model.safetensors": {
+    "group": "language",
+    "url": "https://huggingface.co/EleutherAI/pythia-31m/resolve/e556ace21b489575e94e9d50b6dad2fcc7419679/model.safetensors",
+    "sha256": "02ddadd516061264cd44b47c84ae49c6641f869e6d3f06c7d0e4855f31e34059"
+  },
+  "EleutherAI_pythia-31m/special_tokens_map.json": {
+    "group": "language",
+    "url": "https://huggingface.co/EleutherAI/pythia-31m/resolve/e556ace21b489575e94e9d50b6dad2fcc7419679/special_tokens_map.json",
+    "sha256": "10b8c8852c1e1f70b54d9aff61728408c28971c0e97a6c5a7b2debbd1d3e9c0c"
+  },
+  "EleutherAI_pythia-31m/tokenizer.json": {
+    "group": "language",
+    "url": "https://huggingface.co/EleutherAI/pythia-31m/resolve/e556ace21b489575e94e9d50b6dad2fcc7419679/tokenizer.json",
+    "sha256": "870f4e2baa6b683221fa52004d5d6f40ab8c9d31961617304b78c910c2c3caf2"
+  },
+  "EleutherAI_pythia-31m/tokenizer_config.json": {
+    "group": "language",
+    "url": "https://huggingface.co/EleutherAI/pythia-31m/resolve/e556ace21b489575e94e9d50b6dad2fcc7419679/tokenizer_config.json",
+    "sha256": "eee017c5bd133137f45907bd0a6e781e2ccd1a533734b7ed2a2f2f4446659809"
+  },
+  "amazon_chronos-bolt-mini/config.json": {
+    "group": "forecast",
+    "url": "https://huggingface.co/amazon/chronos-bolt-mini/resolve/45d786f01ea3f5a3aa89da750b4ffc276122e111/config.json",
+    "sha256": "4299e93f30bb8d99d8f7dbaa39a1dfc6bf827ae67d4ef4c0b6ba4ca3df514980"
+  },
+  "amazon_chronos-bolt-mini/model.safetensors": {
+    "group": "forecast",
+    "url": "https://huggingface.co/amazon/chronos-bolt-mini/resolve/45d786f01ea3f5a3aa89da750b4ffc276122e111/model.safetensors",
+    "sha256": "1a1a4297f132b808c5c7da24e3cce549d519c01ff5c2661fcad404baba018f24"
+  },
+  "amazon_chronos-bolt-tiny/config.json": {
+    "group": "forecast",
+    "url": "https://huggingface.co/amazon/chronos-bolt-tiny/resolve/b2a474ce261ca45f27a2113e01fc731cf34f9095/config.json",
+    "sha256": "278f0086733031635fb1c861cb01c1bad6477420c7fcb19381a2993e335785e0"
+  },
+  "amazon_chronos-bolt-tiny/model.safetensors": {
+    "group": "forecast",
+    "url": "https://huggingface.co/amazon/chronos-bolt-tiny/resolve/b2a474ce261ca45f27a2113e01fc731cf34f9095/model.safetensors",
+    "sha256": "75068728d376d2bec670379eeef4bfb4d24c0cfe24d957451f8d19b447030a32"
+  },
+  "braindecode_cbramod-pretrained/config.json": {
+    "group": "eeg",
+    "url": "https://huggingface.co/braindecode/cbramod-pretrained/resolve/f97752d786867c45e8da6a18c22d2ed542592b6e/config.json",
+    "sha256": "0fb13cd51defc99b95f84e9c6a517802b6c85e6b4cf8bbec20a78b7bcbcabd1d"
+  },
+  "braindecode_cbramod-pretrained/model.safetensors": {
+    "group": "eeg",
+    "url": "https://huggingface.co/braindecode/cbramod-pretrained/resolve/f97752d786867c45e8da6a18c22d2ed542592b6e/model.safetensors",
+    "sha256": "a939ace9aa1e229f08391ad8bb2d197b507ae2c519a50addf087f0151b2df5c3"
+  },
+  "braindecode_eegpt-pretrained/config.json": {
+    "group": "eeg",
+    "url": "https://huggingface.co/braindecode/eegpt-pretrained/resolve/219dd7b2d1e294007ea88b0a4dfec73b90bd2b6e/config.json",
+    "sha256": "445387a1ce5cfff6d3dda1ff8da3a62fad9fbfecf0c5fefcf46cb2aa9d800d8a"
+  },
+  "braindecode_eegpt-pretrained/model.safetensors": {
+    "group": "eeg",
+    "url": "https://huggingface.co/braindecode/eegpt-pretrained/resolve/219dd7b2d1e294007ea88b0a4dfec73b90bd2b6e/model.safetensors",
+    "sha256": "fb34c20609983324679b9534f9d17a2289a232d0276dd2b8b7d5b088f876f621"
+  },
+  "ibm-granite_granite-timeseries-ttm-r2/config.json": {
+    "group": "forecast",
+    "url": "https://huggingface.co/ibm-granite/granite-timeseries-ttm-r2/resolve/d6a79570cac0f33d526601cd3a0fc7c80a8f9a2f/config.json",
+    "sha256": "5e2367547c103e92cb8ebc63cbd5ad4d7bf83facad5a2a2ec261fa770ed659d5"
+  },
+  "ibm-granite_granite-timeseries-ttm-r2/model.safetensors": {
+    "group": "forecast",
+    "url": "https://huggingface.co/ibm-granite/granite-timeseries-ttm-r2/resolve/d6a79570cac0f33d526601cd3a0fc7c80a8f9a2f/model.safetensors",
+    "sha256": "a706726a7eb01bbcb42994b7dcb3c06ea9557898dbae8d480eb04fe8ccb89710"
+  },
+  "wkcn_TinyCLIP-ViT-8M-16-Text-3M-YFCC15M/config.json": {
+    "group": "vision",
+    "url": "https://huggingface.co/wkcn/TinyCLIP-ViT-8M-16-Text-3M-YFCC15M/resolve/a2a8c6eaa2549ad66eb7c31b85022bf58273a26c/config.json",
+    "sha256": "c586d856dbd5589b67525db9e791ee0917402405672c7773aead373efb7d7bca"
+  },
+  "wkcn_TinyCLIP-ViT-8M-16-Text-3M-YFCC15M/model.safetensors": {
+    "group": "vision",
+    "url": "https://huggingface.co/wkcn/TinyCLIP-ViT-8M-16-Text-3M-YFCC15M/resolve/a2a8c6eaa2549ad66eb7c31b85022bf58273a26c/model.safetensors",
+    "sha256": "9339ee3d736344d0ddcaa6c03edc9f89688f08caaea5401220885233da726fcc"
+  },
+  "wkcn_TinyCLIP-ViT-8M-16-Text-3M-YFCC15M/preprocessor_config.json": {
+    "group": "vision",
+    "url": "https://huggingface.co/wkcn/TinyCLIP-ViT-8M-16-Text-3M-YFCC15M/resolve/a2a8c6eaa2549ad66eb7c31b85022bf58273a26c/preprocessor_config.json",
+    "sha256": "910e70b3956ac9879ebc90b22fb3bc8a75b6a0677814500101a4c072bd7857bd"
+  },
+  "wkcn_TinyCLIP-ViT-8M-16-Text-3M-YFCC15M/tokenizer.json": {
+    "group": "vision",
+    "url": "https://huggingface.co/wkcn/TinyCLIP-ViT-8M-16-Text-3M-YFCC15M/resolve/a2a8c6eaa2549ad66eb7c31b85022bf58273a26c/tokenizer.json",
+    "sha256": "b556ac8c99757ffb677208af34bc8c6721572114111a6e0aaf5fa69ff0b8d842"
+  },
+  "wiki.parquet": {
+    "group": "language",
+    "url": "https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-2-raw-v1/test-00000-of-00001.parquet",
+    "sha256": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+  },
+  "images.parquet": {
+    "group": "vision",
+    "url": "https://huggingface.co/datasets/uoft-cs/cifar10/resolve/0b2714987fa478483af9968de7c934580d0bb9a2/plain_text/test-00000-of-00001.parquet",
+    "sha256": "841389e6f2d64f28bf17310e430aebac20ec3ba611a3c5e231dc93c645ce84de"
+  },
+  "ETTh1.csv": {
+    "group": "forecast",
+    "url": "https://raw.githubusercontent.com/zhouhaoyi/ETDataset/1d16c8f4f943005d613b5bc962e9eeb06058cf07/ETT-small/ETTh1.csv",
+    "sha256": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066"
+  },
+  "ETTh2.csv": {
+    "group": "forecast",
+    "url": "https://raw.githubusercontent.com/zhouhaoyi/ETDataset/1d16c8f4f943005d613b5bc962e9eeb06058cf07/ETT-small/ETTh2.csv",
+    "sha256": "a3dc2c597b9218c7ce1cd55eb77b283fd459a1d09d753063f944967dd6b9218b"
+  },
+  "ETTm1.csv": {
+    "group": "forecast",
+    "url": "https://raw.githubusercontent.com/zhouhaoyi/ETDataset/1d16c8f4f943005d613b5bc962e9eeb06058cf07/ETT-small/ETTm1.csv",
+    "sha256": "6ce1759b1a18e3328421d5d75fadcb316c449fcd7cec32820c8dafda71986c9e"
+  },
+  "ETTm2.csv": {
+    "group": "forecast",
+    "url": "https://raw.githubusercontent.com/zhouhaoyi/ETDataset/1d16c8f4f943005d613b5bc962e9eeb06058cf07/ETT-small/ETTm2.csv",
+    "sha256": "db973ca252c6410a30d0469b13d696cf919648d0f3fd588c60f03fdbdbadd1fd"
+  },
+  "bnci/A01E.mat": {
+    "group": "eeg",
+    "url": "https://bnci-horizon-2020.eu/database/data-sets/001-2014/A01E.mat",
+    "sha256": "53d415f39c3d7b0c88b894d7b08d99bcdfe855ede63831d3691af1a45607fb62"
+  },
+  "bnci/A01T.mat": {
+    "group": "eeg",
+    "url": "https://bnci-horizon-2020.eu/database/data-sets/001-2014/A01T.mat",
+    "sha256": "054f02e70cf9c4ada1517e9b9864f45407939c1062c6793516585c6f511d0325"
+  },
+  "bnci/A02E.mat": {
+    "group": "eeg",
+    "url": "https://bnci-horizon-2020.eu/database/data-sets/001-2014/A02E.mat",
+    "sha256": "d63c454005d3a9b41d8440629482e855afc823339bdd0b5721842a7ee9cc7b12"
+  },
+  "bnci/A02T.mat": {
+    "group": "eeg",
+    "url": "https://bnci-horizon-2020.eu/database/data-sets/001-2014/A02T.mat",
+    "sha256": "5ddd5cb520b1692c3ba1363f48d98f58f0e46f3699ee50d749947950fc39db27"
+  },
+  "bnci/A03E.mat": {
+    "group": "eeg",
+    "url": "https://bnci-horizon-2020.eu/database/data-sets/001-2014/A03E.mat",
+    "sha256": "d4229267ec7624fa8bd3af5cbebac17f415f7c722de6cb676748f8cb3b717d97"
+  },
+  "bnci/A03T.mat": {
+    "group": "eeg",
+    "url": "https://bnci-horizon-2020.eu/database/data-sets/001-2014/A03T.mat",
+    "sha256": "7e731ee8b681d5da6ecb11ae1d4e64b1653c7f15aad5d6b7620b25ce53141e80"
+  },
+  "bnci/A04E.mat": {
+    "group": "eeg",
+    "url": "https://bnci-horizon-2020.eu/database/data-sets/001-2014/A04E.mat",
+    "sha256": "81916dff2c12997974ba50ffc311da006ea66e525010d010765f0047e771c86a"
+  },
+  "bnci/A04T.mat": {
+    "group": "eeg",
+    "url": "https://bnci-horizon-2020.eu/database/data-sets/001-2014/A04T.mat",
+    "sha256": "15850d81b95fc88cc8b9589eb9b713d49fa071e28adaf32d675b3eaa30591d6e"
+  },
+  "bnci/A05E.mat": {
+    "group": "eeg",
+    "url": "https://bnci-horizon-2020.eu/database/data-sets/001-2014/A05E.mat",
+    "sha256": "8b357470865610c28b2f1d351beac247a56a856f02b2859d650736eb2ef77808"
+  },
+  "bnci/A05T.mat": {
+    "group": "eeg",
+    "url": "https://bnci-horizon-2020.eu/database/data-sets/001-2014/A05T.mat",
+    "sha256": "77387d3b669f4ed9a7c1dac4dcba4c2c40c8910bae20fb961bb7cf5a94912950"
+  },
+  "bnci/A06E.mat": {
+    "group": "eeg",
+    "url": "https://bnci-horizon-2020.eu/database/data-sets/001-2014/A06E.mat",
+    "sha256": "bf67a40621b74b6af7a986c2f6edfff7fc2bbbca237aadd07b575893032998d1"
+  },
+  "bnci/A06T.mat": {
+    "group": "eeg",
+    "url": "https://bnci-horizon-2020.eu/database/data-sets/001-2014/A06T.mat",
+    "sha256": "4dc3be1b0d60279134d1220323c73c68cf73799339a7fb224087a3c560a9a7e2"
+  },
+  "bnci/A07E.mat": {
+    "group": "eeg",
+    "url": "https://bnci-horizon-2020.eu/database/data-sets/001-2014/A07E.mat",
+    "sha256": "b9aaec73dcee002fab84ee98e938039a67bf6a3cbf4fc86d5d8df198cfe4c323"
+  },
+  "bnci/A07T.mat": {
+    "group": "eeg",
+    "url": "https://bnci-horizon-2020.eu/database/data-sets/001-2014/A07T.mat",
+    "sha256": "43b6bbef0be78f0ac2b66cb2d9679091f1f5b7f0a5d4ebef73d2c7cc8e11aa96"
+  },
+  "bnci/A08E.mat": {
+    "group": "eeg",
+    "url": "https://bnci-horizon-2020.eu/database/data-sets/001-2014/A08E.mat",
+    "sha256": "0eedbd89790c7d621c8eef68065ddecf80d437bbbcf60321d9253e2305f294f7"
+  },
+  "bnci/A08T.mat": {
+    "group": "eeg",
+    "url": "https://bnci-horizon-2020.eu/database/data-sets/001-2014/A08T.mat",
+    "sha256": "7a4b3bd602d5bc307d3f4527fca2cf076659e94aca584dd64f6286fd413a82f2"
+  },
+  "bnci/A09E.mat": {
+    "group": "eeg",
+    "url": "https://bnci-horizon-2020.eu/database/data-sets/001-2014/A09E.mat",
+    "sha256": "5d79649a42df9d51215def8ffbdaf1c3f76c54b88b9bbaae721e8c6fd972cc36"
+  },
+  "bnci/A09T.mat": {
+    "group": "eeg",
+    "url": "https://bnci-horizon-2020.eu/database/data-sets/001-2014/A09T.mat",
+    "sha256": "b28d8a262c779c8cad9cc80ee6aa9c5691cfa6617c03befe490a090347ebd15c"
+  },
+  "eegsha": {
+    "group": "eeg",
+    "url": "https://physionet.org/files/eegmmidb/1.0.0/SHA256SUMS.txt",
+    "sha256": "7f5d16957d8ee7bce86cc7ccba0e5994f63f33781607eb3f838392d49311a208"
+  },
+  "ptbsha": {
+    "group": "ecg",
+    "url": "https://physionet.org/files/ptb-xl/1.0.3/SHA256SUMS.txt",
+    "sha256": "b7224b92b341511ec3ceb13dc6652079b2c36a06504bcb49506f157f51dc695d"
+  },
+  "ptb.csv": {
+    "group": "ecg",
+    "url": "https://physionet.org/files/ptb-xl/1.0.3/ptbxl_database.csv",
+    "sha256": "7600de9c1b27d181d850b3c6038a35d7c3ddb6bb33b702e3a20252a6859d216b"
+  },
+  "scp.csv": {
+    "group": "ecg",
+    "url": "https://physionet.org/files/ptb-xl/1.0.3/scp_statements.csv",
+    "sha256": "ad05b0b1fcae83bb1230755ad9cfc7c96f303feddc08a4a9ad5bdc9ca63bac8f"
+  }
+}

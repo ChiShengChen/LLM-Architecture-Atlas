@@ -1,0 +1,20 @@
+# Python 3.12. Install torch and torchaudio from the CPU wheel index first.
+torch==2.7.1
+torchaudio==2.7.1
+numpy==2.3.5
+pandas==2.3.3
+pyarrow==25.0.1
+pillow==13.0.0
+scipy==1.17.0
+scikit-learn==1.8.0
+pyEDFlib==0.1.42
+transformers==4.53.3
+accelerate==1.16.0
+safetensors==0.8.0
+chronos-forecasting==1.5.3
+granite-tsfm==0.2.25
+braindecode==2.1.0
+wfdb==4.3.1
+mne==1.13.2
+datasets==3.6.0
+fsspec==2025.3.0

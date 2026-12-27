@@ -10,6 +10,8 @@
 
 **[跨分冊工作台](practice/README.md)**　·　[架構演化與數學](practice/architecture.md)　·　[訓練與推論成本](practice/training.md)　·　[270 筆分類 CSV](practice/crosswalk.csv)　·　[下載離線計算器](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/practice/Atlas-Lab.html)
 
+**[真實權重與實驗協定](bench/README.md)**　·　[結果與配對區間](bench/tables.md)　·　[來源及資料重疊](bench/sources.md)
+
 ### 時間序列基礎模型｜遮住一段線，模型在學什麼？
 
 **[69 篇時間序列、EEG 與 ECG 圖鑑](timeseries/README.md)**　·　[比較綜述與論文數據](timeseries/review.md)　·　[2 分 32 秒華語動畫](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/timeseries/video/Time-Series-FM-zh-TW.mp4)　·　[逐字稿與字幕](timeseries/video/README.md)　·　[論文與程式表](timeseries/index.csv)
