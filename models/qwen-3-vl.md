@@ -1,4 +1,4 @@
-[← 全部模型](../README.md)　·　[上一篇](qwen-3-next.md)　·　[下一篇](minimax-m2.md)　·　[研究比較](../docs/survey.md)
+[← 全部模型](../README.md)　·　[上一篇](qwen-3-next.md)　·　[下一篇](minimax-m2.md)　·　[研究比較](../docs/survey.md)　·　[多模態架構與實驗](../multimodal/models/qwen3vl.md)
 
 # Qwen3-VL · 8B Instruct
 

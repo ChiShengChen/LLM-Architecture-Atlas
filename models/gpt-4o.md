@@ -1,4 +1,4 @@
-[← 全部模型](../README.md)　·　[上一篇](deepseek-v3.md)　·　[下一篇](o1.md)　·　[研究比較](../docs/survey.md)
+[← 全部模型](../README.md)　·　[上一篇](deepseek-v3.md)　·　[下一篇](o1.md)　·　[研究比較](../docs/survey.md)　·　[多模態架構與實驗](../multimodal/models/gpt4o.md)
 
 # GPT-4o
 

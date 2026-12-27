@@ -6,6 +6,12 @@
 
 [官方論文與程式總表](docs/official.md)　·　[閱讀比較與推導](docs/survey.md)　·　[規格與限制](docs/method.md)　·　[比較表 CSV](data/comparison.csv)　·　[結構化資料](data/models.json)
 
+### 多模態基礎模型｜鑰匙在哪個盒子裡？
+
+**[49 篇多模態模型圖鑑](multimodal/README.md)**　·　[跨架構比較與論文實驗](multimodal/review.md)　·　[1 分 54 秒華語動畫](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/multimodal/video/Multimodal-FM-zh-TW.mp4)　·　[文獻與程式表](multimodal/index.csv)
+
+從 [CLIP](multimodal/models/clip.md) 的整圖檢索，到 [ColPali](multimodal/models/colpali.md) 的局部比對，再看影音同步、圖像生成、機器人動作與 [EEG／MEG 跨感測器學習](multimodal/models/brainomni2.md)。執行 `python multimodal/demo.py colpali`，試著找出為什麼兩個詞各自匹配，答案仍然可能錯。分冊和主圖鑑有重疊，分開計數。
+
 ### 影音導讀｜大語言模型的演變
 
 [![從 GPT-1 到 2026 年，22 層怎麼執行 44 次？華語旁白、繁體中文字幕，片長 3 分 50 秒](video/cover.jpg)](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/video/LLM-Evolution-zh-TW.mp4)

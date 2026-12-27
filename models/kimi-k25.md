@@ -1,4 +1,4 @@
-[← 全部模型](../README.md)　·　[上一篇](gemini-3.md)　·　[下一篇](nanbeige-41.md)　·　[研究比較](../docs/survey.md)
+[← 全部模型](../README.md)　·　[上一篇](gemini-3.md)　·　[下一篇](nanbeige-41.md)　·　[研究比較](../docs/survey.md)　·　[多模態架構與實驗](../multimodal/models/kimi25.md)
 
 # Kimi K2.5
 

@@ -1,4 +1,4 @@
-[← 全部模型](../README.md)　·　[上一篇](gemini-4-neon.md)　·　[下一篇](grok-47.md)　·　[研究比較](../docs/survey.md)
+[← 全部模型](../README.md)　·　[上一篇](gemini-4-neon.md)　·　[下一篇](grok-47.md)　·　[研究比較](../docs/survey.md)　·　[多模態架構與實驗](../multimodal/models/geminilive.md)
 
 # Gemini 4 Live
 

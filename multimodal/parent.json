@@ -1,0 +1,11 @@
+{
+  "llava15": "llava-15",
+  "gemini15": "gemini-15",
+  "gpt4o": "gpt-4o",
+  "qwen3vl": "qwen-3-vl",
+  "kimi25": "kimi-k25",
+  "qwen4": "qwen-4",
+  "opus56": "claude-opus-56",
+  "astra": "gpt-63-astra",
+  "geminilive": "gemini-4-live"
+}

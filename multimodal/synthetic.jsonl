@@ -1,0 +1,49 @@
+{"id": "vilbert", "synthetic": true, "probe": "雙向注意力分別讀取對方的值，兩路輸出長度由各自的查詢決定。", "result": {"word_reads": [[0.934406, 0.065594], [0.081194, 0.918806]], "region_reads": [[0.982014, 0.017986], [0.017986, 0.982014], [0.310026, 0.689974]]}}
+{"id": "uniter", "synthetic": true, "probe": "用二乘二的等質量指派示範傳輸限制，兩個詞獨立挑最近區域會搶到同一格。", "result": {"unconstrained": 0.15, "equal_mass_transport": 0.2}}
+{"id": "oscar", "synthetic": true, "probe": "把圖像證據和偵測標籤等權合併，錯誤標籤能改變同一個詞的匹配結果。", "result": {"right_tag": 0.970143, "wrong_tag": 0.393919}}
+{"id": "clip", "synthetic": true, "probe": "歸一化後做雙向配對，交換兩句描述再算一次平均交叉熵。較低表示指定配對更合理。", "result": {"paired_loss": 0.011296, "swapped_loss": 4.488963}}
+{"id": "dalle", "synthetic": true, "probe": "四個灰階碼做最近鄰量化，觀察逐碼生成前已經損失多少資訊。", "result": {"indices": [0, 0, 2, 3], "reconstruction_mse": 0.009728}}
+{"id": "ldm", "synthetic": true, "probe": "固定潛碼與雜訊，用已知雜訊作理想去噪，再把估計偏移 0.1 觀察誤差。", "result": {"clean": 0.75, "oracle": 0.75, "biased": 0.616667}}
+{"id": "avhubert", "synthetic": true, "probe": "隱去中間音訊，以嘴形峰值預測二元叢集。改成延遲一格後，監督標記相同但線索改變。", "result": {"target": 1, "sync_id": 1, "delayed_id": 0}}
+{"id": "blip", "synthetic": true, "probe": "用配對分數篩選候選圖說，算出保留率和正確描述的召回率。", "result": {"0.3": {"kept": 3, "recall": 1.0}, "0.8": {"kept": 1, "recall": 0.5}}}
+{"id": "flamingo", "synthetic": true, "probe": "固定文字殘差和視覺讀值，只改閘門。初始化為零時，視覺路徑對殘差沒有貢獻。", "result": {"0": 0.2, "1": 0.773156, "-1": -0.373156}}
+{"id": "whisper", "synthetic": true, "probe": "用半開區間切分 31 秒語音，對比不重疊與重疊 1 秒時是否有一窗能完整容納跨界詞。", "result": {"nonoverlap": 0, "overlap": 1}}
+{"id": "clap", "synthetic": true, "probe": "固定一次短聲響，加長背景。對比平均池化與取最佳窗的文字匹配分數，兩者是教學基線。", "result": {"2": {"global_cosine": 0.707107, "best_window": 1.0}, "16": {"global_cosine": 0.066519, "best_window": 1.0}, "128": {"global_cosine": 0.007874, "best_window": 1.0}}}
+{"id": "blip2", "synthetic": true, "probe": "以 32 個固定查詢交叉讀取不同長度的記憶。輸出長度不變，分數矩陣的元素數會變動。", "result": {"256": {"output": 32, "pairs": 8192}, "576": {"output": 32, "pairs": 18432}}}
+{"id": "siglip", "synthetic": true, "probe": "在相同正例後面加負例。單對 logistic 項固定，softmax 正例機率則依候選數變動。", "result": {"1": {"pair_loss": 0.126928, "softmax_prob": 0.952574}, "8": {"pair_loss": 0.126928, "softmax_prob": 0.715156}, "64": {"pair_loss": 0.126928, "softmax_prob": 0.23887}}}
+{"id": "biomedclip", "synthetic": true, "probe": "第三維代表面板字母的捷徑。移除後比較內容相符和版面相符兩個候選的名次。", "result": {"with_letter": [0.316228, 0.848528], "content_only": [1.0, 0.0]}}
+{"id": "imagebind", "synthetic": true, "probe": "兩種感官與影像各差 45 度，互相卻可相差 90 度。檢查共同錨點能保證什麼。", "result": {"to_image": [0.707107, 0.707107], "cross": 0.0}}
+{"id": "llava15", "synthetic": true, "probe": "用 336 方圖的實際位置數，計算投影前後張量元素與含 128 個文字詞元的總長。", "result": {"patches": 576, "in_elements": 589824, "out_elements": 2359296, "sequence": 704}}
+{"id": "videollava", "synthetic": true, "probe": "倒播同一組幀，平均值相同，時間差分的方向會反轉。", "result": {"pooled": [0.5, 0.5], "signed": [0.8, -0.8]}}
+{"id": "gemini15", "synthetic": true, "probe": "把兩個線索放在序列兩端，比較局部視窗與完整上下文能否同時讀到它們。", "result": {"8": [false, true], "32": [false, true], "64": [true, true]}}
+{"id": "merl", "synthetic": true, "probe": "固定 ECG 向量，從簡短標籤換成帶有第二個特徵的描述，量同一組候選的餘弦差距。", "result": {"short": 0.199007, "expanded": 1.547915}}
+{"id": "sd3", "synthetic": true, "probe": "保留兩路不同的值投影，讓影像查詢同時讀到文字與自身，對照只讀自身。", "result": {"separate": [[0.25]], "joint": [[1.163823]]}}
+{"id": "internvideo2", "synthetic": true, "probe": "固定等距取幀間隔，掃描不同起點，計算只有兩幀的事件有幾次能被看見。", "result": {"1": 1, "2": 1, "4": 0.5, "8": 0.25}}
+{"id": "gpt4o", "synthetic": true, "probe": "兩段人造聲音的字稿一樣、頻率走向相反。以過零次數檢查純文字會遺失的線索。", "result": {"same_transcript": true, "rising": 24, "falling": -24}}
+{"id": "chameleon", "synthetic": true, "probe": "交錯兩個文字與圖像區塊，顯示因果遮罩下各位置實際能讀到的圖像碼數。", "result": {"stream": "TTIIITTII", "visible_images": [0, 0, 1, 2, 3, 3, 3, 4, 5]}}
+{"id": "openvla", "synthetic": true, "probe": "將示範分位界設為正負一，做 256 格均勻量化，觀察超出邊界時的飽和誤差。", "result": {"inside": 0.002656, "outside": 0.503906}}
+{"id": "colpali", "synthetic": true, "probe": "問題是藍盒裡有鑰匙嗎？三維依序表示藍、紅、鑰匙。分開找詞與找綁定後的局部特徵會得出不同結果。", "result": {"blue": {"bag": 0.816497, "separate": 1.414214, "bound": 1.0}, "red": {"bag": 0.816497, "separate": 1.707107, "bound": 0.707107}, "reordered": {"bag": 0.816497, "separate": 1.414214, "bound": 1.0}}}
+{"id": "neurolm", "synthetic": true, "probe": "對兩個人造導程的片段量化，顯示不同輸入可能共享詞元，以及每個時間點的通道索引。", "result": {"time_by_channel": [[0, 1], [0, 1], [2, 0]], "first_two_identical": true}}
+{"id": "qwen2vl", "synthetic": true, "probe": "假設處理後方圖可整除步幅，比較 14 像素圖塊在 2 × 2 合併前後的數量。", "result": {"224": [256, 64], "448": [1024, 256], "896": [4096, 1024]}}
+{"id": "pixtral", "synthetic": true, "probe": "假設最後一列以結束符取代換列符，等面積圖的開銷取決於列數。", "result": {"256x512": {"patches": 512, "markers": 16, "total": 528}, "512x256": {"patches": 512, "markers": 32, "total": 544}}}
+{"id": "pi0", "synthetic": true, "probe": "把三個時間點當成一整段動作，以歐拉法解 dx/dt = target − x。比較數值解與此玩具速度場的解析解。", "result": {"1": 0.069021, "4": 0.001351, "8": 0.0003}}
+{"id": "internvl25", "synthetic": true, "probe": "計算四個高解析度分塊與加上縮圖的差別。先重排再投影，單純重排不減少標量數。", "result": {"per_tile": 256, "four_tiles": 1024, "with_thumbnail": 1280}}
+{"id": "januspro", "synthetic": true, "probe": "把左右亮度顛倒。示意語意路徑可忽略方向，逐位置離散碼仍可保留重建所需的順序。", "result": {"means": [0.515, 0.515], "codes": [[0, 1], [1, 0]]}}
+{"id": "qwen25omni", "synthetic": true, "probe": "紅盒於 0.5 秒打開，藍盒於 1.5 秒打開。按最近時間配對，將聲響提前一秒再計算。", "result": {"on_time": "blue", "earlier": "red"}}
+{"id": "bagel", "synthetic": true, "probe": "示範分組注意力。文字按因果順序，圖像組內可彼此讀取，但不可讀到後面的編輯問題。", "result": {"groups": [0, 1, 2, 2, 2, 3], "visible": [[1, 0, 0, 0, 0, 0], [1, 1, 0, 0, 0, 0], [1, 1, 1, 1, 1, 0], [1, 1, 1, 1, 1, 0], [1, 1, 1, 1, 1, 0], [1, 1, 1, 1, 1, 1]]}}
+{"id": "brainomni", "synthetic": true, "probe": "用座標加權整合人造導程。同步重排導程與位置保留讀值，僅顛倒位置會破壞配對。", "result": {"base": -1.1, "joint": -1.1, "wrong": 1.1}}
+{"id": "qwen3omni", "synthetic": true, "probe": "對兩個玩具碼本的重建值做因果卷積。改動最後一幀再檢查較早的聲音有沒有改變。", "result": {"first": [0.5625, 0.375, 1.0], "edited": [0.5625, 0.375, -0.125]}}
+{"id": "qwen3vl", "synthetic": true, "probe": "取三層特徵做示意性的相加注入，對比若改用串接需要多少位置。省略轉換權重。", "result": {"input": 196, "after_add": 196, "if_concatenated": 784, "first_value": 2.0}}
+{"id": "medgemma15", "synthetic": true, "probe": "用 12 張人造切片中的一個亮點，掃描每隔三張取一張的不同起點，檢查可見性。", "result": {"all_slices": 1, "with_stride_3": [0, 1, 0]}}
+{"id": "kimi25", "synthetic": true, "probe": "在假設的等權時間池化中改變窗口，觀察單幀訊號的最大振幅。窗口非原廠預設。", "result": {"1": 1, "2": 0.5, "4": 0.25}}
+{"id": "gemma4e2b", "synthetic": true, "probe": "在 384 方圖、3 × 3 空間池化和音訊兩次步幅二的設定下分別算長度，忽略填補。", "result": {"visual_patches": 576, "visual_pooled": 64, "hypothetical_100_mel_frames": 25}}
+{"id": "gemma4unified", "synthetic": true, "probe": "把 384 方圖和一秒 16 kHz 單聲道分段，分清楚每段的標量數與輸出的段數。", "result": {"image_scalars": 6912, "image_patches": 64, "samples_per_segment": 640, "segments_per_second": 25}}
+{"id": "leaf", "synthetic": true, "probe": "固定腦波片段，讓任務查詢改變片段權重，再與相同的候選標籤做比對。", "result": {"task_by_label": [[0.990393, 0.138283], [0.221094, 0.975253]], "signal_removed": [[0.737154, 0.675725], [0.737154, 0.675725]]}}
+{"id": "qwen4", "synthetic": true, "probe": "對比兩個設定檔的合併位置及額外中間層數。空清單不等於不使用圖像。", "result": {"qwen3vl": {"positions": 196, "intermediate_rows": 588}, "qwen4": {"positions": 196, "intermediate_rows": 0}}}
+{"id": "wemmomni", "synthetic": true, "probe": "讓查詢同時帶圖和改色指令。用固定的候選索引，比較有無文字方向時的排序。", "result": {"image_only": [[0.707107, 0.707107]], "mixed": [[1.0, 0.0], [0.0, 1.0]]}}
+{"id": "brainomni2", "synthetic": true, "probe": "用兩個固定查詢讀三個或兩個人造感測器。輸出長度不變，缺少導程仍可改變內容。", "result": {"full": [0.972338, -0.639218], "shuffled": [0.972338, -0.639218], "missing": [0.976287, 0.523713]}}
+{"id": "opus56", "synthetic": true, "probe": "固定兩條曲線的高低，交換圖例。正確參照答案要變化，只背顏色的固定基線會失敗。", "result": {"targets": ["A", "B"], "constant_A_hits": 1}}
+{"id": "astra", "synthetic": true, "probe": "用虛構四格答覆計算兩個模態的主效應。列是文字、欄是聲音，數值為指定答案出現比率。", "result": {"text_effect": 0.2, "audio_effect": 0.6, "interaction": 0.0}}
+{"id": "geminilive", "synthetic": true, "probe": "用虛構打斷時刻、舊聲音停止和新回答首包的事件記錄，分開計算兩種時間。", "result": {"stop_ms": [90, 120], "reply_ms": [470, 560]}}
+{"id": "geminiomni", "synthetic": true, "probe": "對虛構的畫面與音軌事件，漏掉的音效另計，避免把缺值當作完美同步。", "result": {"missing": 1, "signed_ms": 10, "mae_ms": 30}}
+{"id": "nanobanana3", "synthetic": true, "probe": "在四格圖像編輯題中分開統計目標修改與背景漂移，避免未修改的輸入因全圖相似而勝出。", "result": {"unchanged": {"edit_error": 1, "drift": 0}, "edited": {"edit_error": 0, "drift": 0.1}}}

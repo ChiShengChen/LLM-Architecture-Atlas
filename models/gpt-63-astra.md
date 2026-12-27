@@ -1,4 +1,4 @@
-[← 全部模型](../README.md)　·　[上一篇](gpt-62-sol.md)　·　[下一篇](claude-46.md)　·　[研究比較](../docs/survey.md)
+[← 全部模型](../README.md)　·　[上一篇](gpt-62-sol.md)　·　[下一篇](claude-46.md)　·　[研究比較](../docs/survey.md)　·　[多模態架構與實驗](../multimodal/models/astra.md)
 
 # GPT-6.3 Astra
 

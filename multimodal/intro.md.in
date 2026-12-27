@@ -1,0 +1,39 @@
+# 多模態基礎模型圖鑑
+
+**49 個案例，2019–2026**　·　[回到語言模型圖鑑](../README.md)　·　[讀完整綜述](review.md)　·　[文獻與程式 CSV](index.csv)　·　[Python 實驗](demo.py)
+
+**看得見藍盒，也找得到鑰匙，模型就知道鑰匙在藍盒裡嗎？** 對圖庫搜尋、文件問答、語音助手和機器人，這句話其實是四種不同的測試。這裡選出八組代表案例，追蹤訊號怎麼變成可以比較、推理或生成的表示。
+
+[![鑰匙在哪個盒子裡？多模態基礎模型動畫導讀](video/cover.jpg)](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/multimodal/video/Multimodal-FM-zh-TW.mp4)
+
+**[播放華語導讀，1 分 54 秒](https://raw.githubusercontent.com/ChiShengChen/LLM-Architecture-Atlas/main/multimodal/video/Multimodal-FM-zh-TW.mp4)**　·　[分章筆記與文字稿](video/README.md)　·　[繁中字幕](video/Multimodal-FM-zh-TW.srt)
+
+## 從哪裡開始
+
+| 想研究的問題 | 建議先讀 | 最容易漏掉的對照 |
+|---|---|---|
+| 找到頁面後，數字真的屬於同一列嗎？ | [CLIP](models/clip.md) → [ColPali](models/colpali.md) → [Qwen2-VL](models/qwen2vl.md) | 把兩列的數字對調，保留字詞 |
+| 文字主幹怎麼讀影像？ | [Flamingo](models/flamingo.md) → [BLIP-2](models/blip2.md) → [LLaVA](models/llava15.md) → [Gemma 4 Unified](models/gemma4unified.md) | 分開計算感知端、語言端和額外記憶 |
+| 是嘴形、聲音還是先後順序？ | [AV-HuBERT](models/avhubert.md) → [Qwen2.5-Omni](models/qwen25omni.md) → [Qwen3-Omni](models/qwen3omni.md) | 固定畫面，只改音軌時間 |
+| 理解、生成和動作能否共用一套表示？ | [Janus-Pro](models/januspro.md) → [BAGEL](models/bagel.md) → [OpenVLA](models/openvla.md) → [π₀](models/pi0.md) | 單獨測重建、語意和動作誤差 |
+| 換受試者、設備或指令後會發生什麼事？ | [MERL](models/merl.md) → [NeuroLM](models/neurolm.md) → [LEAF](models/leaf.md) → [BrainOmni2](models/brainomni2.md) | 分開檢驗語意轉移、感測器重排與缺失 |
+
+## 用一個反例開始
+
+在專案根目錄執行。多模態分冊只用 Python 3.10 以上的標準函式庫，無須 API 金鑰、GPU、下載權重或個案資料。
+
+```bash
+python multimodal/demo.py colpali
+python multimodal/demo.py qwen25omni
+python multimodal/demo.py brainomni2
+python multimodal/demo.py --list
+python multimodal/demo.py all > local-results.jsonl
+```
+
+第一個例子裡，兩張圖都有藍盒、紅盒和鑰匙。整圖平均時兩張都得 0.8165。逐詞取最高分時，鑰匙放錯盒子的那張反而勝出。[完整推導](review.md#binding) 說明空間關係如何改變排序。
+
+每篇含獨立架構圖、機制、優缺點、建議對照、原始資料和可執行示範。[本機輸出](synthetic.jsonl) 全為合成實驗。原論文數字會附表號與設定，建議的真實資料實驗另列。SDK 是用戶端，第三方重作、部分實作與只有專案說明的情形各自標明。
+
+## 如何使用這份索引
+
+截至 2026 年 12 月 27 日，依能辨認的架構或評估差異選例。年份採該版本公開年份，預印本可能跨年。49 個條目包括同系列的不同設計、歷史方法與閉源服務，和主圖鑑 152 篇有重疊。表格依研究問題分組，同一案例只列一次。點模型名稱讀文章，點「圖」可開啟原尺寸 SVG。重建方式見[方法與檢查](method.md)。

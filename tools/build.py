@@ -155,12 +155,17 @@ if __name__ == "__main__":
     return case.replace("from atlas import MODELS\n","")
 
 
+MULTIMODAL = {parent: case for case, parent in json.loads(
+    (ROOT/"multimodal/parent.json").read_text(encoding="utf-8")).items()}
+
+
 def card(m, no, prev, nxt):
     i, c, k = m["id"], m["config"], m["kind"]
     opener = "結構" if structural(m) else "公開行為"
     mat = (" | ".join([m["mixer"],m["pos"],m["act"]]) if structural(m) else m["mixer"])
     details = facts(m)
-    base = f"""[← 全部模型](../README.md)　·　[上一篇]({prev}.md)　·　[下一篇]({nxt}.md)　·　[研究比較](../docs/survey.md)
+    companion = f"　·　[多模態架構與實驗](../multimodal/models/{MULTIMODAL[i]}.md)" if i in MULTIMODAL else ""
+    base = f"""[← 全部模型](../README.md)　·　[上一篇]({prev}.md)　·　[下一篇]({nxt}.md)　·　[研究比較](../docs/survey.md){companion}
 
 # {m["name"]}
 

@@ -1,4 +1,4 @@
-[← 全部模型](../README.md)　·　[上一篇](mistral.md)　·　[下一篇](yi.md)　·　[研究比較](../docs/survey.md)
+[← 全部模型](../README.md)　·　[上一篇](mistral.md)　·　[下一篇](yi.md)　·　[研究比較](../docs/survey.md)　·　[多模態架構與實驗](../multimodal/models/llava15.md)
 
 # LLaVA 1.5 · 7B
 

@@ -1,4 +1,4 @@
-[← 全部模型](../README.md)　·　[上一篇](claude-35.md)　·　[下一篇](grok-2.md)　·　[研究比較](../docs/survey.md)
+[← 全部模型](../README.md)　·　[上一篇](claude-35.md)　·　[下一篇](grok-2.md)　·　[研究比較](../docs/survey.md)　·　[多模態架構與實驗](../multimodal/models/gemini15.md)
 
 # Gemini 1.5 Pro
 
