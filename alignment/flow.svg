@@ -1,0 +1,46 @@
+<svg viewBox="0 0 1100 612" width="1100" height="612" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">Does the second view help?</title>
+<desc id="desc">Two encoders feed separate heads and a fusion head. The joint head is evaluated twice, once using the matching view and once with a displaced view. All four arms use the same target rows.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#386169"/></marker>
+<marker id="err" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#99441a"/></marker>
+</defs>
+<rect width="1100" height="612" fill="#f6f8f6" rx="18"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#102e37">
+<text x="44" y="47" fill="#00675d" font-weight="bold" letter-spacing="3" font-size="15">ATLAS    /    08      +      VIEW ABLATION</text>
+<text x="44" y="101" font-weight="bold" font-size="38">What does the second view add?</text>
+<text x="44" y="136" font-size="20" fill="#496169">Hold the targets fixed. Score each view, then disrupt only the second input.</text>
+<g stroke-width="2.6" stroke="#386169" fill="none" marker-end="url(#arrow)">
+<path d="M220 220H289"/><path d="M220 397H289"/>
+<path d="M458 220H764"/><path d="M458 397H764"/>
+<path d="M490 220V281H549"/><path d="M490 397V336H549"/>
+<path d="M693 309H764"/>
+</g>
+<g stroke="#99441a" stroke-width="2.6" stroke-dasharray="8 6" fill="none" marker-end="url(#err)">
+<path d="M375 434V468H622V367"/><path d="M693 337H728V488H764"/>
+</g>
+<g font-size="21" font-weight="bold" text-anchor="middle">
+<rect x="44" y="182" width="176" height="76" rx="10" fill="#064d47"/>
+<rect x="44" y="359" width="176" height="76" rx="10" fill="#2e4479"/>
+<text x="132" y="214" fill="#fff">View A</text><text x="132" y="239" fill="#dcf8ee" font-size="17" font-weight="400">baseline</text>
+<text x="132" y="391" fill="#fff">View B</text><text x="132" y="416" fill="#e7edff" font-size="17" font-weight="400">extra input</text>
+<rect x="290" y="182" width="168" height="76" rx="10" fill="#d3ece4"/>
+<rect x="290" y="359" width="168" height="76" rx="10" fill="#e1e6f9"/>
+<text x="374" y="227">Encoder A</text><text x="374" y="404">Encoder B</text>
+<rect x="550" y="251" width="143" height="115" rx="14" fill="#15343e"/>
+<text x="621" y="294" fill="white">Fusion</text>
+<text x="621" y="326" font-size="16" font-weight="400" fill="#d9eeec">Fixed at test</text>
+<text x="494" y="499" fill="#99441a" font-size="18">Shift B at test</text>
+</g>
+<g font-weight="bold" font-size="21">
+<rect x="766" y="188" width="288" height="64" rx="10" fill="#d3ece4"/>
+<rect x="766" y="277" width="288" height="64" rx="10" fill="#dfebe9"/>
+<rect x="766" y="365" width="288" height="64" rx="10" fill="#e1e6f9"/>
+<rect x="766" y="456" width="288" height="64" rx="10" fill="#f9e1cc"/>
+<text x="790" y="227">A only</text><text x="790" y="316">A + B</text>
+<text x="790" y="404">B only</text><text x="790" y="495" fill="#893b18">A + shifted B</text>
+<g font-weight="400" font-size="17" text-anchor="end"><text x="1034" y="227">Loss A</text><text x="1034" y="316">Loss AB</text><text x="1034" y="404">Loss B</text><text x="1034" y="495" fill="#893b18">Loss shift</text></g>
+</g>
+<path d="M44 548H1054" stroke="#b7ceca"/>
+<g font-size="19" font-weight="bold"><text x="44" y="583" fill="#00675d">Added value  =  Loss A  −  Loss AB</text><text x="556" y="583" fill="#893b18">Shift sensitivity  =  Loss shift  −  Loss AB</text></g>
+</g></svg>
