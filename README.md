@@ -1,5 +1,9 @@
 # LLM Architecture Atlas
 
+## 中文版核對方式
+
+在根目錄執行 `python -S -m leaderboard.check`，可離線檢查榜單數據、來源連結與生成資產的一致性。比較閉源模型時，請區分原廠披露的架構與教學範例。此檢查不下載權重，也不重跑排行榜上的模型。
+
 **基礎模型架構圖鑑**　·　2018–2026　·　繁體中文
 
 [逐年索引](#catalog) · [Python](#quickstart) · [排行榜](#results) · [看影片](#videos) · [EEG 專題](timeseries/eeg.md)
